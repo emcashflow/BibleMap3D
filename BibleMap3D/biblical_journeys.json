@@ -1,0 +1,906 @@
+{
+  "version": 1,
+  "journeys": [
+    {
+      "id": "abraham-call",
+      "title": "Abraham's Call",
+      "subtitle": "Genesis 11–13",
+      "summary": "Follow Abram from Ur through Haran into the land Yahweh promised to his offspring.",
+      "category": "Patriarchs",
+      "sortOrder": 10,
+      "checkpoints": [
+        {
+          "name": "Ur of the Chaldeans",
+          "localizedName": "אוּר כַּשְׂדִּים",
+          "latitude": 30.9625,
+          "longitude": 46.1031,
+          "year": -2100,
+          "narrativeNote": "Terah's family departs Ur toward Canaan.",
+          "scriptureReference": { "book": "Genesis", "chapter": 11, "verse": 31 }
+        },
+        {
+          "name": "Haran",
+          "localizedName": "חָרָן",
+          "latitude": 36.8640,
+          "longitude": 39.0320,
+          "year": -2090,
+          "narrativeNote": "Yahweh calls Abram to leave country and kindred.",
+          "scriptureReference": { "book": "Genesis", "chapter": 12, "verse": 1 }
+        },
+        {
+          "name": "Shechem",
+          "localizedName": "שְׁכֶם",
+          "latitude": 32.2140,
+          "longitude": 35.2890,
+          "year": -2085,
+          "narrativeNote": "Abram builds an altar at the oak of Moreh.",
+          "scriptureReference": { "book": "Genesis", "chapter": 12, "verse": 6 }
+        },
+        {
+          "name": "Bethel",
+          "localizedName": "בֵּית־אֵל",
+          "latitude": 31.9292,
+          "longitude": 35.2222,
+          "year": -2085,
+          "narrativeNote": "He pitches his tent between Bethel and Ai and calls on Yahweh.",
+          "scriptureReference": { "book": "Genesis", "chapter": 12, "verse": 8 }
+        },
+        {
+          "name": "Hebron",
+          "localizedName": "חֶבְרוֹן",
+          "latitude": 31.5326,
+          "longitude": 35.0998,
+          "year": -2080,
+          "narrativeNote": "Abram settles in the oaks of Mamre at Hebron.",
+          "scriptureReference": { "book": "Genesis", "chapter": 13, "verse": 18 }
+        }
+      ]
+    },
+    {
+      "id": "joseph-egypt",
+      "title": "Joseph to Egypt",
+      "subtitle": "Genesis 37–41",
+      "summary": "Trace Joseph from the fields of Canaan to Pharaoh's court in Egypt.",
+      "category": "Patriarchs",
+      "sortOrder": 20,
+      "checkpoints": [
+        {
+          "name": "Hebron (Canaan)",
+          "localizedName": "חֶבְרוֹן",
+          "latitude": 31.5326,
+          "longitude": 35.0998,
+          "year": -1898,
+          "narrativeNote": "Jacob dwells in Canaan; Joseph tends flocks with his brothers.",
+          "scriptureReference": { "book": "Genesis", "chapter": 37, "verse": 1 }
+        },
+        {
+          "name": "Dothan",
+          "localizedName": "דֹּתָן",
+          "latitude": 32.4047,
+          "longitude": 35.2289,
+          "year": -1897,
+          "narrativeNote": "Brothers cast Joseph into a pit and sell him to Ishmaelite traders.",
+          "scriptureReference": { "book": "Genesis", "chapter": 37, "verse": 17 }
+        },
+        {
+          "name": "Memphis",
+          "localizedName": "מִצְרַיִם",
+          "latitude": 29.8486,
+          "longitude": 31.2540,
+          "year": -1890,
+          "narrativeNote": "Joseph is sold in Egypt and rises from prison to govern the land.",
+          "scriptureReference": { "book": "Genesis", "chapter": 41, "verse": 46 }
+        }
+      ]
+    },
+    {
+      "id": "exodus",
+      "title": "The Exodus Journey",
+      "subtitle": "Exodus 12–Numbers 22",
+      "summary": "Follow Israel's departure from Egypt through the wilderness to the plains of Moab.",
+      "category": "Exodus & Wilderness",
+      "sortOrder": 30,
+      "checkpoints": [
+        {
+          "name": "Rameses (Goshen)",
+          "localizedName": "רַעְמְסֵס",
+          "latitude": 30.7935,
+          "longitude": 31.8200,
+          "year": -1446,
+          "narrativeNote": "Israel departs Egypt after the Passover.",
+          "scriptureReference": { "book": "Exodus", "chapter": 12, "verse": 37 }
+        },
+        {
+          "name": "Succoth",
+          "latitude": 30.6020,
+          "longitude": 32.2710,
+          "year": -1446,
+          "narrativeNote": "The first encampment after leaving Rameses.",
+          "scriptureReference": { "book": "Exodus", "chapter": 12, "verse": 37 }
+        },
+        {
+          "name": "Red Sea Crossing",
+          "localizedName": "יַם־סוּף",
+          "latitude": 29.9500,
+          "longitude": 32.5500,
+          "year": -1446,
+          "narrativeNote": "Yahweh divides the sea; Israel crosses on dry ground.",
+          "scriptureReference": { "book": "Exodus", "chapter": 14, "verse": 22 }
+        },
+        {
+          "name": "Mount Sinai",
+          "localizedName": "הַר סִינַי",
+          "latitude": 28.5391,
+          "longitude": 33.9738,
+          "year": -1446,
+          "narrativeNote": "The covenant is given at the mountain of God.",
+          "scriptureReference": { "book": "Exodus", "chapter": 19, "verse": 20 }
+        },
+        {
+          "name": "Kadesh-Barnea",
+          "localizedName": "קָדֵשׁ בַּרְנֵעַ",
+          "latitude": 30.6100,
+          "longitude": 34.8000,
+          "year": -1445,
+          "narrativeNote": "Israel camps at the threshold of Canaan.",
+          "scriptureReference": { "book": "Numbers", "chapter": 13, "verse": 26 }
+        },
+        {
+          "name": "Plains of Moab",
+          "localizedName": "עַרְבוֹת מוֹאָב",
+          "latitude": 31.7500,
+          "longitude": 35.6500,
+          "year": -1407,
+          "narrativeNote": "Israel encamps opposite Jericho, ready to enter the land.",
+          "scriptureReference": { "book": "Numbers", "chapter": 22, "verse": 1 }
+        }
+      ]
+    },
+    {
+      "id": "conquest-canaan",
+      "title": "Entering the Promised Land",
+      "subtitle": "Joshua 3–18",
+      "summary": "Cross the Jordan and trace Israel's first victories and settlements in Canaan.",
+      "category": "Conquest & Kingdom",
+      "sortOrder": 40,
+      "checkpoints": [
+        {
+          "name": "Jordan River",
+          "localizedName": "יַרְדֵּן",
+          "latitude": 31.8500,
+          "longitude": 35.5500,
+          "year": -1406,
+          "narrativeNote": "The ark stands in the Jordan; Israel crosses on dry ground.",
+          "scriptureReference": { "book": "Joshua", "chapter": 3, "verse": 17 }
+        },
+        {
+          "name": "Jericho",
+          "localizedName": "יְרִיחוֹ",
+          "latitude": 31.8707,
+          "longitude": 35.4437,
+          "year": -1406,
+          "narrativeNote": "The walls fall; the city is devoted to Yahweh.",
+          "scriptureReference": { "book": "Joshua", "chapter": 6, "verse": 20 }
+        },
+        {
+          "name": "Ai",
+          "localizedName": "הָעַי",
+          "latitude": 31.9520,
+          "longitude": 35.2620,
+          "year": -1406,
+          "narrativeNote": "Israel takes Ai after learning to trust Yahweh fully.",
+          "scriptureReference": { "book": "Joshua", "chapter": 8, "verse": 1 }
+        },
+        {
+          "name": "Gilgal",
+          "localizedName": "הַגִּלְגָּל",
+          "latitude": 31.9960,
+          "longitude": 35.4420,
+          "year": -1406,
+          "narrativeNote": "Israel renews covenant at the camp in the Jordan valley.",
+          "scriptureReference": { "book": "Joshua", "chapter": 5, "verse": 9 }
+        },
+        {
+          "name": "Shiloh",
+          "localizedName": "שִׁלֹה",
+          "latitude": 32.0560,
+          "longitude": 35.2900,
+          "year": -1399,
+          "narrativeNote": "The tabernacle is set up; the land is divided among the tribes.",
+          "scriptureReference": { "book": "Joshua", "chapter": 18, "verse": 1 }
+        }
+      ]
+    },
+    {
+      "id": "david-kingship",
+      "title": "David's Road to Kingship",
+      "subtitle": "1 Samuel 16–2 Samuel 5",
+      "summary": "From Bethlehem shepherd to king in Jerusalem.",
+      "category": "Conquest & Kingdom",
+      "sortOrder": 50,
+      "checkpoints": [
+        {
+          "name": "Bethlehem",
+          "localizedName": "בֵּית לֶחֶם",
+          "latitude": 31.7054,
+          "longitude": 35.2024,
+          "year": -1025,
+          "narrativeNote": "Samuel anoints David, son of Jesse.",
+          "scriptureReference": { "book": "1 Samuel", "chapter": 16, "verse": 13 }
+        },
+        {
+          "name": "Wilderness of Judea",
+          "localizedName": "מִדְבַּר יְהוּדָה",
+          "latitude": 31.6500,
+          "longitude": 35.3500,
+          "year": -1015,
+          "narrativeNote": "David flees from Saul and hides in strongholds.",
+          "scriptureReference": { "book": "1 Samuel", "chapter": 23, "verse": 14 }
+        },
+        {
+          "name": "Gibeah",
+          "localizedName": "גִּבְעָה",
+          "latitude": 31.8230,
+          "longitude": 35.2330,
+          "year": -1010,
+          "narrativeNote": "David serves in Saul's court and plays the harp before the king.",
+          "scriptureReference": { "book": "1 Samuel", "chapter": 16, "verse": 23 }
+        },
+        {
+          "name": "Hebron",
+          "localizedName": "חֶבְרוֹן",
+          "latitude": 31.5326,
+          "longitude": 35.0998,
+          "year": -1010,
+          "narrativeNote": "Judah anoints David king at Hebron.",
+          "scriptureReference": { "book": "2 Samuel", "chapter": 2, "verse": 4 }
+        },
+        {
+          "name": "Jerusalem",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": -1003,
+          "narrativeNote": "David captures Zion and makes Jerusalem the capital.",
+          "scriptureReference": { "book": "2 Samuel", "chapter": 5, "verse": 7 }
+        }
+      ]
+    },
+    {
+      "id": "elijah-prophet",
+      "title": "Elijah's Journeys",
+      "subtitle": "1 Kings 17–19",
+      "summary": "From drought in Israel to the still small voice at Horeb.",
+      "category": "Prophets",
+      "sortOrder": 60,
+      "checkpoints": [
+        {
+          "name": "Gilead (Tishbe)",
+          "localizedName": "גִלְעָד",
+          "latitude": 32.3500,
+          "longitude": 35.6500,
+          "year": -870,
+          "narrativeNote": "Elijah the Tishbite announces drought upon Israel.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 17, "verse": 1 }
+        },
+        {
+          "name": "Brook Cherith",
+          "latitude": 31.8500,
+          "longitude": 35.5500,
+          "year": -870,
+          "narrativeNote": "Ravens feed Elijah beside the brook east of the Jordan.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 17, "verse": 6 }
+        },
+        {
+          "name": "Zarephath",
+          "localizedName": "צָרְפַת",
+          "latitude": 33.4540,
+          "longitude": 35.2960,
+          "year": -869,
+          "narrativeNote": "A widow's jar of oil does not run dry.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 17, "verse": 9 }
+        },
+        {
+          "name": "Mount Carmel",
+          "localizedName": "הַר הַכַּרְמֶל",
+          "latitude": 32.7410,
+          "longitude": 35.0020,
+          "year": -868,
+          "narrativeNote": "Fire falls on the altar; Israel sees Yahweh is God.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 18, "verse": 38 }
+        },
+        {
+          "name": "Jezreel",
+          "localizedName": "יִזְרְעֶאל",
+          "latitude": 32.5560,
+          "longitude": 35.3240,
+          "year": -868,
+          "narrativeNote": "Elijah outruns Ahab's chariot to Jezreel.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 18, "verse": 46 }
+        },
+        {
+          "name": "Beersheba",
+          "localizedName": "בְּאֵר שָׁבַע",
+          "latitude": 31.2520,
+          "longitude": 34.7915,
+          "year": -867,
+          "narrativeNote": "Fleeing Jezebel, Elijah travels a day's journey into the wilderness.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 19, "verse": 3 }
+        },
+        {
+          "name": "Mount Sinai (Horeb)",
+          "localizedName": "הַר הוֹרֵב",
+          "latitude": 28.5391,
+          "longitude": 33.9738,
+          "year": -867,
+          "narrativeNote": "Yahweh meets Elijah in a gentle whisper at the cave.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 19, "verse": 9 }
+        }
+      ]
+    },
+    {
+      "id": "jonah-nineveh",
+      "title": "Jonah to Nineveh",
+      "subtitle": "Jonah 1–3",
+      "summary": "From Joppa toward Tarshish, then on to Nineveh at Yahweh's command.",
+      "category": "Prophets",
+      "sortOrder": 70,
+      "checkpoints": [
+        {
+          "name": "Joppa",
+          "localizedName": "יָפוֹ",
+          "latitude": 32.0500,
+          "longitude": 34.7500,
+          "year": -760,
+          "narrativeNote": "Jonah boards a ship fleeing from Yahweh's presence.",
+          "scriptureReference": { "book": "Jonah", "chapter": 1, "verse": 3 }
+        },
+        {
+          "name": "Great Sea (Storm)",
+          "localizedName": "הַיָּם",
+          "latitude": 34.5000,
+          "longitude": 32.0000,
+          "year": -760,
+          "narrativeNote": "A great storm rises; Jonah is cast into the sea.",
+          "scriptureReference": { "book": "Jonah", "chapter": 1, "verse": 15 }
+        },
+        {
+          "name": "Nineveh",
+          "localizedName": "נִינְוֵה",
+          "latitude": 36.3594,
+          "longitude": 43.1528,
+          "year": -760,
+          "narrativeNote": "Jonah proclaims judgment; the city repents.",
+          "scriptureReference": { "book": "Jonah", "chapter": 3, "verse": 4 }
+        }
+      ]
+    },
+    {
+      "id": "exile-return",
+      "title": "Return from Exile",
+      "subtitle": "Ezra 1–7, Nehemiah 2",
+      "summary": "From Babylon back to Jerusalem to rebuild the temple and the walls.",
+      "category": "Exile & Return",
+      "sortOrder": 80,
+      "checkpoints": [
+        {
+          "name": "Babylon",
+          "localizedName": "בָּבֶל",
+          "latitude": 32.5364,
+          "longitude": 44.4209,
+          "year": -538,
+          "narrativeNote": "Cyrus decrees that the exiles may return to Jerusalem.",
+          "scriptureReference": { "book": "Ezra", "chapter": 1, "verse": 2 }
+        },
+        {
+          "name": "Jerusalem",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": -536,
+          "narrativeNote": "The returned exiles set up the altar and lay the temple foundation.",
+          "scriptureReference": { "book": "Ezra", "chapter": 3, "verse": 2 }
+        },
+        {
+          "name": "Jerusalem (Walls Rebuilt)",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": -445,
+          "narrativeNote": "Nehemiah rebuilds the walls despite opposition.",
+          "scriptureReference": { "book": "Nehemiah", "chapter": 6, "verse": 15 }
+        }
+      ]
+    },
+    {
+      "id": "jesus-galilee",
+      "title": "Jesus in Galilee",
+      "subtitle": "Matthew 3–17, Mark 1–9",
+      "summary": "From baptism in the Jordan through Galilean ministry to Caesarea Philippi.",
+      "category": "Gospels",
+      "sortOrder": 90,
+      "checkpoints": [
+        {
+          "name": "Nazareth",
+          "localizedName": "נָצְרַת",
+          "latitude": 32.6996,
+          "longitude": 35.3035,
+          "year": 27,
+          "narrativeNote": "Jesus grows up in Nazareth of Galilee.",
+          "scriptureReference": { "book": "Luke", "chapter": 2, "verse": 39 }
+        },
+        {
+          "name": "Jordan River",
+          "localizedName": "יַרְדֵּן",
+          "latitude": 31.8370,
+          "longitude": 35.5500,
+          "year": 27,
+          "narrativeNote": "John baptizes Jesus; the Spirit descends like a dove.",
+          "scriptureReference": { "book": "Matthew", "chapter": 3, "verse": 16 }
+        },
+        {
+          "name": "Wilderness of Judea",
+          "localizedName": "מִדְבַּר יְהוּדָה",
+          "latitude": 31.6500,
+          "longitude": 35.3500,
+          "year": 27,
+          "narrativeNote": "Jesus fasts forty days and withstands the tempter.",
+          "scriptureReference": { "book": "Matthew", "chapter": 4, "verse": 1 }
+        },
+        {
+          "name": "Capernaum",
+          "localizedName": "כְּפַר נַחוּם",
+          "latitude": 32.8806,
+          "longitude": 35.5750,
+          "year": 28,
+          "narrativeNote": "Jesus makes Capernaum his ministry base by the sea.",
+          "scriptureReference": { "book": "Matthew", "chapter": 4, "verse": 13 }
+        },
+        {
+          "name": "Sea of Galilee",
+          "localizedName": "יָם כִּנֶּרֶת",
+          "latitude": 32.8330,
+          "longitude": 35.5830,
+          "year": 28,
+          "narrativeNote": "He calls fishermen and calms the storm on the lake.",
+          "scriptureReference": { "book": "Mark", "chapter": 4, "verse": 39 }
+        },
+        {
+          "name": "Mount Tabor",
+          "localizedName": "הַר תָּבוֹר",
+          "latitude": 32.6870,
+          "longitude": 35.3900,
+          "year": 29,
+          "narrativeNote": "Jesus is transfigured before Peter, James, and John.",
+          "scriptureReference": { "book": "Matthew", "chapter": 17, "verse": 2 }
+        },
+        {
+          "name": "Caesarea Philippi",
+          "localizedName": "קֵיסַרְיָה שֶׁל פְּילִיפּוֹס",
+          "latitude": 33.2470,
+          "longitude": 35.6940,
+          "year": 29,
+          "narrativeNote": "Peter confesses Jesus as the Christ, the Son of the living God.",
+          "scriptureReference": { "book": "Matthew", "chapter": 16, "verse": 16 }
+        }
+      ]
+    },
+    {
+      "id": "jesus-jerusalem-road",
+      "title": "Road to Jerusalem",
+      "subtitle": "Luke 9–19",
+      "summary": "Jesus sets his face toward Jerusalem, teaching as he travels south.",
+      "category": "Gospels",
+      "sortOrder": 100,
+      "checkpoints": [
+        {
+          "name": "Capernaum",
+          "localizedName": "כְּפַר נַחוּם",
+          "latitude": 32.8806,
+          "longitude": 35.5750,
+          "year": 30,
+          "narrativeNote": "Jesus sets out from Galilee toward Jerusalem.",
+          "scriptureReference": { "book": "Luke", "chapter": 9, "verse": 51 }
+        },
+        {
+          "name": "Samaria",
+          "localizedName": "שֹׁמְרוֹן",
+          "latitude": 32.2760,
+          "longitude": 35.1900,
+          "year": 30,
+          "narrativeNote": "He passes through Samaria on the way south.",
+          "scriptureReference": { "book": "Luke", "chapter": 9, "verse": 52 }
+        },
+        {
+          "name": "Jericho",
+          "localizedName": "יְרִיחוֹ",
+          "latitude": 31.8707,
+          "longitude": 35.4437,
+          "year": 30,
+          "narrativeNote": "Jesus passes through Jericho; Zacchaeus climbs a sycamore tree.",
+          "scriptureReference": { "book": "Luke", "chapter": 19, "verse": 1 }
+        },
+        {
+          "name": "Mount of Olives",
+          "localizedName": "הַר הַזֵּיתִים",
+          "latitude": 31.7784,
+          "longitude": 35.2437,
+          "year": 30,
+          "narrativeNote": "He approaches Jerusalem and weeps over the city.",
+          "scriptureReference": { "book": "Luke", "chapter": 19, "verse": 41 }
+        },
+        {
+          "name": "Jerusalem",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": 30,
+          "narrativeNote": "Jesus enters the city amid shouts of praise.",
+          "scriptureReference": { "book": "Luke", "chapter": 19, "verse": 38 }
+        }
+      ]
+    },
+    {
+      "id": "passion-week",
+      "title": "Passion Week",
+      "subtitle": "Matthew 26–28, Luke 24",
+      "summary": "From Gethsemane through the cross to the risen Lord on the Emmaus road.",
+      "category": "Gospels",
+      "sortOrder": 110,
+      "checkpoints": [
+        {
+          "name": "Mount of Olives",
+          "localizedName": "הַר הַזֵּיתִים",
+          "latitude": 31.7784,
+          "longitude": 35.2437,
+          "year": 30,
+          "narrativeNote": "Jesus prays in Gethsemane while disciples sleep.",
+          "scriptureReference": { "book": "Matthew", "chapter": 26, "verse": 36 }
+        },
+        {
+          "name": "Jerusalem",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": 30,
+          "narrativeNote": "Jesus is tried before the council and Pilate.",
+          "scriptureReference": { "book": "Matthew", "chapter": 27, "verse": 1 }
+        },
+        {
+          "name": "Golgotha",
+          "localizedName": "גָּלְגֹּלֶת",
+          "latitude": 31.7784,
+          "longitude": 35.2298,
+          "year": 30,
+          "narrativeNote": "He is crucified and buried; the tomb is found empty on the third day.",
+          "scriptureReference": { "book": "Matthew", "chapter": 27, "verse": 35 }
+        },
+        {
+          "name": "Emmaus",
+          "localizedName": "עֶמְקָאוּס",
+          "latitude": 31.8380,
+          "longitude": 34.9900,
+          "year": 30,
+          "narrativeNote": "The risen Jesus walks with two disciples and opens the Scriptures.",
+          "scriptureReference": { "book": "Luke", "chapter": 24, "verse": 15 }
+        }
+      ]
+    },
+    {
+      "id": "paul-first",
+      "title": "Paul's 1st Missionary Journey",
+      "subtitle": "Acts 13–14",
+      "summary": "Trace Paul's commission from Antioch through Cyprus and Galatia.",
+      "category": "Early Church",
+      "sortOrder": 120,
+      "checkpoints": [
+        {
+          "name": "Antioch (Syria)",
+          "localizedName": "אַנְטִיוֹכְיָה",
+          "latitude": 36.2048,
+          "longitude": 36.1619,
+          "year": 46,
+          "narrativeNote": "Paul and Barnabas are sent out by the church at Antioch.",
+          "scriptureReference": { "book": "Acts", "chapter": 13, "verse": 2 }
+        },
+        {
+          "name": "Seleucia",
+          "latitude": 36.1220,
+          "longitude": 35.9470,
+          "year": 46,
+          "narrativeNote": "They sail from the port of Seleucia to Cyprus.",
+          "scriptureReference": { "book": "Acts", "chapter": 13, "verse": 4 }
+        },
+        {
+          "name": "Salamis (Cyprus)",
+          "localizedName": "קִפְרוֹס",
+          "latitude": 35.1780,
+          "longitude": 33.9000,
+          "year": 46,
+          "narrativeNote": "Paul proclaims the word in the synagogues of Cyprus.",
+          "scriptureReference": { "book": "Acts", "chapter": 13, "verse": 5 }
+        },
+        {
+          "name": "Paphos",
+          "localizedName": "פָּפוֹס",
+          "latitude": 34.7560,
+          "longitude": 32.4070,
+          "year": 46,
+          "narrativeNote": "The proconsul Sergius Paulus believes.",
+          "scriptureReference": { "book": "Acts", "chapter": 13, "verse": 12 }
+        },
+        {
+          "name": "Perga",
+          "localizedName": "פֶּרְגֵּה",
+          "latitude": 36.9610,
+          "longitude": 30.8540,
+          "year": 47,
+          "narrativeNote": "Paul's party arrives on the southern coast of Asia Minor.",
+          "scriptureReference": { "book": "Acts", "chapter": 13, "verse": 13 }
+        },
+        {
+          "name": "Antioch of Pisidia",
+          "localizedName": "אַנְטִיוֹכְיָה שֶׁל פִּיסִידְיָה",
+          "latitude": 38.3080,
+          "longitude": 31.2350,
+          "year": 47,
+          "narrativeNote": "Paul preaches in the synagogue of Pisidian Antioch.",
+          "scriptureReference": { "book": "Acts", "chapter": 13, "verse": 14 }
+        },
+        {
+          "name": "Iconium",
+          "localizedName": "אִיקוֹנְיוֹן",
+          "latitude": 37.8710,
+          "longitude": 32.4940,
+          "year": 47,
+          "narrativeNote": "A great multitude believes in Iconium.",
+          "scriptureReference": { "book": "Acts", "chapter": 14, "verse": 1 }
+        },
+        {
+          "name": "Lystra",
+          "localizedName": "לִיסְטְרָה",
+          "latitude": 37.5930,
+          "longitude": 32.3390,
+          "year": 47,
+          "narrativeNote": "Paul is stoned and left for dead, yet rises and continues.",
+          "scriptureReference": { "book": "Acts", "chapter": 14, "verse": 19 }
+        },
+        {
+          "name": "Derbe",
+          "localizedName": "דֶּרְבֵי",
+          "latitude": 37.4210,
+          "longitude": 33.2780,
+          "year": 47,
+          "narrativeNote": "Paul and Barnabas preach and make many disciples in Derbe.",
+          "scriptureReference": { "book": "Acts", "chapter": 14, "verse": 21 }
+        },
+        {
+          "name": "Antioch (Return)",
+          "latitude": 36.2048,
+          "longitude": 36.1619,
+          "year": 48,
+          "narrativeNote": "They return to Antioch and report all that God had done.",
+          "scriptureReference": { "book": "Acts", "chapter": 14, "verse": 26 }
+        }
+      ]
+    },
+    {
+      "id": "paul-second",
+      "title": "Paul's 2nd Missionary Journey",
+      "subtitle": "Acts 15–18",
+      "summary": "From Antioch through Macedonia and Greece to Ephesus.",
+      "category": "Early Church",
+      "sortOrder": 130,
+      "checkpoints": [
+        {
+          "name": "Antioch (Syria)",
+          "localizedName": "אַנְטִיוֹכְיָה",
+          "latitude": 36.2048,
+          "longitude": 36.1619,
+          "year": 49,
+          "narrativeNote": "Paul and Silas are commended by the church and depart.",
+          "scriptureReference": { "book": "Acts", "chapter": 15, "verse": 40 }
+        },
+        {
+          "name": "Derbe",
+          "localizedName": "דֶּרְבֵי",
+          "latitude": 37.4210,
+          "longitude": 33.2780,
+          "year": 49,
+          "narrativeNote": "Paul strengthens the disciples he had made.",
+          "scriptureReference": { "book": "Acts", "chapter": 16, "verse": 1 }
+        },
+        {
+          "name": "Troas",
+          "localizedName": "טְרוֹאַס",
+          "latitude": 39.9570,
+          "longitude": 26.2390,
+          "year": 50,
+          "narrativeNote": "Paul sees the Macedonian call in a vision.",
+          "scriptureReference": { "book": "Acts", "chapter": 16, "verse": 9 }
+        },
+        {
+          "name": "Philippi",
+          "localizedName": "פִילִפִּי",
+          "latitude": 41.0120,
+          "longitude": 24.2870,
+          "year": 50,
+          "narrativeNote": "Lydia believes; Paul and Silas sing in prison.",
+          "scriptureReference": { "book": "Acts", "chapter": 16, "verse": 12 }
+        },
+        {
+          "name": "Thessalonica",
+          "localizedName": "תְּסָלוֹנִיקֵה",
+          "latitude": 40.6401,
+          "longitude": 22.9444,
+          "year": 50,
+          "narrativeNote": "Paul reasons in the synagogue for three Sabbaths.",
+          "scriptureReference": { "book": "Acts", "chapter": 17, "verse": 2 }
+        },
+        {
+          "name": "Berea",
+          "localizedName": "בֵּרוֹאָה",
+          "latitude": 40.5230,
+          "longitude": 22.2030,
+          "year": 50,
+          "narrativeNote": "The Bereans receive the word with eagerness and examine the Scriptures.",
+          "scriptureReference": { "book": "Acts", "chapter": 17, "verse": 11 }
+        },
+        {
+          "name": "Athens",
+          "localizedName": "אֲתֵנַי",
+          "latitude": 37.9838,
+          "longitude": 23.7275,
+          "year": 50,
+          "narrativeNote": "Paul proclaims the unknown God on the Areopagus.",
+          "scriptureReference": { "book": "Acts", "chapter": 17, "verse": 22 }
+        },
+        {
+          "name": "Corinth",
+          "localizedName": "קוֹרִינְתּוֹס",
+          "latitude": 37.9386,
+          "longitude": 22.9322,
+          "year": 51,
+          "narrativeNote": "Paul labors a year and a half, teaching the word of God.",
+          "scriptureReference": { "book": "Acts", "chapter": 18, "verse": 11 }
+        },
+        {
+          "name": "Ephesus",
+          "localizedName": "אֶפֶסוֹס",
+          "latitude": 37.9395,
+          "longitude": 27.3410,
+          "year": 52,
+          "narrativeNote": "Paul leaves Priscilla and Aquila; he will return to Ephesus later.",
+          "scriptureReference": { "book": "Acts", "chapter": 18, "verse": 19 }
+        },
+        {
+          "name": "Antioch (Return)",
+          "latitude": 36.2048,
+          "longitude": 36.1619,
+          "year": 52,
+          "narrativeNote": "Paul returns and spends time strengthening the disciples.",
+          "scriptureReference": { "book": "Acts", "chapter": 18, "verse": 22 }
+        }
+      ]
+    },
+    {
+      "id": "paul-third",
+      "title": "Paul's 3rd Missionary Journey",
+      "subtitle": "Acts 18–21",
+      "summary": "Through Galatia and Ephesus, then homeward bound toward Jerusalem.",
+      "category": "Early Church",
+      "sortOrder": 140,
+      "checkpoints": [
+        {
+          "name": "Antioch (Syria)",
+          "localizedName": "אַנְטִיוֹכְיָה",
+          "latitude": 36.2048,
+          "longitude": 36.1619,
+          "year": 53,
+          "narrativeNote": "Paul sets out on his third journey through the region.",
+          "scriptureReference": { "book": "Acts", "chapter": 18, "verse": 23 }
+        },
+        {
+          "name": "Galatia Region",
+          "localizedName": "גָּלַטְיָה",
+          "latitude": 39.0000,
+          "longitude": 32.5000,
+          "year": 53,
+          "narrativeNote": "He strengthens all the disciples in Galatia and Phrygia.",
+          "scriptureReference": { "book": "Acts", "chapter": 18, "verse": 23 }
+        },
+        {
+          "name": "Ephesus",
+          "localizedName": "אֶפֶסוֹס",
+          "latitude": 37.9395,
+          "longitude": 27.3410,
+          "year": 54,
+          "narrativeNote": "Paul teaches daily for two years; the word spreads through Asia.",
+          "scriptureReference": { "book": "Acts", "chapter": 19, "verse": 10 }
+        },
+        {
+          "name": "Troas",
+          "localizedName": "טְרוֹאַס",
+          "latitude": 39.9570,
+          "longitude": 26.2390,
+          "year": 57,
+          "narrativeNote": "Paul raises Eutychus during an all-night teaching.",
+          "scriptureReference": { "book": "Acts", "chapter": 20, "verse": 9 }
+        },
+        {
+          "name": "Miletus",
+          "localizedName": "מִּילֶטוֹס",
+          "latitude": 37.5300,
+          "longitude": 27.2800,
+          "year": 57,
+          "narrativeNote": "Paul summons the Ephesian elders and charges them to shepherd the flock.",
+          "scriptureReference": { "book": "Acts", "chapter": 20, "verse": 17 }
+        },
+        {
+          "name": "Jerusalem",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": 57,
+          "narrativeNote": "Paul arrives in Jerusalem despite warnings along the way.",
+          "scriptureReference": { "book": "Acts", "chapter": 21, "verse": 17 }
+        },
+        {
+          "name": "Caesarea Maritima",
+          "localizedName": "קֵיסַרְיָה",
+          "latitude": 32.5000,
+          "longitude": 34.8900,
+          "year": 57,
+          "narrativeNote": "Paul is imprisoned and held at Caesarea for two years.",
+          "scriptureReference": { "book": "Acts", "chapter": 23, "verse": 33 }
+        }
+      ]
+    },
+    {
+      "id": "paul-rome",
+      "title": "Paul's Voyage to Rome",
+      "subtitle": "Acts 27–28",
+      "summary": "Shipwrecked on the way, Paul reaches Rome to proclaim the kingdom.",
+      "category": "Early Church",
+      "sortOrder": 150,
+      "checkpoints": [
+        {
+          "name": "Caesarea Maritima",
+          "localizedName": "קֵיסַרְיָה",
+          "latitude": 32.5000,
+          "longitude": 34.8900,
+          "year": 60,
+          "narrativeNote": "Paul appeals to Caesar and boards a ship for Italy.",
+          "scriptureReference": { "book": "Acts", "chapter": 25, "verse": 12 }
+        },
+        {
+          "name": "Crete",
+          "localizedName": "כְּרֵת",
+          "latitude": 35.2400,
+          "longitude": 24.8090,
+          "year": 60,
+          "narrativeNote": "The ship struggles against contrary winds near Fair Havens.",
+          "scriptureReference": { "book": "Acts", "chapter": 27, "verse": 8 }
+        },
+        {
+          "name": "Malta",
+          "localizedName": "מֶלִיטֵי",
+          "latitude": 35.9490,
+          "longitude": 14.3990,
+          "year": 60,
+          "narrativeNote": "All 276 aboard reach shore safely after the shipwreck.",
+          "scriptureReference": { "book": "Acts", "chapter": 28, "verse": 1 }
+        },
+        {
+          "name": "Rome",
+          "localizedName": "רוֹמָא",
+          "latitude": 41.9028,
+          "longitude": 12.4964,
+          "year": 60,
+          "narrativeNote": "Paul dwells two whole years preaching the kingdom of God unhindered.",
+          "scriptureReference": { "book": "Acts", "chapter": 28, "verse": 30 }
+        }
+      ]
+    }
+  ]
+}

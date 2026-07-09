@@ -1,0 +1,1127 @@
+{
+  "version": 1,
+  "verses": [
+    {
+      "book": "Genesis",
+      "chapter": 8,
+      "verse": 4,
+      "text": "The ship rested in the seventh month, on the seventeenth day of the month, on Ararat's mountains."
+    },
+    {
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 9,
+      "text": "Therefore its name was called Babel, because there Yahweh confused the language of all the earth. From there, Yahweh scattered them abroad on the surface of all the earth."
+    },
+    {
+      "book": "Genesis",
+      "chapter": 11,
+      "verse": 31,
+      "text": "Terah took Abram his son, Lot the son of Haran, his son's son, and Sarai his daughter-in-law, his son Abram's wife. They went from Ur of the Chaldees, to go into the land of Canaan. They came to Haran and lived there."
+    },
+    {
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 1,
+      "text": "Now Yahweh said to Abram, \"Get out of your country, and from your relatives, and from your father's house, to the land that I will show you.\""
+    },
+    {
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 4,
+      "text": "So Abram went, as Yahweh had spoken to him. Lot went with him. Abram was seventy-five years old when he departed out of Haran."
+    },
+    {
+      "book": "Genesis",
+      "chapter": 12,
+      "verse": 6,
+      "text": "Abram passed through the land to the place of Shechem, to the oak of Moreh. The Canaanite was then in the land."
+    },
+    {
+      "book": "Genesis",
+      "chapter": 19,
+      "verse": 24,
+      "text": "Then Yahweh rained on Sodom and on Gomorrah sulfur and fire from Yahweh out of the sky."
+    },
+    {
+      "book": "Genesis",
+      "chapter": 21,
+      "verse": 31,
+      "text": "Therefore he called that place Beersheba, because they both swore there."
+    },
+    {
+      "book": "Genesis",
+      "chapter": 23,
+      "verse": 2,
+      "text": "Sarah died in Kiriath Arba (that is, Hebron), in the land of Canaan. Abraham came to mourn for Sarah, and to weep for her."
+    },
+    {
+      "book": "Genesis",
+      "chapter": 28,
+      "verse": 19,
+      "text": "He called the name of that place Bethel, but the name of the city was Luz at the first."
+    },
+    {
+      "book": "Genesis",
+      "chapter": 35,
+      "verse": 27,
+      "text": "Jacob came to Isaac his father, to Mamre, to Kiriath Arba (which is Hebron), where Abraham and Isaac lived as foreigners."
+    },
+    {
+      "book": "Genesis",
+      "chapter": 41,
+      "verse": 46,
+      "text": "Joseph was thirty years old when he stood before Pharaoh king of Egypt. Joseph went out from the presence of Pharaoh, and went throughout all the land of Egypt."
+    },
+    {
+      "book": "Exodus",
+      "chapter": 1,
+      "verse": 11,
+      "text": "Therefore they set taskmasters over them to afflict them with their burdens. They built storage cities for Pharaoh: Pithom and Raamses."
+    },
+    {
+      "book": "Exodus",
+      "chapter": 12,
+      "verse": 37,
+      "text": "The children of Israel traveled from Rameses to Succoth, about six hundred thousand on foot who were men, besides children."
+    },
+    {
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 21,
+      "text": "Moses stretched out his hand over the sea, and Yahweh caused the sea to go back by a strong east wind all the night, and made the sea dry land, and the waters were divided."
+    },
+    {
+      "book": "Exodus",
+      "chapter": 14,
+      "verse": 22,
+      "text": "The children of Israel went into the middle of the sea on the dry ground, and the waters were a wall to them on their right hand, and on their left."
+    },
+    {
+      "book": "Exodus",
+      "chapter": 19,
+      "verse": 20,
+      "text": "Yahweh came down on Mount Sinai, to the top of the mountain. Yahweh called Moses to the top of the mountain, and Moses went up."
+    },
+    {
+      "book": "Numbers",
+      "chapter": 13,
+      "verse": 26,
+      "text": "They went and came to Moses, to Aaron, and to all the congregation of the children of Israel, to the wilderness of Paran, to Kadesh; and brought back word to them, and to all the congregation."
+    },
+    {
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 30,
+      "text": "We have shot at them. Heshbon has perished even to Dibon. We have laid waste even to Nophah, which reaches to Medeba."
+    },
+    {
+      "book": "Numbers",
+      "chapter": 22,
+      "verse": 1,
+      "text": "The children of Israel traveled, and encamped in the plains of Moab beyond the Jordan at Jericho."
+    },
+    {
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse": 19,
+      "text": "We traveled from Horeb, and went through all that great and terrible wilderness which you saw, by the way to the hill country of the Amorites, as Yahweh our God commanded us."
+    },
+    {
+      "book": "Deuteronomy",
+      "chapter": 3,
+      "verse": 11,
+      "text": "For only Og king of Bashan remained of the remnant of the Rephaim. Behold, his bedstead was a bedstead of iron. Isn't it in Rabbah of the children of Ammon?"
+    },
+    {
+      "book": "Deuteronomy",
+      "chapter": 5,
+      "verse": 2,
+      "text": "Yahweh our God made a covenant with us in Horeb."
+    },
+    {
+      "book": "Deuteronomy",
+      "chapter": 11,
+      "verse": 29,
+      "text": "It shall happen, when Yahweh your God brings you into the land where you go to possess it, that you shall set the blessing on Mount Gerizim, and the curse on Mount Ebal."
+    },
+    {
+      "book": "Deuteronomy",
+      "chapter": 34,
+      "verse": 1,
+      "text": "Moses went up from the plains of Moab to Mount Nebo, to the top of Pisgah, that is over against Jericho. Yahweh showed him all the land of Gilead, to Dan."
+    },
+    {
+      "book": "Deuteronomy",
+      "chapter": 34,
+      "verse": 8,
+      "text": "The children of Israel wept for Moses in the plains of Moab thirty days, until the days of weeping in the mourning for Moses were ended."
+    },
+    {
+      "book": "Joshua",
+      "chapter": 4,
+      "verse": 19,
+      "text": "The people came up out of the Jordan on the tenth day of the first month, and encamped in Gilgal, on the east border of Jericho."
+    },
+    {
+      "book": "Joshua",
+      "chapter": 6,
+      "verse": 20,
+      "text": "So the people shouted, and the priests blew the trumpets. When the people heard the sound of the trumpet, the people shouted with a great shout, and the wall fell down flat."
+    },
+    {
+      "book": "Joshua",
+      "chapter": 7,
+      "verse": 2,
+      "text": "Joshua sent men from Jericho to Ai, which is beside Beth Aven, on the east side of Bethel, and spoke to them, saying, \"Go up and spy out the land.\" The men went up and spied out Ai."
+    },
+    {
+      "book": "Joshua",
+      "chapter": 9,
+      "verse": 3,
+      "text": "But when the inhabitants of Gibeon heard what Joshua had done to Jericho and to Ai,"
+    },
+    {
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 8,
+      "text": "Yahweh delivered them into the hand of Israel, and they struck them, and chased them to great Sidon, and to Misrephoth Maim, and to the valley of Mizpeh eastward. They struck them until they left them no one remaining."
+    },
+    {
+      "book": "Joshua",
+      "chapter": 11,
+      "verse": 10,
+      "text": "Joshua turned back at that time, and took Hazor, and struck its king with the sword: for Hazor used to be the head of all those kingdoms."
+    },
+    {
+      "book": "Joshua",
+      "chapter": 18,
+      "verse": 1,
+      "text": "The whole congregation of the children of Israel assembled themselves together at Shiloh, and set up the Tent of Meeting there. The land was subdued before them."
+    },
+    {
+      "book": "Joshua",
+      "chapter": 19,
+      "verse": 29,
+      "text": "The border turned to Ramah, to the fortified city of Tyre; and the border turned to Hosah. It ended at the sea by the region of Achzib."
+    },
+    {
+      "book": "Joshua",
+      "chapter": 24,
+      "verse": 1,
+      "text": "Joshua gathered all the tribes of Israel to Shechem, and called for the elders of Israel, for their heads, for their judges, and for their officers; and they presented themselves before God."
+    },
+    {
+      "book": "Judges",
+      "chapter": 4,
+      "verse": 2,
+      "text": "Yahweh sold them into the hand of Jabin king of Canaan, who reigned in Hazor. The captain of his army was Sisera, who lived in Harosheth of the Gentiles."
+    },
+    {
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 19,
+      "text": "Kings came and fought, then the kings of Canaan fought at Taanach by the waters of Megiddo. They took no plunder of silver."
+    },
+    {
+      "book": "Judges",
+      "chapter": 14,
+      "verse": 19,
+      "text": "The Spirit of Yahweh came mightily on him, and he went down to Ashkelon, and struck thirty men of them, and took their plunder."
+    },
+    {
+      "book": "Judges",
+      "chapter": 16,
+      "verse": 1,
+      "text": "Samson went to Gaza, and saw there a prostitute, and went in to her."
+    },
+    {
+      "book": "Judges",
+      "chapter": 18,
+      "verse": 29,
+      "text": "They called the name of the city Dan, after the name of Dan their father, who was born to Israel; however the name of the city was Laish at the first."
+    },
+    {
+      "book": "Judges",
+      "chapter": 19,
+      "verse": 12,
+      "text": "His master said to him, \"We won't turn aside into the city of a foreigner that is not of the children of Israel; but we will pass over to Gibeah.\""
+    },
+    {
+      "book": "Ruth",
+      "chapter": 1,
+      "verse": 1,
+      "text": "In the days when the judges judged, there was a famine in the land. A certain man of Bethlehem Judah went to live in the country of Moab, he, and his wife, and his two sons."
+    },
+    {
+      "book": "1 Samuel",
+      "chapter": 1,
+      "verse": 1,
+      "text": "Now there was a certain man of Ramathaim Zophim, of the hill country of Ephraim, and his name was Elkanah, the son of Jeroham, the son of Elihu, the son of Tohu, the son of Zuph, an Ephraimite."
+    },
+    {
+      "book": "1 Samuel",
+      "chapter": 4,
+      "verse": 3,
+      "text": "When the people had come into the camp, the elders of Israel said, \"Why has Yahweh struck us today before the Philistines? Let's get the ark of Yahweh's covenant out of Shiloh and bring it to us, that it may come among us, and save us out of the hand of our enemies.\""
+    },
+    {
+      "book": "1 Samuel",
+      "chapter": 5,
+      "verse": 1,
+      "text": "Now the Philistines had taken God's ark, and they brought it from Ebenezer to Ashdod."
+    },
+    {
+      "book": "1 Samuel",
+      "chapter": 5,
+      "verse": 10,
+      "text": "So they sent God's ark to Ekron. As God's ark came into Ekron, the Ekronites cried out, saying, \"They have brought the ark of the God of Israel here to us, to kill us and our people.\""
+    },
+    {
+      "book": "1 Samuel",
+      "chapter": 7,
+      "verse": 5,
+      "text": "Samuel said, \"Gather all Israel to Mizpah, and I will pray for you to Yahweh.\""
+    },
+    {
+      "book": "1 Samuel",
+      "chapter": 10,
+      "verse": 26,
+      "text": "Saul also went to his house to Gibeah; and there went with him the army, whose hearts God had touched."
+    },
+    {
+      "book": "1 Samuel",
+      "chapter": 11,
+      "verse": 14,
+      "text": "Then Samuel said to the people, \"Come, and let us go to Gilgal, and renew the kingdom there.\""
+    },
+    {
+      "book": "1 Samuel",
+      "chapter": 17,
+      "verse": 4,
+      "text": "A champion out of the camp of the Philistines named Goliath, of Gath, whose height was six cubits and a span went out."
+    },
+    {
+      "book": "1 Samuel",
+      "chapter": 28,
+      "verse": 7,
+      "text": "Then Saul said to his servants, \"Seek me a woman who has a familiar spirit, that I may go to her, and inquire of her.\" His servants said to him, \"Behold, there is a woman who has a familiar spirit at En Dor.\""
+    },
+    {
+      "book": "1 Samuel",
+      "chapter": 31,
+      "verse": 1,
+      "text": "Now the Philistines fought against Israel, and the men of Israel fled from before the Philistines, and fell down slain on Mount Gilboa."
+    },
+    {
+      "book": "2 Samuel",
+      "chapter": 1,
+      "verse": 21,
+      "text": "You mountains of Gilboa, let there be no dew nor rain on you, neither fields of offerings; for there the shield of the mighty was defiled and cast away."
+    },
+    {
+      "book": "2 Samuel",
+      "chapter": 2,
+      "verse": 12,
+      "text": "Abner's men and David's men fought together."
+    },
+    {
+      "book": "2 Samuel",
+      "chapter": 5,
+      "verse": 7,
+      "text": "Nevertheless David took the stronghold of Zion. The same is the city of David."
+    },
+    {
+      "book": "1 Kings",
+      "chapter": 6,
+      "verse": 1,
+      "text": "In the four hundred and eightieth year after the children of Israel had come out of the land of Egypt, in the fourth year of Solomon's reign over Israel, in the month Ziv, which is the second month, he began to build Yahweh's house."
+    },
+    {
+      "book": "1 Kings",
+      "chapter": 9,
+      "verse": 15,
+      "text": "This is the reason of the levy which king Solomon raised, to build Yahweh's house, his own house, Millo, Jerusalem's wall, Hazor, Megiddo, and Gezer."
+    },
+    {
+      "book": "1 Kings",
+      "chapter": 10,
+      "verse": 22,
+      "text": "For the king had a fleet of ships of Tarshish at sea with Hiram's fleet. Once every three years the fleet of ships of Tarshish came, bringing gold, silver, ivory, apes, and peacocks."
+    },
+    {
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 29,
+      "text": "He set the one in Bethel, and the other he put in Dan."
+    },
+    {
+      "book": "1 Kings",
+      "chapter": 12,
+      "verse": 33,
+      "text": "He went up to the altar which he had made in Bethel on the fifteenth day in the eighth month, even in the month which he had devised of his own heart; and he ordained a feast for the children of Israel, and went up to the altar, to burn incense."
+    },
+    {
+      "book": "1 Kings",
+      "chapter": 16,
+      "verse": 24,
+      "text": "He bought the hill Samaria of Shemer for two talents of silver; and he built on the hill, and called the name of the city which he built Samaria, after the name of Shemer, the owner of the hill."
+    },
+    {
+      "book": "1 Kings",
+      "chapter": 18,
+      "verse": 19,
+      "text": "Now therefore send, and gather to me all Israel to Mount Carmel, and four hundred fifty of the prophets of Baal, and four hundred of the prophets of the Asherah, who eat at Jezebel's table."
+    },
+    {
+      "book": "1 Kings",
+      "chapter": 21,
+      "verse": 1,
+      "text": "After these things, Naboth the Jezreelite had a vineyard, which was in Jezreel, next to the palace of Ahab king of Samaria."
+    },
+    {
+      "book": "2 Kings",
+      "chapter": 16,
+      "verse": 9,
+      "text": "The king of Assyria listened to him; and the king of Assyria went up to Damascus, and took it, and carried its people captive to Kir, and killed Rezin."
+    },
+    {
+      "book": "2 Kings",
+      "chapter": 17,
+      "verse": 6,
+      "text": "In the ninth year of Hoshea the king of Assyria took Samaria, and carried Israel away to Assyria, and placed them in Halah, and on the Habor, the river of Gozan, and in the cities of the Medes."
+    },
+    {
+      "book": "2 Kings",
+      "chapter": 18,
+      "verse": 14,
+      "text": "Hezekiah king of Judah sent to the king of Assyria to Lachish, saying, \"I have offended; return from me. That which you put on me, I will bear.\" The king of Assyria appointed to Hezekiah king of Judah three hundred talents of silver and thirty talents of gold."
+    },
+    {
+      "book": "2 Kings",
+      "chapter": 25,
+      "verse": 1,
+      "text": "In the ninth year of his reign, in the tenth month, in the tenth day of the month, Nebuchadnezzar king of Babylon came, he and all his army, against Jerusalem, and encamped against it."
+    },
+    {
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 2,
+      "text": "Beautiful in elevation, the joy of the whole earth, is Mount Zion, on the north sides, the city of the great King."
+    },
+    {
+      "book": "Psalm",
+      "chapter": 122,
+      "verse": 3,
+      "text": "Jerusalem, that is built as a city that is compact together;"
+    },
+    {
+      "book": "Psalm",
+      "chapter": 137,
+      "verse": 1,
+      "text": "By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion."
+    },
+    {
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 3,
+      "text": "Many peoples shall go and say, \"Come, let's go up to the mountain of Yahweh, to the house of the God of Jacob; and he will teach us of his ways, and we will walk in his paths.\" For out of Zion the law shall go out, and Yahweh's word from Jerusalem."
+    },
+    {
+      "book": "Isaiah",
+      "chapter": 15,
+      "verse": 2,
+      "text": "They have gone up to Bayith, and to Dibon, to the high places, to weep. Moab wails over Nebo and over Medeba."
+    },
+    {
+      "book": "Jeremiah",
+      "chapter": 1,
+      "verse": 1,
+      "text": "The words of Jeremiah the son of Hilkiah, one of the priests who were in Anathoth in the land of Benjamin."
+    },
+    {
+      "book": "Jeremiah",
+      "chapter": 6,
+      "verse": 1,
+      "text": "Flee for safety, you children of Benjamin, out of the middle of Jerusalem! Blow the trumpet in Tekoa, and raise up a signal on Beth Haccherem; for evil looks out from the north, and a great destruction."
+    },
+    {
+      "book": "Jeremiah",
+      "chapter": 40,
+      "verse": 6,
+      "text": "Then Jeremiah went to Gedaliah the son of Ahikam to Mizpah, and lived with him among the people who were left in the land."
+    },
+    {
+      "book": "Jeremiah",
+      "chapter": 49,
+      "verse": 2,
+      "text": "Therefore behold, the days come, says Yahweh, that I will cause an alarm of war to be heard against Rabbah of the children of Ammon."
+    },
+    {
+      "book": "Ezekiel",
+      "chapter": 26,
+      "verse": 3,
+      "text": "therefore thus says the Lord Yahweh, 'Behold, I am against you, Tyre, and will cause many nations to come up against you, as the sea causes its waves to come up.'"
+    },
+    {
+      "book": "Daniel",
+      "chapter": 1,
+      "verse": 1,
+      "text": "In the third year of the reign of Jehoiakim king of Judah, Nebuchadnezzar king of Babylon came to Jerusalem and besieged it."
+    },
+    {
+      "book": "Daniel",
+      "chapter": 8,
+      "verse": 2,
+      "text": "I saw in the vision; now it was so, that when I saw, I was in the citadel of Susa, which is in the province of Elam."
+    },
+    {
+      "book": "Hosea",
+      "chapter": 1,
+      "verse": 1,
+      "text": "Yahweh's word that came to Hosea the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel."
+    },
+    {
+      "book": "Joel",
+      "chapter": 1,
+      "verse": 1,
+      "text": "Yahweh's word that came to Joel the son of Pethuel."
+    },
+    {
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 1,
+      "text": "The words of Amos, who was among the herdsmen of Tekoa, which he saw concerning Israel in the days of Uzziah king of Judah, and in the days of Jeroboam the son of Joash king of Israel, two years before the earthquake."
+    },
+    {
+      "book": "Amos",
+      "chapter": 1,
+      "verse": 8,
+      "text": "I will cut off the inhabitant from Ashdod, and him who holds the scepter from Ashkelon; and I will turn my hand against Ekron; and the remnant of the Philistines will perish,\" says the Lord Yahweh."
+    },
+    {
+      "book": "Amos",
+      "chapter": 5,
+      "verse": 5,
+      "text": "but don't seek Bethel, nor enter into Gilgal, and don't pass to Beersheba: for Gilgal will surely go into captivity, and Bethel will come to nothing."
+    },
+    {
+      "book": "Amos",
+      "chapter": 6,
+      "verse": 2,
+      "text": "Go to Calneh, and see; and from there go to Hamath the great; then go down to Gath of the Philistines. are they better than these kingdoms? or is their border greater than your border?"
+    },
+    {
+      "book": "Obadiah",
+      "chapter": 1,
+      "verse": 1,
+      "text": "The vision of Obadiah. This is what the Lord Yahweh says about Edom."
+    },
+    {
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 2,
+      "text": "Arise, go to Nineveh, that great city, and preach against it, for their wickedness has come up before me."
+    },
+    {
+      "book": "Jonah",
+      "chapter": 1,
+      "verse": 3,
+      "text": "But Jonah rose up to flee to Tarshish from the presence of Yahweh. He went down to Joppa, and found a ship going to Tarshish; so he paid its fare, and went down into it, to go with them to Tarshish from the presence of Yahweh."
+    },
+    {
+      "book": "Micah",
+      "chapter": 1,
+      "verse": 13,
+      "text": "Harness the chariot to the swift steed, inhabitant of Lachish. She was the beginning of sin to the daughter of Zion; for the transgressions of Israel were found in you."
+    },
+    {
+      "book": "Micah",
+      "chapter": 5,
+      "verse": 2,
+      "text": "But you, Bethlehem Ephrathah, being small among the clans of Judah, yet out of you one will come out to me that is to be ruler in Israel; whose goings out are from of old, from ancient times."
+    },
+    {
+      "book": "Nahum",
+      "chapter": 1,
+      "verse": 1,
+      "text": "A revelation about Nineveh. The book of the vision of Nahum the Elkoshite."
+    },
+    {
+      "book": "Zephaniah",
+      "chapter": 2,
+      "verse": 4,
+      "text": "For Gaza will be forsaken, and Ashkelon a desolation. They will drive out Ashdod at noonday, and Ekron will be rooted up."
+    },
+    {
+      "book": "Malachi",
+      "chapter": 1,
+      "verse": 3,
+      "text": "but Esau I hated, and made his mountains a desolation, and gave his heritage to the jackals of the wilderness."
+    },
+    {
+      "book": "Matthew",
+      "chapter": 2,
+      "verse": 1,
+      "text": "Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying,"
+    },
+    {
+      "book": "Matthew",
+      "chapter": 2,
+      "verse": 18,
+      "text": "\"A voice was heard in Ramah, lamentation, weeping and great mourning, Rachel weeping for her children; she wouldn't be comforted, because they are no more.\""
+    },
+    {
+      "book": "Matthew",
+      "chapter": 2,
+      "verse": 23,
+      "text": "and came and lived in a city called Nazareth; that it might be fulfilled which was spoken through the prophets: \"He will be called a Nazarene.\""
+    },
+    {
+      "book": "Matthew",
+      "chapter": 3,
+      "verse": 1,
+      "text": "In those days, John the Baptizer came, preaching in the wilderness of Judea, saying,"
+    },
+    {
+      "book": "Matthew",
+      "chapter": 3,
+      "verse": 13,
+      "text": "Then Jesus came from Galilee to the Jordan to John, to be baptized by him."
+    },
+    {
+      "book": "Matthew",
+      "chapter": 4,
+      "verse": 13,
+      "text": "Leaving Nazareth, he came and lived in Capernaum, which is by the sea, in the region of Zebulun and Naphtali,"
+    },
+    {
+      "book": "Matthew",
+      "chapter": 4,
+      "verse": 18,
+      "text": "Walking by the sea of Galilee, he saw two brothers: Simon, who is called Peter, and Andrew, his brother, casting a net into the sea; for they were fishermen."
+    },
+    {
+      "book": "Matthew",
+      "chapter": 11,
+      "verse": 21,
+      "text": "Woe to you, Chorazin! Woe to you, Bethsaida! For if the mighty works had been done in Tyre and Sidon which were done in you, they would have repented long ago in sackcloth and ashes."
+    },
+    {
+      "book": "Matthew",
+      "chapter": 15,
+      "verse": 21,
+      "text": "Jesus went out from there, and withdrew into the region of Tyre and Sidon."
+    },
+    {
+      "book": "Matthew",
+      "chapter": 16,
+      "verse": 13,
+      "text": "Now when Jesus came into the parts of Caesarea Philippi, he asked his disciples, saying, \"Who do men say that I, the Son of Man, am?\""
+    },
+    {
+      "book": "Matthew",
+      "chapter": 17,
+      "verse": 1,
+      "text": "After six days, Jesus took with him Peter, James, and John his brother, and brought them up into a high mountain by themselves."
+    },
+    {
+      "book": "Matthew",
+      "chapter": 21,
+      "verse": 10,
+      "text": "When he had come into Jerusalem, all the city was stirred up, saying, \"Who is this?\""
+    },
+    {
+      "book": "Matthew",
+      "chapter": 24,
+      "verse": 3,
+      "text": "As he sat on the Mount of Olives, the disciples came to him privately, saying, \"Tell us, when will these things be? What is the sign of your coming, and of the end of the age?\""
+    },
+    {
+      "book": "Matthew",
+      "chapter": 27,
+      "verse": 33,
+      "text": "They came to a place called \"Golgotha\", that is to say, \"The place of a skull.\""
+    },
+    {
+      "book": "Mark",
+      "chapter": 1,
+      "verse": 4,
+      "text": "John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins."
+    },
+    {
+      "book": "Mark",
+      "chapter": 2,
+      "verse": 1,
+      "text": "When he entered again into Capernaum after some days, it was heard that he was in the house."
+    },
+    {
+      "book": "Mark",
+      "chapter": 4,
+      "verse": 39,
+      "text": "He awoke, and rebuked the wind, and said to the sea, \"Peace! Be still!\" The wind ceased, and there was a great calm."
+    },
+    {
+      "book": "Mark",
+      "chapter": 7,
+      "verse": 24,
+      "text": "From there he arose, and went away into the borders of Tyre and Sidon."
+    },
+    {
+      "book": "Mark",
+      "chapter": 8,
+      "verse": 27,
+      "text": "Jesus went out, with his disciples, into the villages of Caesarea Philippi."
+    },
+    {
+      "book": "Mark",
+      "chapter": 9,
+      "verse": 2,
+      "text": "After six days Jesus took with him Peter, James, and John, and brought them up onto a high mountain privately by themselves, and he was changed into another form in front of them."
+    },
+    {
+      "book": "Luke",
+      "chapter": 2,
+      "verse": 39,
+      "text": "When they had accomplished all things that were according to the law of the Lord, they returned into Galilee, to their own city, Nazareth."
+    },
+    {
+      "book": "Luke",
+      "chapter": 19,
+      "verse": 1,
+      "text": "He entered and was passing through Jericho."
+    },
+    {
+      "book": "Luke",
+      "chapter": 22,
+      "verse": 39,
+      "text": "He came out, and went, as his custom was, to the Mount of Olives. His disciples also followed him."
+    },
+    {
+      "book": "Luke",
+      "chapter": 24,
+      "verse": 13,
+      "text": "Behold, two of them were going that very day to a village named Emmaus, which was sixty stadia from Jerusalem."
+    },
+    {
+      "book": "John",
+      "chapter": 1,
+      "verse": 28,
+      "text": "These things were done in Bethany beyond the Jordan, where John was baptizing."
+    },
+    {
+      "book": "John",
+      "chapter": 1,
+      "verse": 44,
+      "text": "Now Philip was from Bethsaida, of the city of Andrew and Peter."
+    },
+    {
+      "book": "John",
+      "chapter": 4,
+      "verse": 5,
+      "text": "So he came to a city of Samaria, called Sychar, near the parcel of ground that Jacob gave to his son, Joseph."
+    },
+    {
+      "book": "John",
+      "chapter": 4,
+      "verse": 20,
+      "text": "Our fathers worshiped in this mountain, and you Jews say that in Jerusalem is the place where people ought to worship."
+    },
+    {
+      "book": "John",
+      "chapter": 19,
+      "verse": 17,
+      "text": "He went out, bearing his cross, to the place called \"The Place of a Skull\", which is called in Hebrew, \"Golgotha\","
+    },
+    {
+      "book": "Acts",
+      "chapter": 1,
+      "verse": 12,
+      "text": "Then they returned to Jerusalem from the mountain called Olivet, which is near Jerusalem, a Sabbath day's journey away."
+    },
+    {
+      "book": "Acts",
+      "chapter": 8,
+      "verse": 26,
+      "text": "But an angel of the Lord spoke to Philip, saying, \"Arise, and go toward the south to the way that goes down from Jerusalem to Gaza. This is a desert.\""
+    },
+    {
+      "book": "Acts",
+      "chapter": 9,
+      "verse": 3,
+      "text": "As he traveled, he got close to Damascus, and suddenly a light from the sky shone around him."
+    },
+    {
+      "book": "Acts",
+      "chapter": 9,
+      "verse": 36,
+      "text": "Now there was at Joppa a certain disciple named Tabitha, which when translated, means Dorcas. This woman was full of good works and acts of mercy which she did."
+    },
+    {
+      "book": "Acts",
+      "chapter": 10,
+      "verse": 1,
+      "text": "Now there was a certain man in Caesarea, Cornelius by name, a centurion of what was called the Italian Regiment,"
+    },
+    {
+      "book": "Acts",
+      "chapter": 11,
+      "verse": 26,
+      "text": "When he had found him, he brought him to Antioch. For a whole year they were gathered together with the assembly, and taught many people. The disciples were first called Christians in Antioch."
+    },
+    {
+      "book": "Acts",
+      "chapter": 13,
+      "verse": 1,
+      "text": "Now in the assembly that was at Antioch there were some prophets and teachers: Barnabas, Simeon who was called Niger, Lucius of Cyrene, Manaen the foster brother of Herod the tetrarch, and Saul."
+    },
+    {
+      "book": "Acts",
+      "chapter": 13,
+      "verse": 5,
+      "text": "When they were at Salamis, they proclaimed God's word in the synagogues of the Jews. They had also John as their attendant."
+    },
+    {
+      "book": "Acts",
+      "chapter": 13,
+      "verse": 6,
+      "text": "When they had gone through the island to Paphos, they found a certain sorcerer, a false prophet, a Jew, whose name was Bar Jesus,"
+    },
+    {
+      "book": "Acts",
+      "chapter": 13,
+      "verse": 13,
+      "text": "Now Paul and his company set sail from Paphos, and came to Perga in Pamphylia. John departed from them and returned to Jerusalem."
+    },
+    {
+      "book": "Acts",
+      "chapter": 13,
+      "verse": 14,
+      "text": "But they, passing on from Perga, came to Antioch of Pisidia. They went into the synagogue on the Sabbath day, and sat down."
+    },
+    {
+      "book": "Acts",
+      "chapter": 14,
+      "verse": 1,
+      "text": "In Iconium, they entered together into the synagogue of the Jews, and so spoke that a great multitude both of Jews and of Greeks believed."
+    },
+    {
+      "book": "Acts",
+      "chapter": 14,
+      "verse": 6,
+      "text": "they became aware of it, and fled to the cities of Lycaonia, Lystra, Derbe, and the region around there."
+    },
+    {
+      "book": "Acts",
+      "chapter": 14,
+      "verse": 20,
+      "text": "But as the disciples stood around him, he rose up, and entered into the city. On the next day he went out with Barnabas to Derbe."
+    },
+    {
+      "book": "Acts",
+      "chapter": 16,
+      "verse": 1,
+      "text": "He came to Derbe and Lystra: and behold, a certain disciple was there, named Timothy, the son of a Jewess who believed; but his father was a Greek."
+    },
+    {
+      "book": "Acts",
+      "chapter": 16,
+      "verse": 6,
+      "text": "When they had gone through the region of Phrygia and Galatia, they were forbidden by the Holy Spirit to speak the word in Asia."
+    },
+    {
+      "book": "Acts",
+      "chapter": 16,
+      "verse": 8,
+      "text": "So passing by Mysia, they came down to Troas."
+    },
+    {
+      "book": "Acts",
+      "chapter": 16,
+      "verse": 12,
+      "text": "and from there to Philippi, which is a city of Macedonia, the foremost of the district, a Roman colony. We were staying some days in this city."
+    },
+    {
+      "book": "Acts",
+      "chapter": 17,
+      "verse": 1,
+      "text": "Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where there was a Jewish synagogue."
+    },
+    {
+      "book": "Acts",
+      "chapter": 17,
+      "verse": 10,
+      "text": "The brothers immediately sent Paul and Silas away by night to Beroea. When they arrived, they went into the Jewish synagogue."
+    },
+    {
+      "book": "Acts",
+      "chapter": 17,
+      "verse": 16,
+      "text": "Now while Paul waited for them at Athens, his spirit was provoked within him as he saw the city full of idols."
+    },
+    {
+      "book": "Acts",
+      "chapter": 18,
+      "verse": 1,
+      "text": "After these things he left Athens, and went to Corinth."
+    },
+    {
+      "book": "Acts",
+      "chapter": 19,
+      "verse": 1,
+      "text": "While Apollos was at Corinth, Paul, having passed through the upper country, came to Ephesus, and found certain disciples."
+    },
+    {
+      "book": "Acts",
+      "chapter": 20,
+      "verse": 17,
+      "text": "From Miletus he sent to Ephesus, and called to himself the elders of the assembly."
+    },
+    {
+      "book": "Acts",
+      "chapter": 23,
+      "verse": 23,
+      "text": "He called to himself two of the centurions, and said, \"Prepare two hundred soldiers to go as far as Caesarea, with seventy horsemen, and two hundred men armed with spears, at the third hour of the night.\""
+    },
+    {
+      "book": "Acts",
+      "chapter": 27,
+      "verse": 7,
+      "text": "When we had sailed slowly many days, and had come with difficulty opposite Cnidus, the wind not allowing us further, we sailed under the lee of Crete, opposite Salmone."
+    },
+    {
+      "book": "Acts",
+      "chapter": 28,
+      "verse": 1,
+      "text": "When we had escaped, then they learned that the island was called Malta."
+    },
+    {
+      "book": "Acts",
+      "chapter": 28,
+      "verse": 16,
+      "text": "When we entered into Rome, the centurion delivered the prisoners to the captain of the guard, but Paul was allowed to stay by himself with the soldier who guarded him."
+    },
+    {
+      "book": "Romans",
+      "chapter": 1,
+      "verse": 7,
+      "text": "to all who are in Rome, beloved of God, called to be saints: Grace to you and peace from God our Father and the Lord Jesus Christ."
+    },
+    {
+      "book": "1 Corinthians",
+      "chapter": 1,
+      "verse": 2,
+      "text": "to the assembly of God which is at Corinth; those who are sanctified in Christ Jesus, called saints, with all who call on the name of our Lord Jesus Christ in every place, both theirs and ours:"
+    },
+    {
+      "book": "2 Corinthians",
+      "chapter": 1,
+      "verse": 1,
+      "text": "Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother, to the assembly of God which is at Corinth, with all the saints who are in the whole of Achaia:"
+    },
+    {
+      "book": "2 Corinthians",
+      "chapter": 2,
+      "verse": 12,
+      "text": "Now when I came to Troas for the Good News of Christ, and when a door was opened to me in the Lord,"
+    },
+    {
+      "book": "Galatians",
+      "chapter": 1,
+      "verse": 2,
+      "text": "and all the brothers who are with me, to the assemblies of Galatia:"
+    },
+    {
+      "book": "Galatians",
+      "chapter": 1,
+      "verse": 17,
+      "text": "nor did I go up to Jerusalem to those who were apostles before me, but I went away into Arabia. Then I returned again to Damascus."
+    },
+    {
+      "book": "Galatians",
+      "chapter": 2,
+      "verse": 11,
+      "text": "But when Peter came to Antioch, I resisted him to his face, because he stood condemned."
+    },
+    {
+      "book": "Ephesians",
+      "chapter": 1,
+      "verse": 1,
+      "text": "Paul, an apostle of Christ Jesus through the will of God, to the saints who are at Ephesus, and the faithful in Christ Jesus:"
+    },
+    {
+      "book": "Philippians",
+      "chapter": 1,
+      "verse": 1,
+      "text": "Paul and Timothy, servants of Jesus Christ; to all the saints in Christ Jesus who are at Philippi, with the overseers and servants:"
+    },
+    {
+      "book": "Colossians",
+      "chapter": 1,
+      "verse": 2,
+      "text": "to the saints and faithful brothers in Christ at Colossae: Grace to you and peace from God our Father and the Lord Jesus Christ."
+    },
+    {
+      "book": "Colossians",
+      "chapter": 4,
+      "verse": 16,
+      "text": "When this letter has been read among you, cause it to be read also in the assembly of the Laodiceans; and that you also read the letter from Laodicea."
+    },
+    {
+      "book": "1 Thessalonians",
+      "chapter": 1,
+      "verse": 1,
+      "text": "Paul, Silvanus, and Timothy, to the assembly of the Thessalonians in God the Father and the Lord Jesus Christ: Grace to you and peace from God our Father and the Lord Jesus Christ."
+    },
+    {
+      "book": "2 Timothy",
+      "chapter": 1,
+      "verse": 17,
+      "text": "but when he was in Rome, he sought me diligently, and found me"
+    },
+    {
+      "book": "2 Timothy",
+      "chapter": 3,
+      "verse": 11,
+      "text": "persecutions, and sufferings: those things that happened to me at Antioch, Iconium, and Lystra. I endured those persecutions. The Lord delivered me out of them all."
+    },
+    {
+      "book": "2 Timothy",
+      "chapter": 4,
+      "verse": 20,
+      "text": "Erastus remained at Corinth, but I left Trophimus at Miletus sick."
+    },
+    {
+      "book": "Titus",
+      "chapter": 1,
+      "verse": 5,
+      "text": "I left you in Crete for this reason, that you would set in order the things that were lacking, and appoint elders in every city, as I directed you;"
+    },
+    {
+      "book": "Philemon",
+      "chapter": 1,
+      "verse": 1,
+      "text": "Paul, a prisoner of Christ Jesus, and Timothy our brother, to Philemon, our beloved fellow worker,"
+    },
+    {
+      "book": "Hebrews",
+      "chapter": 12,
+      "verse": 22,
+      "text": "But you have come to Mount Zion, and to the city of the living God, the heavenly Jerusalem, and to innumerable multitudes of angels,"
+    },
+    {
+      "book": "James",
+      "chapter": 1,
+      "verse": 1,
+      "text": "James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are in the Dispersion: Greetings."
+    },
+    {
+      "book": "1 Peter",
+      "chapter": 1,
+      "verse": 1,
+      "text": "Peter, an apostle of Jesus Christ, to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia,"
+    },
+    {
+      "book": "2 Peter",
+      "chapter": 1,
+      "verse": 1,
+      "text": "Simon Peter, a servant and apostle of Jesus Christ, to those who have obtained a like precious faith with us in the righteousness of our God and Savior, Jesus Christ:"
+    },
+    {
+      "book": "1 John",
+      "chapter": 1,
+      "verse": 1,
+      "text": "That which was from the beginning, that which we have heard, that which we have seen with our eyes, that which we saw, and our hands touched, concerning the Word of life"
+    },
+    {
+      "book": "2 John",
+      "chapter": 1,
+      "verse": 1,
+      "text": "The elder, to the chosen lady and her children, whom I love in truth; and not I only, but also all those who know the truth;"
+    },
+    {
+      "book": "3 John",
+      "chapter": 1,
+      "verse": 1,
+      "text": "The elder to Gaius the beloved, whom I love in truth."
+    },
+    {
+      "book": "Jude",
+      "chapter": 1,
+      "verse": 1,
+      "text": "Jude, a servant of Jesus Christ, and brother of James, to those who are called, sanctified by God the Father, and kept for Jesus Christ:"
+    },
+    {
+      "book": "Revelation",
+      "chapter": 1,
+      "verse": 9,
+      "text": "I John, your brother and partner with you in the oppression, Kingdom, and perseverance in Christ Jesus, was on the isle that is called Patmos because of God's Word and the testimony of Jesus Christ."
+    },
+    {
+      "book": "Revelation",
+      "chapter": 2,
+      "verse": 1,
+      "text": "To the angel of the assembly in Ephesus write: \"He who holds the seven stars in his right hand, he who walks among the seven golden lamp stands says these things:"
+    },
+    {
+      "book": "Revelation",
+      "chapter": 2,
+      "verse": 8,
+      "text": "To the angel of the assembly in Smyrna write: \"The first and the last, who was dead, and has lived says these things:"
+    },
+    {
+      "book": "Revelation",
+      "chapter": 2,
+      "verse": 12,
+      "text": "To the angel of the assembly in Pergamum write: \"He who has the sharp two-edged sword says these things:"
+    },
+    {
+      "book": "Revelation",
+      "chapter": 2,
+      "verse": 18,
+      "text": "To the angel of the assembly in Thyatira write: \"The Son of God, who has his eyes like a flame of fire, and his feet are like burnished brass, says these things:"
+    },
+    {
+      "book": "Revelation",
+      "chapter": 3,
+      "verse": 1,
+      "text": "To the angel of the assembly in Sardis write: \"He who has the seven Spirits of God, and the seven stars says these things: \"I know your works, that you have a reputation of being alive, but you are dead."
+    },
+    {
+      "book": "Revelation",
+      "chapter": 3,
+      "verse": 7,
+      "text": "To the angel of the assembly in Philadelphia write: \"He who is holy, he who is true, he who has the key of David, he who opens and no one can shut, and who shuts and no one opens, says these things:"
+    },
+    {
+      "book": "Revelation",
+      "chapter": 3,
+      "verse": 14,
+      "text": "To the angel of the assembly in Laodicea write: \"The Amen, the Faithful and True Witness, the Beginning of God's creation, says these things:"
+    },
+    {
+      "book": "Revelation",
+      "chapter": 16,
+      "verse": 16,
+      "text": "He gathered them together into the place which is called in Hebrew, Megiddo."
+    },
+    {
+      "book": "Esther",
+      "chapter": 1,
+      "verse": 2,
+      "text": "in those days, when the King Ahasuerus sat on the throne of his kingdom, which was in Shushan the palace,"
+    },
+    {
+      "book": "Nehemiah",
+      "chapter": 1,
+      "verse": 1,
+      "text": "The words of Nehemiah the son of Hacaliah. Now in the month Chislev, in the twentieth year, as I was in Susa the palace,"
+    },
+    {
+      "book": "Luke",
+      "chapter": 2,
+      "verse": 4,
+      "text": "Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David's city, which is called Bethlehem, because he was of the house and family of David;"
+    }
+  ]
+}
