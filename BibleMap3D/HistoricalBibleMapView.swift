@@ -85,6 +85,17 @@ private final class JourneyTrailPolyline: NSObject, MKOverlay {
 
 // MARK: - Annotations
 
+private final class HistoricalFeatureLabelAnnotation: NSObject, MKAnnotation {
+    let feature: HistoricalMapFeature
+
+    var coordinate: CLLocationCoordinate2D { feature.labelCoordinate }
+    var title: String? { feature.displayLabel }
+
+    init(feature: HistoricalMapFeature) {
+        self.feature = feature
+    }
+}
+
 private final class BiblicalLocationAnnotation: NSObject, MKAnnotation {
     let location: BiblicalLocation
 
@@ -179,12 +190,15 @@ private final class HostedAnnotationView<Content: View>: MKAnnotationView {
             hostingController.view.frame = CGRect(origin: .zero, size: size)
         } else {
             let controller = UIHostingController(rootView: content)
+            controller.overrideUserInterfaceStyle = .dark
             controller.view.backgroundColor = .clear
             controller.view.frame = CGRect(origin: .zero, size: size)
             controller.view.isUserInteractionEnabled = false
             addSubview(controller.view)
             hostingController = controller
         }
+
+        hostingController?.overrideUserInterfaceStyle = .dark
 
         frame.size = size
     }
@@ -216,42 +230,55 @@ struct HistoricalBibleMapView: UIViewRepresentable {
 
     var onLocationTapped: (BiblicalLocation) -> Void
     var onCinematicFlightComplete: (_ advancesCheckpoint: Bool) -> Void
+    var onMapReady: (() -> Void)?
 
     func makeCoordinator() -> Coordinator {
         Coordinator(
             features: historicalFeatures,
             onLocationTapped: onLocationTapped,
-            onCinematicFlightComplete: onCinematicFlightComplete
+            onCinematicFlightComplete: onCinematicFlightComplete,
+            onMapReady: onMapReady
         )
     }
 
     func makeUIView(context: Context) -> MKMapView {
         let mapView = CompassInsetMapView(frame: .zero)
         mapView.delegate = context.coordinator
-
-        HistoricalMapViewConfiguration.configureBaseMap(mapView)
-
-        if !context.coordinator.hasSetInitialCamera {
-            let camera = MKMapCamera(
-                lookingAtCenter: BiblicalMapDefaults.center,
-                fromDistance: BiblicalMapDefaults.cameraDistance,
-                pitch: BiblicalMapDefaults.cameraPitch,
-                heading: 0
-            )
-            mapView.setCamera(camera, animated: false)
-            context.coordinator.hasSetInitialCamera = true
-        }
-
-        context.coordinator.vectorController.applyYear(currentYear, on: mapView)
+        mapView.backgroundColor = UIColor(red: 0.08, green: 0.09, blue: 0.14, alpha: 1)
         return mapView
     }
 
     func updateUIView(_ mapView: MKMapView, context: Context) {
         let coordinator = context.coordinator
 
-        coordinator.vectorController.syncFeatures(historicalFeatures)
-        if !coordinator.isAnimatingCinematicFlight {
+        if !coordinator.hasConfiguredBaseMap {
+            coordinator.hasConfiguredBaseMap = true
+            HistoricalMapViewConfiguration.configureInitialMap(mapView)
+
+            if !coordinator.hasSetInitialCamera {
+                let camera = MKMapCamera(
+                    lookingAtCenter: BiblicalMapDefaults.center,
+                    fromDistance: BiblicalMapDefaults.cameraDistance,
+                    pitch: BiblicalMapDefaults.cameraPitch,
+                    heading: 0
+                )
+                mapView.setCamera(camera, animated: false)
+                coordinator.hasSetInitialCamera = true
+            }
+
             coordinator.vectorController.applyYear(currentYear, on: mapView)
+        }
+
+        coordinator.onLocationTapped = onLocationTapped
+        coordinator.onCinematicFlightComplete = onCinematicFlightComplete
+        coordinator.onMapReady = onMapReady
+
+        coordinator.vectorController.syncFeatures(historicalFeatures, on: mapView)
+        if historicalFeatures.isEmpty {
+            coordinator.clearFeatureLabels(on: mapView)
+        } else if !coordinator.isAnimatingCinematicFlight {
+            coordinator.vectorController.applyYear(currentYear, on: mapView, allowSameYear: true)
+            coordinator.syncFeatureLabels(historicalFeatures, year: currentYear, on: mapView)
         }
 
         coordinator.syncLocations(
@@ -317,7 +344,17 @@ struct HistoricalBibleMapView: UIViewRepresentable {
         private var locationAnnotations: [UUID: BiblicalLocationAnnotation] = [:]
         private var alternativeAnnotations: [UUID: AlternativeSiteAnnotation] = [:]
         private var checkpointAnnotations: [UUID: JourneyCheckpointAnnotation] = [:]
+        private var featureLabelAnnotations: [String: HistoricalFeatureLabelAnnotation] = [:]
         private var trailOverlays: [JourneyTrailPolyline] = []
+
+        // Retained so label visibility can be re-evaluated on zoom without a year change.
+        private var labelFeatures: [HistoricalMapFeature] = []
+        private var labelYear: Double = 0
+
+        /// City-scale border labels that clutter the map once the border shrinks
+        /// to a dot surrounded by location pins. Hidden above `cityLabelMaxAltitude`.
+        private static let zoomRestrictedLabelIDs: Set<String> = ["jerusalem-walls"]
+        private static let cityLabelMaxAltitude: CLLocationDistance = 200_000
 
         private var selectedLocationID: UUID?
         private var currentJourneyCheckpointIndex = 0
@@ -338,22 +375,73 @@ struct HistoricalBibleMapView: UIViewRepresentable {
 
         var displayedTrail: [CLLocationCoordinate2D] = []
         fileprivate var hasSetInitialCamera = false
+        fileprivate var hasConfiguredBaseMap = false
         var isAnimatingCinematicFlight: Bool { flightAnimator != nil }
 
-        private let onLocationTapped: (BiblicalLocation) -> Void
-        private let onCinematicFlightComplete: (_ advancesCheckpoint: Bool) -> Void
+        var onLocationTapped: (BiblicalLocation) -> Void
+        var onCinematicFlightComplete: (_ advancesCheckpoint: Bool) -> Void
+        var onMapReady: (() -> Void)?
+        private var hasReportedMapReady = false
 
         init(
             features: [HistoricalMapFeature],
             onLocationTapped: @escaping (BiblicalLocation) -> Void,
-            onCinematicFlightComplete: @escaping (_ advancesCheckpoint: Bool) -> Void
+            onCinematicFlightComplete: @escaping (_ advancesCheckpoint: Bool) -> Void,
+            onMapReady: (() -> Void)? = nil
         ) {
             self.vectorController = HistoricalVectorOverlayController(features: features)
             self.onLocationTapped = onLocationTapped
             self.onCinematicFlightComplete = onCinematicFlightComplete
+            self.onMapReady = onMapReady
         }
 
         // MARK: Annotation Sync
+
+        func syncFeatureLabels(
+            _ features: [HistoricalMapFeature],
+            year: Double,
+            on mapView: MKMapView
+        ) {
+            labelFeatures = features
+            labelYear = year
+            applyFeatureLabels(on: mapView)
+        }
+
+        /// Re-evaluates which feature labels should be on the map for the current
+        /// year and zoom level. Cheap enough to call on every region change.
+        func applyFeatureLabels(on mapView: MKMapView) {
+            let altitude = mapView.camera.altitude
+            let visible = labelFeatures.filter { feature in
+                guard feature.opacity(at: labelYear) > 0.12 else { return false }
+                if Self.zoomRestrictedLabelIDs.contains(feature.id),
+                   altitude > Self.cityLabelMaxAltitude {
+                    return false
+                }
+                return true
+            }
+            let incomingIDs = Set(visible.map(\.id))
+
+            let staleIDs = Set(featureLabelAnnotations.keys).subtracting(incomingIDs)
+            for id in staleIDs {
+                if let annotation = featureLabelAnnotations[id] {
+                    mapView.removeAnnotation(annotation)
+                    featureLabelAnnotations.removeValue(forKey: id)
+                }
+            }
+
+            for feature in visible where featureLabelAnnotations[feature.id] == nil {
+                let annotation = HistoricalFeatureLabelAnnotation(feature: feature)
+                featureLabelAnnotations[feature.id] = annotation
+                mapView.addAnnotation(annotation)
+            }
+        }
+
+        func clearFeatureLabels(on mapView: MKMapView) {
+            for annotation in featureLabelAnnotations.values {
+                mapView.removeAnnotation(annotation)
+            }
+            featureLabelAnnotations.removeAll()
+        }
 
         func syncLocations(
             _ locations: [BiblicalLocation],
@@ -403,8 +491,7 @@ struct HistoricalBibleMapView: UIViewRepresentable {
                 view.setHostedContent(
                     BiblicalMapPin(
                         location: location,
-                        isSelected: selectedLocationID == location.id,
-                        isDebated: location.isDebated == true
+                        isSelected: selectedLocationID == location.id
                     ),
                     size: CGSize(width: 120, height: 72),
                     centerOffset: CGPoint(x: 0, y: -24)
@@ -905,6 +992,13 @@ struct HistoricalBibleMapView: UIViewRepresentable {
         func mapView(_ mapView: MKMapView, regionDidChangeAnimated animated: Bool) {
             guard flightAnimator == nil else { return }
             vectorController.refreshViewport(on: mapView)
+            applyFeatureLabels(on: mapView)
+        }
+
+        func mapViewDidFinishRenderingMap(_ mapView: MKMapView, fullyRendered: Bool) {
+            guard !hasReportedMapReady else { return }
+            hasReportedMapReady = true
+            onMapReady?()
         }
 
         func mapView(_ mapView: MKMapView, viewFor annotation: MKAnnotation) -> MKAnnotationView? {
@@ -918,8 +1012,7 @@ struct HistoricalBibleMapView: UIViewRepresentable {
                 view.setHostedContent(
                     BiblicalMapPin(
                         location: locationAnnotation.location,
-                        isSelected: selectedLocationID == locationAnnotation.location.id,
-                        isDebated: locationAnnotation.location.isDebated == true
+                        isSelected: selectedLocationID == locationAnnotation.location.id
                     ),
                     size: CGSize(width: 120, height: 72),
                     centerOffset: CGPoint(x: 0, y: -24)
@@ -952,6 +1045,26 @@ struct HistoricalBibleMapView: UIViewRepresentable {
                     number: checkpointAnnotation.index + 1,
                     isCurrent: checkpointAnnotation.index == currentJourneyCheckpointIndex,
                     isReached: checkpointAnnotation.index <= currentJourneyCheckpointIndex
+                )
+                return view
+            }
+
+            if let labelAnnotation = annotation as? HistoricalFeatureLabelAnnotation {
+                let identifier = "HistoricalFeatureLabelAnnotation"
+                let view = mapView.dequeueReusableAnnotationView(withIdentifier: identifier) as? HostedAnnotationView<HistoricalFeatureLabelPin>
+                    ?? HostedAnnotationView<HistoricalFeatureLabelPin>(annotation: annotation, reuseIdentifier: identifier)
+
+                view.annotation = annotation
+                view.canShowCallout = false
+                view.isUserInteractionEnabled = false
+                let feature = labelAnnotation.feature
+                view.setHostedContent(
+                    HistoricalFeatureLabelPin(
+                        label: feature.displayLabel,
+                        accentUIColor: feature.style.strokeUIColor
+                    ),
+                    size: CGSize(width: 120, height: 28),
+                    centerOffset: .zero
                 )
                 return view
             }

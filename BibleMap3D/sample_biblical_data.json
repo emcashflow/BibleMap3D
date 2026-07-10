@@ -13,11 +13,23 @@
       "isDebated": true,
       "debatedNote": "Genesis identifies the mountains of Ararat but not a specific peak. The primary pin marks the traditional Greater Ararat location in eastern Anatolia; alternative proposals exist within the broader Ararat range.",
       "alternativeLocations": [
-        { "name": "Lesser Ararat (Sis) — Eastern Anatolia", "latitude": 39.6550, "longitude": 44.4160 },
-        { "name": "Mount Cudi — Southeastern Turkey tradition", "latitude": 37.3730, "longitude": 42.3370 }
+        {
+          "name": "Lesser Ararat (Sis) — Eastern Anatolia",
+          "latitude": 39.655,
+          "longitude": 44.416
+        },
+        {
+          "name": "Mount Cudi — Southeastern Turkey tradition",
+          "latitude": 37.373,
+          "longitude": 42.337
+        }
       ],
       "scriptureReferences": [
-        { "book": "Genesis", "chapter": 8, "verse": 4 }
+        {
+          "book": "Genesis",
+          "chapter": 8,
+          "verse": 4
+        }
       ]
     },
     {
@@ -31,7 +43,11 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Genesis", "chapter": 11, "verse": 9 }
+        {
+          "book": "Genesis",
+          "chapter": 11,
+          "verse": 9
+        }
       ]
     },
     {
@@ -45,38 +61,62 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Genesis", "chapter": 11, "verse": 31 },
-        { "book": "Genesis", "chapter": 12, "verse": 1 }
+        {
+          "book": "Genesis",
+          "chapter": 11,
+          "verse": 31
+        },
+        {
+          "book": "Genesis",
+          "chapter": 12,
+          "verse": 1
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000004",
       "name": "Haran",
       "localizedName": "חָרָן",
-      "latitude": 36.8640,
-      "longitude": 39.0320,
+      "latitude": 36.864,
+      "longitude": 39.032,
       "activeYearStart": -2100,
       "activeYearEnd": -1900,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Genesis", "chapter": 11, "verse": 31 },
-        { "book": "Genesis", "chapter": 12, "verse": 4 }
+        {
+          "book": "Genesis",
+          "chapter": 11,
+          "verse": 31
+        },
+        {
+          "book": "Genesis",
+          "chapter": 12,
+          "verse": 4
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000005",
       "name": "Shechem",
       "localizedName": "שְׁכֶם",
-      "latitude": 32.2140,
-      "longitude": 35.2890,
+      "latitude": 32.214,
+      "longitude": 35.289,
       "activeYearStart": -2000,
       "activeYearEnd": -1000,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Genesis", "chapter": 12, "verse": 6 },
-        { "book": "Joshua", "chapter": 24, "verse": 1 }
+        {
+          "book": "Genesis",
+          "chapter": 12,
+          "verse": 6
+        },
+        {
+          "book": "Joshua",
+          "chapter": 24,
+          "verse": 1
+        }
       ]
     },
     {
@@ -90,8 +130,16 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Genesis", "chapter": 28, "verse": 19 },
-        { "book": "1 Kings", "chapter": 12, "verse": 33 }
+        {
+          "book": "Genesis",
+          "chapter": 28,
+          "verse": 19
+        },
+        {
+          "book": "1 Kings",
+          "chapter": 12,
+          "verse": 33
+        }
       ]
     },
     {
@@ -105,43 +153,75 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Genesis", "chapter": 23, "verse": 2 },
-        { "book": "Genesis", "chapter": 35, "verse": 27 }
+        {
+          "book": "Genesis",
+          "chapter": 23,
+          "verse": 2
+        },
+        {
+          "book": "Genesis",
+          "chapter": 35,
+          "verse": 27
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000008",
       "name": "Beersheba",
       "localizedName": "בְּאֵר שָׁבַע",
-      "latitude": 31.2520,
+      "latitude": 31.252,
       "longitude": 34.7915,
       "activeYearStart": -2000,
       "activeYearEnd": -586,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Genesis", "chapter": 21, "verse": 31 },
-        { "book": "Amos", "chapter": 5, "verse": 5 }
+        {
+          "book": "Genesis",
+          "chapter": 21,
+          "verse": 31
+        },
+        {
+          "book": "Amos",
+          "chapter": 5,
+          "verse": 5
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000009",
       "name": "Sodom and Gomorrah Region",
       "localizedName": "סְדֹם וַעֲמֹרָה",
-      "latitude": 31.1200,
-      "longitude": 35.4000,
+      "latitude": 31.12,
+      "longitude": 35.4,
       "activeYearStart": -2067,
       "activeYearEnd": -2067,
       "siteConfidence": "Debated",
       "isDebated": true,
       "debatedNote": "Scripture places the Cities of the Plain near the Dead Sea but does not identify exact mounds. The primary pin marks the southern basin region near Bab edh-Dhra and Numeira; northern-shore theories are shown as alternatives.",
       "alternativeLocations": [
-        { "name": "Bab edh-Dhra — Southern Dead Sea", "latitude": 31.0830, "longitude": 35.5200 },
-        { "name": "Tall el-Hammam — Jordan Valley north", "latitude": 32.0020, "longitude": 35.8600 },
-        { "name": "Lisan Peninsula — Central Dead Sea", "latitude": 31.2500, "longitude": 35.5500 }
+        {
+          "name": "Bab edh-Dhra — Southern Dead Sea",
+          "latitude": 31.083,
+          "longitude": 35.52
+        },
+        {
+          "name": "Tall el-Hammam — Jordan Valley north",
+          "latitude": 32.002,
+          "longitude": 35.86
+        },
+        {
+          "name": "Lisan Peninsula — Central Dead Sea",
+          "latitude": 31.25,
+          "longitude": 35.55
+        }
       ],
       "scriptureReferences": [
-        { "book": "Genesis", "chapter": 19, "verse": 24 }
+        {
+          "book": "Genesis",
+          "chapter": 19,
+          "verse": 24
+        }
       ]
     },
     {
@@ -149,14 +229,24 @@
       "name": "Memphis",
       "localizedName": "מִצְרַיִם",
       "latitude": 29.8486,
-      "longitude": 31.2540,
+      "longitude": 31.254,
       "activeYearStart": -1880,
       "activeYearEnd": -1446,
       "siteConfidence": "Verified",
       "isDebated": false,
+      "searchAliases": ["Egypt", "Egyptian", "Mitzrayim", "Pharaoh", "Cairo region"],
+      "debatedNote": "Capital of ancient Egypt during Joseph's rise and Israel's early sojourn.",
       "scriptureReferences": [
-        { "book": "Genesis", "chapter": 41, "verse": 46 },
-        { "book": "Exodus", "chapter": 1, "verse": 11 }
+        {
+          "book": "Genesis",
+          "chapter": 41,
+          "verse": 46
+        },
+        {
+          "book": "Exodus",
+          "chapter": 1,
+          "verse": 11
+        }
       ]
     },
     {
@@ -164,35 +254,103 @@
       "name": "Rameses (Goshen)",
       "localizedName": "רַעְמְסֵס",
       "latitude": 30.7935,
-      "longitude": 31.8200,
+      "longitude": 31.82,
       "activeYearStart": -1870,
       "activeYearEnd": -1446,
       "siteConfidence": "Verified",
       "isDebated": false,
+      "searchAliases": ["Egypt", "Goshen", "Land of Goshen", "Pi-Ramesses", "Exodus"],
       "scriptureReferences": [
-        { "book": "Exodus", "chapter": 1, "verse": 11 },
-        { "book": "Exodus", "chapter": 12, "verse": 37 }
+        {
+          "book": "Exodus",
+          "chapter": 1,
+          "verse": 11
+        },
+        {
+          "book": "Exodus",
+          "chapter": 12,
+          "verse": 37
+        }
+      ]
+    },
+    {
+      "id": "B1000001-0000-4000-8000-0000000000F1",
+      "name": "Pyramids of Giza",
+      "localizedName": "Giza Plateau",
+      "latitude": 29.9792,
+      "longitude": 31.1342,
+      "activeYearStart": -2500,
+      "activeYearEnd": 100,
+      "siteConfidence": "Verified",
+      "isDebated": false,
+      "searchAliases": ["Egypt", "Giza", "Gizeh", "Great Pyramid", "Pyramids", "Cairo", "Khufu", "Sphinx"],
+      "debatedNote": "Iconic monuments of ancient Egypt near biblical-era Memphis and the Nile Delta.",
+      "scriptureReferences": []
+    },
+    {
+      "id": "B1000001-0000-4000-8000-0000000000F2",
+      "name": "Tanis (Zoan)",
+      "localizedName": "צֹעַן",
+      "latitude": 30.9765,
+      "longitude": 31.8803,
+      "activeYearStart": -1200,
+      "activeYearEnd": -200,
+      "siteConfidence": "Verified",
+      "isDebated": false,
+      "searchAliases": ["Egypt", "Zoan", "Tanis", "Pharaoh"],
+      "debatedNote": "Biblical Zoan in the Nile Delta, associated with Egyptian royal cities.",
+      "scriptureReferences": [
+        {
+          "book": "Numbers",
+          "chapter": 13,
+          "verse": 22
+        },
+        {
+          "book": "Psalm",
+          "chapter": 78,
+          "verse": 12
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000000C",
       "name": "Red Sea Crossing (Yam Suph)",
       "localizedName": "יַם־סוּף",
-      "latitude": 29.9500,
-      "longitude": 32.5500,
+      "latitude": 29.95,
+      "longitude": 32.55,
       "activeYearStart": -1447,
       "activeYearEnd": -1446,
       "siteConfidence": "Debated",
       "isDebated": true,
       "debatedNote": "The exact crossing point of Yam Suph is not specified in the biblical text. Alternative pins mark major scholarly proposals across the Isthmus of Suez and the Gulf of Aqaba.",
       "alternativeLocations": [
-        { "name": "Gulf of Aqaba — Nuweiba Beach theory", "latitude": 28.9680, "longitude": 34.6600 },
-        { "name": "Bitter Lakes — Central Isthmus theory", "latitude": 30.5830, "longitude": 32.3670 },
-        { "name": "Lake Timsah — Mid-Suez theory", "latitude": 30.5580, "longitude": 32.2760 }
+        {
+          "name": "Gulf of Aqaba — Nuweiba Beach theory",
+          "latitude": 28.968,
+          "longitude": 34.66
+        },
+        {
+          "name": "Bitter Lakes — Central Isthmus theory",
+          "latitude": 30.583,
+          "longitude": 32.367
+        },
+        {
+          "name": "Lake Timsah — Mid-Suez theory",
+          "latitude": 30.558,
+          "longitude": 32.276
+        }
       ],
       "scriptureReferences": [
-        { "book": "Exodus", "chapter": 14, "verse": 21 },
-        { "book": "Exodus", "chapter": 14, "verse": 22 }
+        {
+          "book": "Exodus",
+          "chapter": 14,
+          "verse": 21
+        },
+        {
+          "book": "Exodus",
+          "chapter": 14,
+          "verse": 22
+        }
       ]
     },
     {
@@ -207,28 +365,56 @@
       "isDebated": true,
       "debatedNote": "Scripture identifies the mountain of God but does not fix its coordinates. The primary pin reflects the long-standing Jebel Musa tradition; dashed alternative pins represent other scholarly proposals without endorsing any single theory.",
       "alternativeLocations": [
-        { "name": "Jebel al-Lawz — Northwest Arabia", "latitude": 28.6550, "longitude": 35.3370 },
-        { "name": "Mount Serbal — South Sinai", "latitude": 28.6610, "longitude": 33.6440 },
-        { "name": "Mount Helal — North Sinai", "latitude": 30.1230, "longitude": 33.7890 }
+        {
+          "name": "Jebel al-Lawz — Northwest Arabia",
+          "latitude": 28.655,
+          "longitude": 35.337
+        },
+        {
+          "name": "Mount Serbal — South Sinai",
+          "latitude": 28.661,
+          "longitude": 33.644
+        },
+        {
+          "name": "Mount Helal — North Sinai",
+          "latitude": 30.123,
+          "longitude": 33.789
+        }
       ],
       "scriptureReferences": [
-        { "book": "Exodus", "chapter": 19, "verse": 20 },
-        { "book": "Deuteronomy", "chapter": 5, "verse": 2 }
+        {
+          "book": "Exodus",
+          "chapter": 19,
+          "verse": 20
+        },
+        {
+          "book": "Deuteronomy",
+          "chapter": 5,
+          "verse": 2
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000000E",
       "name": "Kadesh-Barnea",
       "localizedName": "קָדֵשׁ בַּרְנֵעַ",
-      "latitude": 30.6100,
-      "longitude": 34.8000,
+      "latitude": 30.61,
+      "longitude": 34.8,
       "activeYearStart": -1445,
       "activeYearEnd": -1406,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Numbers", "chapter": 13, "verse": 26 },
-        { "book": "Deuteronomy", "chapter": 1, "verse": 19 }
+        {
+          "book": "Numbers",
+          "chapter": 13,
+          "verse": 26
+        },
+        {
+          "book": "Deuteronomy",
+          "chapter": 1,
+          "verse": 19
+        }
       ]
     },
     {
@@ -242,22 +428,34 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Deuteronomy", "chapter": 34, "verse": 1 }
+        {
+          "book": "Deuteronomy",
+          "chapter": 34,
+          "verse": 1
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000010",
       "name": "Plains of Moab",
       "localizedName": "עַרְבוֹת מוֹאָב",
-      "latitude": 31.7500,
-      "longitude": 35.6500,
+      "latitude": 31.75,
+      "longitude": 35.65,
       "activeYearStart": -1407,
       "activeYearEnd": -1406,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Numbers", "chapter": 22, "verse": 1 },
-        { "book": "Deuteronomy", "chapter": 34, "verse": 8 }
+        {
+          "book": "Numbers",
+          "chapter": 22,
+          "verse": 1
+        },
+        {
+          "book": "Deuteronomy",
+          "chapter": 34,
+          "verse": 8
+        }
       ]
     },
     {
@@ -271,113 +469,177 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Joshua", "chapter": 6, "verse": 20 },
-        { "book": "Luke", "chapter": 19, "verse": 1 }
+        {
+          "book": "Joshua",
+          "chapter": 6,
+          "verse": 20
+        },
+        {
+          "book": "Luke",
+          "chapter": 19,
+          "verse": 1
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000012",
       "name": "Ai",
       "localizedName": "הָעַי",
-      "latitude": 31.9520,
-      "longitude": 35.2620,
+      "latitude": 31.952,
+      "longitude": 35.262,
       "activeYearStart": -1406,
       "activeYearEnd": -1400,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Joshua", "chapter": 7, "verse": 2 }
+        {
+          "book": "Joshua",
+          "chapter": 7,
+          "verse": 2
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000013",
       "name": "Gilgal",
       "localizedName": "הַגִּלְגָּל",
-      "latitude": 31.9960,
-      "longitude": 35.4420,
+      "latitude": 31.996,
+      "longitude": 35.442,
       "activeYearStart": -1406,
       "activeYearEnd": -1000,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Joshua", "chapter": 4, "verse": 19 },
-        { "book": "1 Samuel", "chapter": 11, "verse": 14 }
+        {
+          "book": "Joshua",
+          "chapter": 4,
+          "verse": 19
+        },
+        {
+          "book": "1 Samuel",
+          "chapter": 11,
+          "verse": 14
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000014",
       "name": "Shiloh",
       "localizedName": "שִׁלֹה",
-      "latitude": 32.0560,
-      "longitude": 35.2900,
+      "latitude": 32.056,
+      "longitude": 35.29,
       "activeYearStart": -1399,
       "activeYearEnd": -1077,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Joshua", "chapter": 18, "verse": 1 },
-        { "book": "1 Samuel", "chapter": 4, "verse": 3 }
+        {
+          "book": "Joshua",
+          "chapter": 18,
+          "verse": 1
+        },
+        {
+          "book": "1 Samuel",
+          "chapter": 4,
+          "verse": 3
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000015",
       "name": "Gibeon",
       "localizedName": "גִּבְעוֹן",
-      "latitude": 31.8480,
-      "longitude": 35.1850,
+      "latitude": 31.848,
+      "longitude": 35.185,
       "activeYearStart": -1400,
       "activeYearEnd": -586,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Joshua", "chapter": 9, "verse": 3 },
-        { "book": "2 Samuel", "chapter": 2, "verse": 12 }
+        {
+          "book": "Joshua",
+          "chapter": 9,
+          "verse": 3
+        },
+        {
+          "book": "2 Samuel",
+          "chapter": 2,
+          "verse": 12
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000016",
       "name": "Hazor",
       "localizedName": "חָצוֹר",
-      "latitude": 33.0170,
-      "longitude": 35.5690,
+      "latitude": 33.017,
+      "longitude": 35.569,
       "activeYearStart": -1400,
       "activeYearEnd": -732,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Joshua", "chapter": 11, "verse": 10 },
-        { "book": "Judges", "chapter": 4, "verse": 2 }
+        {
+          "book": "Joshua",
+          "chapter": 11,
+          "verse": 10
+        },
+        {
+          "book": "Judges",
+          "chapter": 4,
+          "verse": 2
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000017",
       "name": "Megiddo",
       "localizedName": "מְגִדּוֹ",
-      "latitude": 32.5850,
-      "longitude": 35.1840,
+      "latitude": 32.585,
+      "longitude": 35.184,
       "activeYearStart": -1400,
       "activeYearEnd": -609,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Judges", "chapter": 5, "verse": 19 },
-        { "book": "1 Kings", "chapter": 9, "verse": 15 },
-        { "book": "Revelation", "chapter": 16, "verse": 16 }
+        {
+          "book": "Judges",
+          "chapter": 5,
+          "verse": 19
+        },
+        {
+          "book": "1 Kings",
+          "chapter": 9,
+          "verse": 15
+        },
+        {
+          "book": "Revelation",
+          "chapter": 16,
+          "verse": 16
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000018",
       "name": "Gibeah",
       "localizedName": "גִּבְעָה",
-      "latitude": 31.8230,
-      "longitude": 35.2330,
+      "latitude": 31.823,
+      "longitude": 35.233,
       "activeYearStart": -1100,
       "activeYearEnd": -1003,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "1 Samuel", "chapter": 10, "verse": 26 },
-        { "book": "Judges", "chapter": 19, "verse": 12 }
+        {
+          "book": "1 Samuel",
+          "chapter": 10,
+          "verse": 26
+        },
+        {
+          "book": "Judges",
+          "chapter": 19,
+          "verse": 12
+        }
       ]
     },
     {
@@ -391,10 +653,26 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "2 Samuel", "chapter": 5, "verse": 7 },
-        { "book": "1 Kings", "chapter": 6, "verse": 1 },
-        { "book": "Psalm", "chapter": 122, "verse": 3 },
-        { "book": "Matthew", "chapter": 21, "verse": 10 }
+        {
+          "book": "2 Samuel",
+          "chapter": 5,
+          "verse": 7
+        },
+        {
+          "book": "1 Kings",
+          "chapter": 6,
+          "verse": 1
+        },
+        {
+          "book": "Psalm",
+          "chapter": 122,
+          "verse": 3
+        },
+        {
+          "book": "Matthew",
+          "chapter": 21,
+          "verse": 10
+        }
       ]
     },
     {
@@ -408,24 +686,44 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Ruth", "chapter": 1, "verse": 1 },
-        { "book": "Micah", "chapter": 5, "verse": 2 },
-        { "book": "Matthew", "chapter": 2, "verse": 1 }
+        {
+          "book": "Ruth",
+          "chapter": 1,
+          "verse": 1
+        },
+        {
+          "book": "Micah",
+          "chapter": 5,
+          "verse": 2
+        },
+        {
+          "book": "Matthew",
+          "chapter": 2,
+          "verse": 1
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000001B",
       "name": "Dan",
       "localizedName": "דָּן",
-      "latitude": 33.2480,
-      "longitude": 35.6520,
+      "latitude": 33.248,
+      "longitude": 35.652,
       "activeYearStart": -930,
       "activeYearEnd": -732,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "1 Kings", "chapter": 12, "verse": 29 },
-        { "book": "Judges", "chapter": 18, "verse": 29 }
+        {
+          "book": "1 Kings",
+          "chapter": 12,
+          "verse": 29
+        },
+        {
+          "book": "Judges",
+          "chapter": 18,
+          "verse": 29
+        }
       ]
     },
     {
@@ -439,126 +737,190 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "1 Kings", "chapter": 16, "verse": 24 },
-        { "book": "2 Kings", "chapter": 17, "verse": 6 }
+        {
+          "book": "1 Kings",
+          "chapter": 16,
+          "verse": 24
+        },
+        {
+          "book": "2 Kings",
+          "chapter": 17,
+          "verse": 6
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000001D",
       "name": "Mount Carmel",
       "localizedName": "הַכַּרְמֶל",
-      "latitude": 32.7410,
-      "longitude": 35.0440,
+      "latitude": 32.741,
+      "longitude": 35.044,
       "activeYearStart": -870,
       "activeYearEnd": -850,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "1 Kings", "chapter": 18, "verse": 19 }
+        {
+          "book": "1 Kings",
+          "chapter": 18,
+          "verse": 19
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000001E",
       "name": "Jezreel",
       "localizedName": "יִזְרְעֶאל",
-      "latitude": 32.5560,
-      "longitude": 35.3240,
+      "latitude": 32.556,
+      "longitude": 35.324,
       "activeYearStart": -870,
       "activeYearEnd": -850,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "1 Kings", "chapter": 21, "verse": 1 }
+        {
+          "book": "1 Kings",
+          "chapter": 21,
+          "verse": 1
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000001F",
       "name": "Lachish",
       "localizedName": "לָכִישׁ",
-      "latitude": 31.5650,
-      "longitude": 34.8490,
+      "latitude": 31.565,
+      "longitude": 34.849,
       "activeYearStart": -701,
       "activeYearEnd": -701,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "2 Kings", "chapter": 18, "verse": 14 },
-        { "book": "Micah", "chapter": 1, "verse": 13 }
+        {
+          "book": "2 Kings",
+          "chapter": 18,
+          "verse": 14
+        },
+        {
+          "book": "Micah",
+          "chapter": 1,
+          "verse": 13
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000020",
       "name": "Gaza",
       "localizedName": "עַזָּה",
-      "latitude": 31.5000,
-      "longitude": 34.4660,
+      "latitude": 31.5,
+      "longitude": 34.466,
       "activeYearStart": -1200,
       "activeYearEnd": -100,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Judges", "chapter": 16, "verse": 1 },
-        { "book": "Acts", "chapter": 8, "verse": 26 }
+        {
+          "book": "Judges",
+          "chapter": 16,
+          "verse": 1
+        },
+        {
+          "book": "Acts",
+          "chapter": 8,
+          "verse": 26
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000021",
       "name": "Ashkelon",
       "localizedName": "אַשְׁקְלוֹן",
-      "latitude": 31.6680,
-      "longitude": 34.5480,
+      "latitude": 31.668,
+      "longitude": 34.548,
       "activeYearStart": -1200,
       "activeYearEnd": -604,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Judges", "chapter": 14, "verse": 19 },
-        { "book": "Zephaniah", "chapter": 2, "verse": 4 }
+        {
+          "book": "Judges",
+          "chapter": 14,
+          "verse": 19
+        },
+        {
+          "book": "Zephaniah",
+          "chapter": 2,
+          "verse": 4
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000022",
       "name": "Ashdod",
       "localizedName": "אַשְׁדּוֹד",
-      "latitude": 31.8040,
-      "longitude": 34.6550,
+      "latitude": 31.804,
+      "longitude": 34.655,
       "activeYearStart": -1200,
       "activeYearEnd": -604,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "1 Samuel", "chapter": 5, "verse": 1 },
-        { "book": "Amos", "chapter": 1, "verse": 8 }
+        {
+          "book": "1 Samuel",
+          "chapter": 5,
+          "verse": 1
+        },
+        {
+          "book": "Amos",
+          "chapter": 1,
+          "verse": 8
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000023",
       "name": "Ekron",
       "localizedName": "עֶקְרוֹן",
-      "latitude": 31.7780,
-      "longitude": 34.8500,
+      "latitude": 31.778,
+      "longitude": 34.85,
       "activeYearStart": -1200,
       "activeYearEnd": -604,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "1 Samuel", "chapter": 5, "verse": 10 },
-        { "book": "Zephaniah", "chapter": 2, "verse": 4 }
+        {
+          "book": "1 Samuel",
+          "chapter": 5,
+          "verse": 10
+        },
+        {
+          "book": "Zephaniah",
+          "chapter": 2,
+          "verse": 4
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000024",
       "name": "Gath",
       "localizedName": "גַּת",
-      "latitude": 31.6980,
-      "longitude": 34.8460,
+      "latitude": 31.698,
+      "longitude": 34.846,
       "activeYearStart": -1200,
       "activeYearEnd": -830,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "1 Samuel", "chapter": 17, "verse": 4 },
-        { "book": "Amos", "chapter": 6, "verse": 2 }
+        {
+          "book": "1 Samuel",
+          "chapter": 17,
+          "verse": 4
+        },
+        {
+          "book": "Amos",
+          "chapter": 6,
+          "verse": 2
+        }
       ]
     },
     {
@@ -572,24 +934,44 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Joshua", "chapter": 19, "verse": 29 },
-        { "book": "Ezekiel", "chapter": 26, "verse": 3 },
-        { "book": "Mark", "chapter": 7, "verse": 24 }
+        {
+          "book": "Joshua",
+          "chapter": 19,
+          "verse": 29
+        },
+        {
+          "book": "Ezekiel",
+          "chapter": 26,
+          "verse": 3
+        },
+        {
+          "book": "Mark",
+          "chapter": 7,
+          "verse": 24
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000026",
       "name": "Sidon",
       "localizedName": "צִידוֹן",
-      "latitude": 33.5630,
-      "longitude": 35.3680,
+      "latitude": 33.563,
+      "longitude": 35.368,
       "activeYearStart": -1000,
       "activeYearEnd": -332,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Joshua", "chapter": 11, "verse": 8 },
-        { "book": "Matthew", "chapter": 15, "verse": 21 }
+        {
+          "book": "Joshua",
+          "chapter": 11,
+          "verse": 8
+        },
+        {
+          "book": "Matthew",
+          "chapter": 15,
+          "verse": 21
+        }
       ]
     },
     {
@@ -603,8 +985,16 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Jonah", "chapter": 1, "verse": 2 },
-        { "book": "Nahum", "chapter": 1, "verse": 1 }
+        {
+          "book": "Jonah",
+          "chapter": 1,
+          "verse": 2
+        },
+        {
+          "book": "Nahum",
+          "chapter": 1,
+          "verse": 1
+        }
       ]
     },
     {
@@ -618,9 +1008,21 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "2 Kings", "chapter": 25, "verse": 1 },
-        { "book": "Daniel", "chapter": 1, "verse": 1 },
-        { "book": "Psalm", "chapter": 137, "verse": 1 }
+        {
+          "book": "2 Kings",
+          "chapter": 25,
+          "verse": 1
+        },
+        {
+          "book": "Daniel",
+          "chapter": 1,
+          "verse": 1
+        },
+        {
+          "book": "Psalm",
+          "chapter": 137,
+          "verse": 1
+        }
       ]
     },
     {
@@ -634,24 +1036,44 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Esther", "chapter": 1, "verse": 2 },
-        { "book": "Nehemiah", "chapter": 1, "verse": 1 },
-        { "book": "Daniel", "chapter": 8, "verse": 2 }
+        {
+          "book": "Esther",
+          "chapter": 1,
+          "verse": 2
+        },
+        {
+          "book": "Nehemiah",
+          "chapter": 1,
+          "verse": 1
+        },
+        {
+          "book": "Daniel",
+          "chapter": 8,
+          "verse": 2
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000002A",
       "name": "Mount Gerizim",
       "localizedName": "הַר גְּרִזִים",
-      "latitude": 32.1980,
-      "longitude": 35.2730,
+      "latitude": 32.198,
+      "longitude": 35.273,
       "activeYearStart": -1400,
       "activeYearEnd": 30,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Deuteronomy", "chapter": 11, "verse": 29 },
-        { "book": "John", "chapter": 4, "verse": 20 }
+        {
+          "book": "Deuteronomy",
+          "chapter": 11,
+          "verse": 29
+        },
+        {
+          "book": "John",
+          "chapter": 4,
+          "verse": 20
+        }
       ]
     },
     {
@@ -665,8 +1087,16 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Deuteronomy", "chapter": 3, "verse": 11 },
-        { "book": "Jeremiah", "chapter": 49, "verse": 2 }
+        {
+          "book": "Deuteronomy",
+          "chapter": 3,
+          "verse": 11
+        },
+        {
+          "book": "Jeremiah",
+          "chapter": 49,
+          "verse": 2
+        }
       ]
     },
     {
@@ -680,8 +1110,16 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Obadiah", "chapter": 1, "verse": 1 },
-        { "book": "Malachi", "chapter": 1, "verse": 3 }
+        {
+          "book": "Obadiah",
+          "chapter": 1,
+          "verse": 1
+        },
+        {
+          "book": "Malachi",
+          "chapter": 1,
+          "verse": 3
+        }
       ]
     },
     {
@@ -695,8 +1133,16 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Luke", "chapter": 2, "verse": 39 },
-        { "book": "Matthew", "chapter": 2, "verse": 23 }
+        {
+          "book": "Luke",
+          "chapter": 2,
+          "verse": 39
+        },
+        {
+          "book": "Matthew",
+          "chapter": 2,
+          "verse": 23
+        }
       ]
     },
     {
@@ -704,14 +1150,22 @@
       "name": "Capernaum",
       "localizedName": "כְּפַר נַחוּם",
       "latitude": 32.8806,
-      "longitude": 35.5750,
+      "longitude": 35.575,
       "activeYearStart": 27,
       "activeYearEnd": 30,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Matthew", "chapter": 4, "verse": 13 },
-        { "book": "Mark", "chapter": 2, "verse": 1 }
+        {
+          "book": "Matthew",
+          "chapter": 4,
+          "verse": 13
+        },
+        {
+          "book": "Mark",
+          "chapter": 2,
+          "verse": 1
+        }
       ]
     },
     {
@@ -726,56 +1180,92 @@
       "isDebated": true,
       "debatedNote": "Two primary archaeological candidates exist for Bethsaida-Julias: et-Tell and el-Araj. The primary pin marks et-Tell; el-Araj is shown as an alternative.",
       "alternativeLocations": [
-        { "name": "el-Araj — Shore of Galilee", "latitude": 32.8770, "longitude": 35.7470 }
+        {
+          "name": "el-Araj — Shore of Galilee",
+          "latitude": 32.877,
+          "longitude": 35.747
+        }
       ],
       "scriptureReferences": [
-        { "book": "Matthew", "chapter": 11, "verse": 21 },
-        { "book": "John", "chapter": 1, "verse": 44 }
+        {
+          "book": "Matthew",
+          "chapter": 11,
+          "verse": 21
+        },
+        {
+          "book": "John",
+          "chapter": 1,
+          "verse": 44
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000030",
       "name": "Sea of Galilee",
       "localizedName": "יָם כִּנֶּרֶת",
-      "latitude": 32.8330,
-      "longitude": 35.5830,
+      "latitude": 32.833,
+      "longitude": 35.583,
       "activeYearStart": 27,
       "activeYearEnd": 30,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Matthew", "chapter": 4, "verse": 18 },
-        { "book": "Mark", "chapter": 4, "verse": 39 }
+        {
+          "book": "Matthew",
+          "chapter": 4,
+          "verse": 18
+        },
+        {
+          "book": "Mark",
+          "chapter": 4,
+          "verse": 39
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000031",
       "name": "Jordan River (Bethany Beyond Jordan)",
       "localizedName": "יַרְדֵּן",
-      "latitude": 31.8370,
-      "longitude": 35.5500,
+      "latitude": 31.837,
+      "longitude": 35.55,
       "activeYearStart": 27,
       "activeYearEnd": 30,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Matthew", "chapter": 3, "verse": 13 },
-        { "book": "John", "chapter": 1, "verse": 28 }
+        {
+          "book": "Matthew",
+          "chapter": 3,
+          "verse": 13
+        },
+        {
+          "book": "John",
+          "chapter": 1,
+          "verse": 28
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000032",
       "name": "Caesarea Philippi (Banias)",
       "localizedName": "קֵיסַרְיָה שֶׁל פְּילִיפּוֹס",
-      "latitude": 33.2470,
-      "longitude": 35.6940,
+      "latitude": 33.247,
+      "longitude": 35.694,
       "activeYearStart": 29,
       "activeYearEnd": 30,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Matthew", "chapter": 16, "verse": 13 },
-        { "book": "Mark", "chapter": 8, "verse": 27 }
+        {
+          "book": "Matthew",
+          "chapter": 16,
+          "verse": 13
+        },
+        {
+          "book": "Mark",
+          "chapter": 8,
+          "verse": 27
+        }
       ]
     },
     {
@@ -789,9 +1279,21 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Matthew", "chapter": 24, "verse": 3 },
-        { "book": "Luke", "chapter": 22, "verse": 39 },
-        { "book": "Acts", "chapter": 1, "verse": 12 }
+        {
+          "book": "Matthew",
+          "chapter": 24,
+          "verse": 3
+        },
+        {
+          "book": "Luke",
+          "chapter": 22,
+          "verse": 39
+        },
+        {
+          "book": "Acts",
+          "chapter": 1,
+          "verse": 12
+        }
       ]
     },
     {
@@ -806,45 +1308,77 @@
       "isDebated": true,
       "debatedNote": "Scripture places the crucifixion outside Jerusalem's walls but does not preserve exact coordinates. The primary pin marks the long-held Church of the Holy Sepulchre tradition; Gordon's Calvary is shown as an alternative.",
       "alternativeLocations": [
-        { "name": "Gordon's Calvary — North of Damascus Gate", "latitude": 31.7840, "longitude": 35.2305 }
+        {
+          "name": "Gordon's Calvary — North of Damascus Gate",
+          "latitude": 31.784,
+          "longitude": 35.2305
+        }
       ],
       "scriptureReferences": [
-        { "book": "Matthew", "chapter": 27, "verse": 33 },
-        { "book": "John", "chapter": 19, "verse": 17 }
+        {
+          "book": "Matthew",
+          "chapter": 27,
+          "verse": 33
+        },
+        {
+          "book": "John",
+          "chapter": 19,
+          "verse": 17
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000035",
       "name": "Emmaus",
       "localizedName": "עֶמְקָאוּס",
-      "latitude": 31.8380,
-      "longitude": 34.9900,
+      "latitude": 31.838,
+      "longitude": 34.99,
       "activeYearStart": 30,
       "activeYearEnd": 30,
       "siteConfidence": "Debated",
       "isDebated": true,
       "debatedNote": "Multiple sites claim the Emmaus of Luke 24. The primary pin marks Nicopolis (Amwas); other distance-based proposals are shown as alternatives.",
       "alternativeLocations": [
-        { "name": "Qubeibeh — West of Jerusalem", "latitude": 31.7930, "longitude": 35.1520 },
-        { "name": "Abu Ghosh — West of Jerusalem", "latitude": 31.8060, "longitude": 35.1110 }
+        {
+          "name": "Qubeibeh — West of Jerusalem",
+          "latitude": 31.793,
+          "longitude": 35.152
+        },
+        {
+          "name": "Abu Ghosh — West of Jerusalem",
+          "latitude": 31.806,
+          "longitude": 35.111
+        }
       ],
       "scriptureReferences": [
-        { "book": "Luke", "chapter": 24, "verse": 13 }
+        {
+          "book": "Luke",
+          "chapter": 24,
+          "verse": 13
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000036",
       "name": "Caesarea Maritima",
       "localizedName": "קֵיסַרְיָה",
-      "latitude": 32.5000,
-      "longitude": 34.8900,
+      "latitude": 32.5,
+      "longitude": 34.89,
       "activeYearStart": 26,
       "activeYearEnd": 60,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 10, "verse": 1 },
-        { "book": "Acts", "chapter": 23, "verse": 23 }
+        {
+          "book": "Acts",
+          "chapter": 10,
+          "verse": 1
+        },
+        {
+          "book": "Acts",
+          "chapter": 23,
+          "verse": 23
+        }
       ]
     },
     {
@@ -858,9 +1392,21 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 9, "verse": 3 },
-        { "book": "Galatians", "chapter": 1, "verse": 17 },
-        { "book": "2 Kings", "chapter": 16, "verse": 9 }
+        {
+          "book": "Acts",
+          "chapter": 9,
+          "verse": 3
+        },
+        {
+          "book": "Galatians",
+          "chapter": 1,
+          "verse": 17
+        },
+        {
+          "book": "2 Kings",
+          "chapter": 16,
+          "verse": 9
+        }
       ]
     },
     {
@@ -874,125 +1420,185 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 11, "verse": 26 },
-        { "book": "Acts", "chapter": 13, "verse": 1 },
-        { "book": "Galatians", "chapter": 2, "verse": 11 }
+        {
+          "book": "Acts",
+          "chapter": 11,
+          "verse": 26
+        },
+        {
+          "book": "Acts",
+          "chapter": 13,
+          "verse": 1
+        },
+        {
+          "book": "Galatians",
+          "chapter": 2,
+          "verse": 11
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000039",
       "name": "Cyprus (Salamis)",
       "localizedName": "קִפְרוֹס",
-      "latitude": 35.1780,
-      "longitude": 33.9000,
+      "latitude": 35.178,
+      "longitude": 33.9,
       "activeYearStart": 46,
       "activeYearEnd": 47,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 13, "verse": 5 }
+        {
+          "book": "Acts",
+          "chapter": 13,
+          "verse": 5
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000003A",
       "name": "Paphos",
       "localizedName": "פָּפוֹס",
-      "latitude": 34.7560,
-      "longitude": 32.4070,
+      "latitude": 34.756,
+      "longitude": 32.407,
       "activeYearStart": 46,
       "activeYearEnd": 47,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 13, "verse": 6 }
+        {
+          "book": "Acts",
+          "chapter": 13,
+          "verse": 6
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000003B",
       "name": "Perga",
       "localizedName": "פֶּרְגֵּה",
-      "latitude": 36.9610,
-      "longitude": 30.8540,
+      "latitude": 36.961,
+      "longitude": 30.854,
       "activeYearStart": 47,
       "activeYearEnd": 47,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 13, "verse": 13 }
+        {
+          "book": "Acts",
+          "chapter": 13,
+          "verse": 13
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000003C",
       "name": "Antioch of Pisidia",
       "localizedName": "אַנְטִיוֹכְיָה שֶׁל פִּיסִידְיָה",
-      "latitude": 38.3080,
-      "longitude": 31.2350,
+      "latitude": 38.308,
+      "longitude": 31.235,
       "activeYearStart": 47,
       "activeYearEnd": 47,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 13, "verse": 14 }
+        {
+          "book": "Acts",
+          "chapter": 13,
+          "verse": 14
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000003D",
       "name": "Iconium",
       "localizedName": "אִיקוֹנְיוֹן",
-      "latitude": 37.8710,
-      "longitude": 32.4940,
+      "latitude": 37.871,
+      "longitude": 32.494,
       "activeYearStart": 47,
       "activeYearEnd": 48,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 14, "verse": 1 },
-        { "book": "2 Timothy", "chapter": 3, "verse": 11 }
+        {
+          "book": "Acts",
+          "chapter": 14,
+          "verse": 1
+        },
+        {
+          "book": "2 Timothy",
+          "chapter": 3,
+          "verse": 11
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000003E",
       "name": "Lystra",
       "localizedName": "לִיסְטְרָה",
-      "latitude": 37.5930,
-      "longitude": 32.3390,
+      "latitude": 37.593,
+      "longitude": 32.339,
       "activeYearStart": 47,
       "activeYearEnd": 48,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 14, "verse": 6 },
-        { "book": "2 Timothy", "chapter": 3, "verse": 11 }
+        {
+          "book": "Acts",
+          "chapter": 14,
+          "verse": 6
+        },
+        {
+          "book": "2 Timothy",
+          "chapter": 3,
+          "verse": 11
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000003F",
       "name": "Derbe",
       "localizedName": "דֶּרְבֵי",
-      "latitude": 37.4210,
-      "longitude": 33.2780,
+      "latitude": 37.421,
+      "longitude": 33.278,
       "activeYearStart": 47,
       "activeYearEnd": 48,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 14, "verse": 20 },
-        { "book": "Acts", "chapter": 16, "verse": 1 }
+        {
+          "book": "Acts",
+          "chapter": 14,
+          "verse": 20
+        },
+        {
+          "book": "Acts",
+          "chapter": 16,
+          "verse": 1
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000040",
       "name": "Philippi",
       "localizedName": "פִילִפִּי",
-      "latitude": 41.0120,
-      "longitude": 24.2870,
+      "latitude": 41.012,
+      "longitude": 24.287,
       "activeYearStart": 49,
       "activeYearEnd": 50,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 16, "verse": 12 },
-        { "book": "Philippians", "chapter": 1, "verse": 1 }
+        {
+          "book": "Acts",
+          "chapter": 16,
+          "verse": 12
+        },
+        {
+          "book": "Philippians",
+          "chapter": 1,
+          "verse": 1
+        }
       ]
     },
     {
@@ -1006,22 +1612,34 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 17, "verse": 1 },
-        { "book": "1 Thessalonians", "chapter": 1, "verse": 1 }
+        {
+          "book": "Acts",
+          "chapter": 17,
+          "verse": 1
+        },
+        {
+          "book": "1 Thessalonians",
+          "chapter": 1,
+          "verse": 1
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000042",
       "name": "Berea",
       "localizedName": "בֵּרוֹאָה",
-      "latitude": 40.5230,
-      "longitude": 22.2030,
+      "latitude": 40.523,
+      "longitude": 22.203,
       "activeYearStart": 50,
       "activeYearEnd": 50,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 17, "verse": 10 }
+        {
+          "book": "Acts",
+          "chapter": 17,
+          "verse": 10
+        }
       ]
     },
     {
@@ -1035,7 +1653,11 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 17, "verse": 16 }
+        {
+          "book": "Acts",
+          "chapter": 17,
+          "verse": 16
+        }
       ]
     },
     {
@@ -1049,25 +1671,49 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 18, "verse": 1 },
-        { "book": "1 Corinthians", "chapter": 1, "verse": 2 },
-        { "book": "2 Corinthians", "chapter": 1, "verse": 1 }
+        {
+          "book": "Acts",
+          "chapter": 18,
+          "verse": 1
+        },
+        {
+          "book": "1 Corinthians",
+          "chapter": 1,
+          "verse": 2
+        },
+        {
+          "book": "2 Corinthians",
+          "chapter": 1,
+          "verse": 1
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000045",
       "name": "Ephesus",
       "localizedName": "אֶפֶסוֹס",
-      "latitude": 37.9390,
-      "longitude": 27.3410,
+      "latitude": 37.939,
+      "longitude": 27.341,
       "activeYearStart": 52,
       "activeYearEnd": 56,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 19, "verse": 1 },
-        { "book": "Ephesians", "chapter": 1, "verse": 1 },
-        { "book": "Revelation", "chapter": 2, "verse": 1 }
+        {
+          "book": "Acts",
+          "chapter": 19,
+          "verse": 1
+        },
+        {
+          "book": "Ephesians",
+          "chapter": 1,
+          "verse": 1
+        },
+        {
+          "book": "Revelation",
+          "chapter": 2,
+          "verse": 1
+        }
       ]
     },
     {
@@ -1081,92 +1727,124 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Revelation", "chapter": 2, "verse": 8 }
+        {
+          "book": "Revelation",
+          "chapter": 2,
+          "verse": 8
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000047",
       "name": "Pergamum",
       "localizedName": "פֶּרְגָּמוֹן",
-      "latitude": 39.1320,
-      "longitude": 27.1840,
+      "latitude": 39.132,
+      "longitude": 27.184,
       "activeYearStart": 95,
       "activeYearEnd": 95,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Revelation", "chapter": 2, "verse": 12 }
+        {
+          "book": "Revelation",
+          "chapter": 2,
+          "verse": 12
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000048",
       "name": "Thyatira",
       "localizedName": "תְּיָטִירָא",
-      "latitude": 38.9200,
-      "longitude": 27.8400,
+      "latitude": 38.92,
+      "longitude": 27.84,
       "activeYearStart": 95,
       "activeYearEnd": 95,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Revelation", "chapter": 2, "verse": 18 }
+        {
+          "book": "Revelation",
+          "chapter": 2,
+          "verse": 18
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000049",
       "name": "Sardis",
       "localizedName": "סַרְדִּיס",
-      "latitude": 38.4880,
-      "longitude": 28.0400,
+      "latitude": 38.488,
+      "longitude": 28.04,
       "activeYearStart": 95,
       "activeYearEnd": 95,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Revelation", "chapter": 3, "verse": 1 }
+        {
+          "book": "Revelation",
+          "chapter": 3,
+          "verse": 1
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000004A",
       "name": "Philadelphia",
       "localizedName": "פִילַדֶלְפְיָה",
-      "latitude": 38.3500,
-      "longitude": 28.5200,
+      "latitude": 38.35,
+      "longitude": 28.52,
       "activeYearStart": 95,
       "activeYearEnd": 95,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Revelation", "chapter": 3, "verse": 7 }
+        {
+          "book": "Revelation",
+          "chapter": 3,
+          "verse": 7
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000004B",
       "name": "Laodicea",
       "localizedName": "לַאוֹדִיקֶה",
-      "latitude": 37.8360,
-      "longitude": 29.1080,
+      "latitude": 37.836,
+      "longitude": 29.108,
       "activeYearStart": 95,
       "activeYearEnd": 95,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Revelation", "chapter": 3, "verse": 14 },
-        { "book": "Colossians", "chapter": 4, "verse": 16 }
+        {
+          "book": "Revelation",
+          "chapter": 3,
+          "verse": 14
+        },
+        {
+          "book": "Colossians",
+          "chapter": 4,
+          "verse": 16
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000004C",
       "name": "Malta",
       "localizedName": "מֶלִיטֵי",
-      "latitude": 35.9490,
-      "longitude": 14.3990,
+      "latitude": 35.949,
+      "longitude": 14.399,
       "activeYearStart": 60,
       "activeYearEnd": 60,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 28, "verse": 1 }
+        {
+          "book": "Acts",
+          "chapter": 28,
+          "verse": 1
+        }
       ]
     },
     {
@@ -1180,301 +1858,1366 @@
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 28, "verse": 16 },
-        { "book": "Romans", "chapter": 1, "verse": 7 },
-        { "book": "2 Timothy", "chapter": 1, "verse": 17 }
+        {
+          "book": "Acts",
+          "chapter": 28,
+          "verse": 16
+        },
+        {
+          "book": "Romans",
+          "chapter": 1,
+          "verse": 7
+        },
+        {
+          "book": "2 Timothy",
+          "chapter": 1,
+          "verse": 17
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000004E",
       "name": "Patmos",
       "localizedName": "פַּטְמוֹס",
-      "latitude": 37.3210,
-      "longitude": 26.5470,
+      "latitude": 37.321,
+      "longitude": 26.547,
       "activeYearStart": 95,
       "activeYearEnd": 96,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Revelation", "chapter": 1, "verse": 9 }
+        {
+          "book": "Revelation",
+          "chapter": 1,
+          "verse": 9
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000004F",
       "name": "Colossae",
       "localizedName": "קוֹלוֹסַאי",
-      "latitude": 37.7870,
-      "longitude": 29.2600,
+      "latitude": 37.787,
+      "longitude": 29.26,
       "activeYearStart": 60,
       "activeYearEnd": 62,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Colossians", "chapter": 1, "verse": 2 },
-        { "book": "Philemon", "chapter": 1, "verse": 1 }
+        {
+          "book": "Colossians",
+          "chapter": 1,
+          "verse": 2
+        },
+        {
+          "book": "Philemon",
+          "chapter": 1,
+          "verse": 1
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000050",
       "name": "Mount Tabor",
       "localizedName": "הַר תָּבוֹר",
-      "latitude": 32.6870,
-      "longitude": 35.3900,
+      "latitude": 32.687,
+      "longitude": 35.39,
       "activeYearStart": 29,
       "activeYearEnd": 30,
       "siteConfidence": "Debated",
       "isDebated": true,
       "debatedNote": "A long-standing tradition identifies Mount Tabor as the site of the Transfiguration, though some scholars propose Mount Hermon. Both are shown without endorsing either theory.",
       "alternativeLocations": [
-        { "name": "Mount Hermon — Northern Israel", "latitude": 33.4160, "longitude": 35.8570 }
+        {
+          "name": "Mount Hermon — Northern Israel",
+          "latitude": 33.416,
+          "longitude": 35.857
+        }
       ],
       "scriptureReferences": [
-        { "book": "Matthew", "chapter": 17, "verse": 1 },
-        { "book": "Mark", "chapter": 9, "verse": 2 }
+        {
+          "book": "Matthew",
+          "chapter": 17,
+          "verse": 1
+        },
+        {
+          "book": "Mark",
+          "chapter": 9,
+          "verse": 2
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000051",
       "name": "Wilderness of Judea",
       "localizedName": "מִדְבַּר יְהוּדָה",
-      "latitude": 31.6500,
-      "longitude": 35.3500,
+      "latitude": 31.65,
+      "longitude": 35.35,
       "activeYearStart": 27,
       "activeYearEnd": 30,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Matthew", "chapter": 3, "verse": 1 },
-        { "book": "Mark", "chapter": 1, "verse": 4 }
+        {
+          "book": "Matthew",
+          "chapter": 3,
+          "verse": 1
+        },
+        {
+          "book": "Mark",
+          "chapter": 1,
+          "verse": 4
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000052",
       "name": "Mount Zion",
       "localizedName": "הַר צִיּוֹן",
-      "latitude": 31.7710,
-      "longitude": 35.2280,
+      "latitude": 31.771,
+      "longitude": 35.228,
       "activeYearStart": -1000,
       "activeYearEnd": 70,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Psalm", "chapter": 48, "verse": 2 },
-        { "book": "Isaiah", "chapter": 2, "verse": 3 },
-        { "book": "Hebrews", "chapter": 12, "verse": 22 }
+        {
+          "book": "Psalm",
+          "chapter": 48,
+          "verse": 2
+        },
+        {
+          "book": "Isaiah",
+          "chapter": 2,
+          "verse": 3
+        },
+        {
+          "book": "Hebrews",
+          "chapter": 12,
+          "verse": 22
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000053",
       "name": "Tekoa",
       "localizedName": "תְּקוֹעַ",
-      "latitude": 31.6950,
-      "longitude": 35.2130,
+      "latitude": 31.695,
+      "longitude": 35.213,
       "activeYearStart": -760,
       "activeYearEnd": -750,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Amos", "chapter": 1, "verse": 1 },
-        { "book": "Jeremiah", "chapter": 6, "verse": 1 }
+        {
+          "book": "Amos",
+          "chapter": 1,
+          "verse": 1
+        },
+        {
+          "book": "Jeremiah",
+          "chapter": 6,
+          "verse": 1
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000054",
       "name": "Joppa",
       "localizedName": "יָפוֹ",
-      "latitude": 32.0500,
-      "longitude": 34.7500,
+      "latitude": 32.05,
+      "longitude": 34.75,
       "activeYearStart": -800,
       "activeYearEnd": 40,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Jonah", "chapter": 1, "verse": 3 },
-        { "book": "Acts", "chapter": 9, "verse": 36 }
+        {
+          "book": "Jonah",
+          "chapter": 1,
+          "verse": 3
+        },
+        {
+          "book": "Acts",
+          "chapter": 9,
+          "verse": 36
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000055",
       "name": "Mizpah",
       "localizedName": "הַמִּצְפָּה",
-      "latitude": 31.8320,
-      "longitude": 35.1800,
+      "latitude": 31.832,
+      "longitude": 35.18,
       "activeYearStart": -1050,
       "activeYearEnd": -586,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "1 Samuel", "chapter": 7, "verse": 5 },
-        { "book": "Jeremiah", "chapter": 40, "verse": 6 }
+        {
+          "book": "1 Samuel",
+          "chapter": 7,
+          "verse": 5
+        },
+        {
+          "book": "Jeremiah",
+          "chapter": 40,
+          "verse": 6
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000056",
       "name": "Ramah",
       "localizedName": "רָמָה",
-      "latitude": 31.8570,
-      "longitude": 35.2200,
+      "latitude": 31.857,
+      "longitude": 35.22,
       "activeYearStart": -1050,
       "activeYearEnd": -586,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "1 Samuel", "chapter": 1, "verse": 1 },
-        { "book": "Matthew", "chapter": 2, "verse": 18 }
+        {
+          "book": "1 Samuel",
+          "chapter": 1,
+          "verse": 1
+        },
+        {
+          "book": "Matthew",
+          "chapter": 2,
+          "verse": 18
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000057",
       "name": "Anathoth",
       "localizedName": "עֲנָתוֹת",
-      "latitude": 31.8080,
-      "longitude": 35.2620,
+      "latitude": 31.808,
+      "longitude": 35.262,
       "activeYearStart": -650,
       "activeYearEnd": -580,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Jeremiah", "chapter": 1, "verse": 1 }
+        {
+          "book": "Jeremiah",
+          "chapter": 1,
+          "verse": 1
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000058",
       "name": "Mount Gilboa",
       "localizedName": "הַר הַגִּלְבֹּעַ",
-      "latitude": 32.5080,
-      "longitude": 35.4170,
+      "latitude": 32.508,
+      "longitude": 35.417,
       "activeYearStart": -1010,
       "activeYearEnd": -1010,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "1 Samuel", "chapter": 31, "verse": 1 },
-        { "book": "2 Samuel", "chapter": 1, "verse": 21 }
+        {
+          "book": "1 Samuel",
+          "chapter": 31,
+          "verse": 1
+        },
+        {
+          "book": "2 Samuel",
+          "chapter": 1,
+          "verse": 21
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000059",
       "name": "En-dor",
       "localizedName": "עֵין דּוֹר",
-      "latitude": 32.6200,
-      "longitude": 35.4000,
+      "latitude": 32.62,
+      "longitude": 35.4,
       "activeYearStart": -1050,
       "activeYearEnd": -1010,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "1 Samuel", "chapter": 28, "verse": 7 }
+        {
+          "book": "1 Samuel",
+          "chapter": 28,
+          "verse": 7
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000005A",
       "name": "Medeba",
       "localizedName": "מֵידְבָא",
-      "latitude": 31.7160,
-      "longitude": 35.7940,
+      "latitude": 31.716,
+      "longitude": 35.794,
       "activeYearStart": -850,
       "activeYearEnd": -582,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Numbers", "chapter": 21, "verse": 30 },
-        { "book": "Isaiah", "chapter": 15, "verse": 2 }
+        {
+          "book": "Numbers",
+          "chapter": 21,
+          "verse": 30
+        },
+        {
+          "book": "Isaiah",
+          "chapter": 15,
+          "verse": 2
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000005B",
       "name": "Tarshish (Traditional Harbor)",
       "localizedName": "תַּרְשִׁישׁ",
-      "latitude": 36.8340,
-      "longitude": -2.4630,
+      "latitude": 36.834,
+      "longitude": -2.463,
       "activeYearStart": -900,
       "activeYearEnd": -600,
       "siteConfidence": "Debated",
       "isDebated": true,
       "debatedNote": "The precise location of Tarshish is unknown. Tartessos in southern Spain is a major scholarly proposal; other Mediterranean and Red Sea theories exist.",
       "alternativeLocations": [
-        { "name": "Tarsus — Cilicia theory", "latitude": 36.9170, "longitude": 34.8920 },
-        { "name": "Tyre-linked Western Mediterranean theory", "latitude": 35.2000, "longitude": 12.0000 }
+        {
+          "name": "Tarsus — Cilicia theory",
+          "latitude": 36.917,
+          "longitude": 34.892
+        },
+        {
+          "name": "Tyre-linked Western Mediterranean theory",
+          "latitude": 35.2,
+          "longitude": 12.0
+        }
       ],
       "scriptureReferences": [
-        { "book": "Jonah", "chapter": 1, "verse": 3 },
-        { "book": "1 Kings", "chapter": 10, "verse": 22 }
+        {
+          "book": "Jonah",
+          "chapter": 1,
+          "verse": 3
+        },
+        {
+          "book": "1 Kings",
+          "chapter": 10,
+          "verse": 22
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000005C",
       "name": "Crete",
       "localizedName": "כְּרֵת",
-      "latitude": 35.2400,
-      "longitude": 24.8090,
+      "latitude": 35.24,
+      "longitude": 24.809,
       "activeYearStart": -1400,
       "activeYearEnd": 60,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 27, "verse": 7 },
-        { "book": "Titus", "chapter": 1, "verse": 5 }
+        {
+          "book": "Acts",
+          "chapter": 27,
+          "verse": 7
+        },
+        {
+          "book": "Titus",
+          "chapter": 1,
+          "verse": 5
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000005D",
       "name": "Miletus",
       "localizedName": "מִּילֶטוֹס",
-      "latitude": 37.5300,
-      "longitude": 27.2800,
+      "latitude": 37.53,
+      "longitude": 27.28,
       "activeYearStart": 57,
       "activeYearEnd": 57,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 20, "verse": 17 },
-        { "book": "2 Timothy", "chapter": 4, "verse": 20 }
+        {
+          "book": "Acts",
+          "chapter": 20,
+          "verse": 17
+        },
+        {
+          "book": "2 Timothy",
+          "chapter": 4,
+          "verse": 20
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000005E",
       "name": "Troas",
       "localizedName": "טְרוֹאַס",
-      "latitude": 39.9570,
-      "longitude": 26.2390,
+      "latitude": 39.957,
+      "longitude": 26.239,
       "activeYearStart": 55,
       "activeYearEnd": 57,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Acts", "chapter": 16, "verse": 8 },
-        { "book": "2 Corinthians", "chapter": 2, "verse": 12 }
+        {
+          "book": "Acts",
+          "chapter": 16,
+          "verse": 8
+        },
+        {
+          "book": "2 Corinthians",
+          "chapter": 2,
+          "verse": 12
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-00000000005F",
       "name": "Galatia Region",
       "localizedName": "גָּלַטְיָה",
-      "latitude": 39.0000,
-      "longitude": 32.5000,
+      "latitude": 39.0,
+      "longitude": 32.5,
       "activeYearStart": 48,
       "activeYearEnd": 55,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "Galatians", "chapter": 1, "verse": 2 },
-        { "book": "Acts", "chapter": 16, "verse": 6 }
+        {
+          "book": "Galatians",
+          "chapter": 1,
+          "verse": 2
+        },
+        {
+          "book": "Acts",
+          "chapter": 16,
+          "verse": 6
+        }
       ]
     },
     {
       "id": "B1000001-0000-4000-8000-000000000060",
       "name": "Sychar (Shechem Region)",
       "localizedName": "שִׁכָר",
-      "latitude": 32.2130,
-      "longitude": 35.2870,
+      "latitude": 32.213,
+      "longitude": 35.287,
       "activeYearStart": 30,
       "activeYearEnd": 30,
       "siteConfidence": "Verified",
       "isDebated": false,
       "scriptureReferences": [
-        { "book": "John", "chapter": 4, "verse": 5 }
+        {
+          "book": "John",
+          "chapter": 4,
+          "verse": 5
+        }
       ]
+    },
+    {
+      "id": "94082075-CB90-4000-8000-632979388581",
+      "name": "Hebron (Canaan)",
+      "latitude": 31.5326,
+      "longitude": 35.0998,
+      "activeYearStart": -1898,
+      "activeYearEnd": -1898,
+      "scriptureReferences": [
+        {
+          "book": "Genesis",
+          "chapter": 37,
+          "verse": 1
+        }
+      ],
+      "localizedName": "חֶבְרוֹן",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "F3DFB5E7-5F06-4000-8000-9433DC0399A3",
+      "name": "Dothan",
+      "latitude": 32.4047,
+      "longitude": 35.2289,
+      "activeYearStart": -1897,
+      "activeYearEnd": -1897,
+      "scriptureReferences": [
+        {
+          "book": "Genesis",
+          "chapter": 37,
+          "verse": 17
+        }
+      ],
+      "localizedName": "דֹּתָן",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "12779F85-B919-4000-8000-39B243E5178B",
+      "name": "Succoth",
+      "latitude": 30.602,
+      "longitude": 32.271,
+      "activeYearStart": -1446,
+      "activeYearEnd": -1446,
+      "scriptureReferences": [
+        {
+          "book": "Exodus",
+          "chapter": 12,
+          "verse": 37
+        }
+      ],
+      "localizedName": "Succoth",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "33951E06-C156-4000-8000-F682FA2F56F7",
+      "name": "Red Sea Crossing",
+      "latitude": 29.95,
+      "longitude": 32.55,
+      "activeYearStart": -1446,
+      "activeYearEnd": -1446,
+      "scriptureReferences": [
+        {
+          "book": "Exodus",
+          "chapter": 14,
+          "verse": 22
+        }
+      ],
+      "localizedName": "יַם־סוּף",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "60CFE9E8-3A35-4000-8000-9264E915CA04",
+      "name": "Mount Sinai",
+      "latitude": 28.5391,
+      "longitude": 33.9738,
+      "activeYearStart": -1446,
+      "activeYearEnd": -1446,
+      "scriptureReferences": [
+        {
+          "book": "Exodus",
+          "chapter": 19,
+          "verse": 20
+        }
+      ],
+      "localizedName": "הַר סִינַי",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "0570CAEE-1EA3-4000-8000-62A9DC706D12",
+      "name": "Jordan River",
+      "latitude": 31.85,
+      "longitude": 35.55,
+      "activeYearStart": -1406,
+      "activeYearEnd": -1406,
+      "scriptureReferences": [
+        {
+          "book": "Joshua",
+          "chapter": 3,
+          "verse": 17
+        }
+      ],
+      "localizedName": "יַרְדֵּן",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "89F6EB3F-F7B7-4000-8000-0C6F387EAE94",
+      "name": "Gilead (Tishbe)",
+      "latitude": 32.35,
+      "longitude": 35.65,
+      "activeYearStart": -870,
+      "activeYearEnd": -870,
+      "scriptureReferences": [
+        {
+          "book": "1 Kings",
+          "chapter": 17,
+          "verse": 1
+        }
+      ],
+      "localizedName": "גִלְעָד",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "29548A09-B1F2-4000-8000-095236E94665",
+      "name": "Brook Cherith",
+      "latitude": 31.85,
+      "longitude": 35.55,
+      "activeYearStart": -870,
+      "activeYearEnd": -870,
+      "scriptureReferences": [
+        {
+          "book": "1 Kings",
+          "chapter": 17,
+          "verse": 6
+        }
+      ],
+      "localizedName": "Brook Cherith",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "42FB3C40-78BC-4000-8000-29F9A9915291",
+      "name": "Zarephath",
+      "latitude": 33.454,
+      "longitude": 35.296,
+      "activeYearStart": -869,
+      "activeYearEnd": -869,
+      "scriptureReferences": [
+        {
+          "book": "1 Kings",
+          "chapter": 17,
+          "verse": 9
+        }
+      ],
+      "localizedName": "צָרְפַת",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "D824D2F0-E99A-4000-8000-ADD44B4D5DBD",
+      "name": "Mount Carmel",
+      "latitude": 32.741,
+      "longitude": 35.002,
+      "activeYearStart": -868,
+      "activeYearEnd": -868,
+      "scriptureReferences": [
+        {
+          "book": "1 Kings",
+          "chapter": 18,
+          "verse": 38
+        }
+      ],
+      "localizedName": "הַר הַכַּרְמֶל",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "ECDB5A17-5CB2-4000-8000-8FD507E70D44",
+      "name": "Great Sea (Storm)",
+      "latitude": 34.5,
+      "longitude": 32.0,
+      "activeYearStart": -760,
+      "activeYearEnd": -760,
+      "scriptureReferences": [
+        {
+          "book": "Jonah",
+          "chapter": 1,
+          "verse": 15
+        }
+      ],
+      "localizedName": "הַיָּם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "B1A74B4E-4329-4000-8000-9AC74C0D9814",
+      "name": "Jerusalem (Walls Rebuilt)",
+      "latitude": 31.7683,
+      "longitude": 35.2137,
+      "activeYearStart": -445,
+      "activeYearEnd": -445,
+      "scriptureReferences": [
+        {
+          "book": "Nehemiah",
+          "chapter": 6,
+          "verse": 15
+        }
+      ],
+      "localizedName": "יְרוּשָׁלַ͏ִם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "F4E3FA49-9BC3-4000-8000-E27968F503BF",
+      "name": "Jordan River",
+      "latitude": 31.837,
+      "longitude": 35.55,
+      "activeYearStart": 27,
+      "activeYearEnd": 27,
+      "scriptureReferences": [
+        {
+          "book": "Matthew",
+          "chapter": 3,
+          "verse": 16
+        }
+      ],
+      "localizedName": "יַרְדֵּן",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "D90E1666-8FAD-4000-8000-31CC6DE4D0F1",
+      "name": "Caesarea Philippi",
+      "latitude": 33.247,
+      "longitude": 35.694,
+      "activeYearStart": 29,
+      "activeYearEnd": 29,
+      "scriptureReferences": [
+        {
+          "book": "Matthew",
+          "chapter": 16,
+          "verse": 16
+        }
+      ],
+      "localizedName": "קֵיסַרְיָה שֶׁל פְּילִיפּוֹס",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "9B5CF64E-53CC-4000-8000-1C0F71BD6312",
+      "name": "Samaria",
+      "latitude": 32.276,
+      "longitude": 35.19,
+      "activeYearStart": 30,
+      "activeYearEnd": 30,
+      "scriptureReferences": [
+        {
+          "book": "Luke",
+          "chapter": 9,
+          "verse": 52
+        }
+      ],
+      "localizedName": "שֹׁמְרוֹן",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "4AC40B69-0B1B-4000-8000-64F8E15379C3",
+      "name": "Golgotha",
+      "latitude": 31.7784,
+      "longitude": 35.2298,
+      "activeYearStart": 30,
+      "activeYearEnd": 30,
+      "scriptureReferences": [
+        {
+          "book": "Matthew",
+          "chapter": 27,
+          "verse": 35
+        }
+      ],
+      "localizedName": "גָּלְגֹּלֶת",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "D8022FCA-2A5A-4000-8000-870A72DB192F",
+      "name": "Seleucia",
+      "latitude": 36.122,
+      "longitude": 35.947,
+      "activeYearStart": 46,
+      "activeYearEnd": 46,
+      "scriptureReferences": [
+        {
+          "book": "Acts",
+          "chapter": 13,
+          "verse": 4
+        }
+      ],
+      "localizedName": "Seleucia",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "FFB72352-C006-4000-8000-B2F25745D4C0",
+      "name": "Salamis (Cyprus)",
+      "latitude": 35.178,
+      "longitude": 33.9,
+      "activeYearStart": 46,
+      "activeYearEnd": 46,
+      "scriptureReferences": [
+        {
+          "book": "Acts",
+          "chapter": 13,
+          "verse": 5
+        }
+      ],
+      "localizedName": "קִפְרוֹס",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "C0E968FA-613D-4000-8000-BFFB3FC86C20",
+      "name": "Antioch (Return)",
+      "latitude": 36.2048,
+      "longitude": 36.1619,
+      "activeYearStart": 48,
+      "activeYearEnd": 48,
+      "scriptureReferences": [
+        {
+          "book": "Acts",
+          "chapter": 14,
+          "verse": 26
+        }
+      ],
+      "localizedName": "Antioch (Return)",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "AA7CEA56-9639-4000-8000-8FF32485F1C0",
+      "name": "Ephesus",
+      "latitude": 37.9395,
+      "longitude": 27.341,
+      "activeYearStart": 52,
+      "activeYearEnd": 52,
+      "scriptureReferences": [
+        {
+          "book": "Acts",
+          "chapter": 18,
+          "verse": 19
+        }
+      ],
+      "localizedName": "אֶפֶסוֹס",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "03CA22D8-C81F-4000-8000-E2CE7C1B8788",
+      "name": "Othniel (Judah)",
+      "latitude": 31.5326,
+      "longitude": 35.0998,
+      "activeYearStart": -1370,
+      "activeYearEnd": -1370,
+      "scriptureReferences": [
+        {
+          "book": "Judges",
+          "chapter": 3,
+          "verse": 9
+        }
+      ],
+      "localizedName": "Othniel (Judah)",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "E8F78DD4-CE03-4000-8000-01637F6C9825",
+      "name": "Ehud (Benjamin)",
+      "latitude": 31.823,
+      "longitude": 35.233,
+      "activeYearStart": -1316,
+      "activeYearEnd": -1316,
+      "scriptureReferences": [
+        {
+          "book": "Judges",
+          "chapter": 3,
+          "verse": 15
+        }
+      ],
+      "localizedName": "Ehud (Benjamin)",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "95347777-8692-4000-8000-D58A38DFD461",
+      "name": "Deborah (Mount Ephraim)",
+      "latitude": 32.15,
+      "longitude": 35.25,
+      "activeYearStart": -1209,
+      "activeYearEnd": -1209,
+      "scriptureReferences": [
+        {
+          "book": "Judges",
+          "chapter": 4,
+          "verse": 14
+        }
+      ],
+      "localizedName": "הַר אֶפְרַיִם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "FF80AB1E-59AB-4000-8000-B9E67C5A8CAC",
+      "name": "Gideon (Ophrah)",
+      "latitude": 32.28,
+      "longitude": 35.22,
+      "activeYearStart": -1162,
+      "activeYearEnd": -1162,
+      "scriptureReferences": [
+        {
+          "book": "Judges",
+          "chapter": 7,
+          "verse": 21
+        }
+      ],
+      "localizedName": "Gideon (Ophrah)",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "A6C03EAB-5529-4000-8000-9987859DB98F",
+      "name": "Jephthah (Gilead)",
+      "latitude": 32.35,
+      "longitude": 35.65,
+      "activeYearStart": -1100,
+      "activeYearEnd": -1100,
+      "scriptureReferences": [
+        {
+          "book": "Judges",
+          "chapter": 11,
+          "verse": 32
+        }
+      ],
+      "localizedName": "גִלְעָד",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "E2404532-A835-4000-8000-6EE5B5133B43",
+      "name": "Samson (Timnah)",
+      "latitude": 31.783,
+      "longitude": 34.983,
+      "activeYearStart": -1075,
+      "activeYearEnd": -1075,
+      "scriptureReferences": [
+        {
+          "book": "Judges",
+          "chapter": 13,
+          "verse": 24
+        }
+      ],
+      "localizedName": "תִּמְנָה",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "D0870376-509D-4000-8000-055C602039B9",
+      "name": "Mahanaim",
+      "latitude": 32.35,
+      "longitude": 35.65,
+      "activeYearStart": -1905,
+      "activeYearEnd": -1905,
+      "scriptureReferences": [
+        {
+          "book": "Genesis",
+          "chapter": 32,
+          "verse": 2
+        }
+      ],
+      "localizedName": "מַחֲנָיִם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "A430AC21-04FF-4000-8000-70D717119CFD",
+      "name": "Peniel",
+      "latitude": 32.25,
+      "longitude": 35.7,
+      "activeYearStart": -1905,
+      "activeYearEnd": -1905,
+      "scriptureReferences": [
+        {
+          "book": "Genesis",
+          "chapter": 32,
+          "verse": 28
+        }
+      ],
+      "localizedName": "פְּנִיאֵל",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "32646D8B-C1B4-4000-8000-1F11D530022C",
+      "name": "Ramah",
+      "latitude": 31.85,
+      "longitude": 35.2,
+      "activeYearStart": -1090,
+      "activeYearEnd": -1090,
+      "scriptureReferences": [
+        {
+          "book": "1 Samuel",
+          "chapter": 7,
+          "verse": 17
+        }
+      ],
+      "localizedName": "רָמָה",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "49C7B9F9-F34D-4000-8000-7F992F0F105A",
+      "name": "Gibeah of Saul",
+      "latitude": 31.85,
+      "longitude": 35.235,
+      "activeYearStart": -1050,
+      "activeYearEnd": -1050,
+      "scriptureReferences": [
+        {
+          "book": "1 Samuel",
+          "chapter": 10,
+          "verse": 1
+        }
+      ],
+      "localizedName": "גִּבְעַת שָׁאוּל",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "D3EE1DAE-E81D-4000-8000-44A458808465",
+      "name": "Gibeon",
+      "latitude": 31.846,
+      "longitude": 35.185,
+      "activeYearStart": -970,
+      "activeYearEnd": -970,
+      "scriptureReferences": [
+        {
+          "book": "1 Kings",
+          "chapter": 3,
+          "verse": 9
+        }
+      ],
+      "localizedName": "גִּבְעוֹן",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "B0BEF833-2AEA-4000-8000-6004D718DE60",
+      "name": "Jerusalem (Temple)",
+      "latitude": 31.778,
+      "longitude": 35.235,
+      "activeYearStart": -966,
+      "activeYearEnd": -966,
+      "scriptureReferences": [
+        {
+          "book": "1 Kings",
+          "chapter": 8,
+          "verse": 11
+        }
+      ],
+      "localizedName": "יְרוּשָׁלַ͏ִם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "CD17399B-282A-4000-8000-2DCF5EFE6658",
+      "name": "Ezion-Geber",
+      "latitude": 29.55,
+      "longitude": 34.95,
+      "activeYearStart": -950,
+      "activeYearEnd": -950,
+      "scriptureReferences": [
+        {
+          "book": "1 Kings",
+          "chapter": 9,
+          "verse": 26
+        }
+      ],
+      "localizedName": "עֶצְיֹן גֶּבֶר",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "1A7A6E60-EEE9-4000-8000-9AD8602F241A",
+      "name": "Jerusalem (Queen of Sheba)",
+      "latitude": 31.7683,
+      "longitude": 35.2137,
+      "activeYearStart": -945,
+      "activeYearEnd": -945,
+      "scriptureReferences": [
+        {
+          "book": "1 Kings",
+          "chapter": 10,
+          "verse": 2
+        }
+      ],
+      "localizedName": "יְרוּשָׁלַ͏ִם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "693D7454-9B7D-4000-8000-621D14C5E021",
+      "name": "Jerusalem (Judah)",
+      "latitude": 31.7683,
+      "longitude": 35.2137,
+      "activeYearStart": -930,
+      "activeYearEnd": -930,
+      "scriptureReferences": [
+        {
+          "book": "1 Kings",
+          "chapter": 12,
+          "verse": 21
+        }
+      ],
+      "localizedName": "יְרוּשָׁלַ͏ִם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "8BD65A30-8746-4000-8000-180B6BCF2D82",
+      "name": "Tirzah",
+      "latitude": 32.25,
+      "longitude": 35.28,
+      "activeYearStart": -930,
+      "activeYearEnd": -930,
+      "scriptureReferences": [
+        {
+          "book": "1 Kings",
+          "chapter": 14,
+          "verse": 17
+        }
+      ],
+      "localizedName": "תִּרְצָה",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "B8267EAF-8C54-4000-8000-A4314D8B8327",
+      "name": "Bethel (Golden Calf)",
+      "latitude": 31.9292,
+      "longitude": 35.2222,
+      "activeYearStart": -929,
+      "activeYearEnd": -929,
+      "scriptureReferences": [
+        {
+          "book": "1 Kings",
+          "chapter": 12,
+          "verse": 28
+        }
+      ],
+      "localizedName": "בֵּית־אֵל",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "29584C09-5BA7-4000-8000-73BD31026FF0",
+      "name": "Halah (Assyria)",
+      "latitude": 36.35,
+      "longitude": 43.15,
+      "activeYearStart": -722,
+      "activeYearEnd": -722,
+      "scriptureReferences": [
+        {
+          "book": "2 Kings",
+          "chapter": 17,
+          "verse": 6
+        }
+      ],
+      "localizedName": "Halah (Assyria)",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "CF17B340-E03A-4000-8000-87A99B2B6734",
+      "name": "Jerusalem (Judah Remains)",
+      "latitude": 31.7683,
+      "longitude": 35.2137,
+      "activeYearStart": -722,
+      "activeYearEnd": -722,
+      "scriptureReferences": [
+        {
+          "book": "2 Kings",
+          "chapter": 17,
+          "verse": 18
+        }
+      ],
+      "localizedName": "יְרוּשָׁלַ͏ִם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "73995896-9C16-4000-8000-D86733768718",
+      "name": "Jerusalem (Deliverance)",
+      "latitude": 31.7683,
+      "longitude": 35.2137,
+      "activeYearStart": -701,
+      "activeYearEnd": -701,
+      "scriptureReferences": [
+        {
+          "book": "2 Kings",
+          "chapter": 19,
+          "verse": 35
+        }
+      ],
+      "localizedName": "יְרוּשָׁלַ͏ִם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "85F16C73-07A6-4000-8000-E3AF1626067B",
+      "name": "Jerusalem (Covenant)",
+      "latitude": 31.7683,
+      "longitude": 35.2137,
+      "activeYearStart": -622,
+      "activeYearEnd": -622,
+      "scriptureReferences": [
+        {
+          "book": "2 Kings",
+          "chapter": 23,
+          "verse": 3
+        }
+      ],
+      "localizedName": "יְרוּשָׁלַ͏ִם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "1FEDE5A6-A044-4000-8000-FEAAA4D5F186",
+      "name": "Bethel (Altars Removed)",
+      "latitude": 31.9292,
+      "longitude": 35.2222,
+      "activeYearStart": -622,
+      "activeYearEnd": -622,
+      "scriptureReferences": [
+        {
+          "book": "2 Kings",
+          "chapter": 23,
+          "verse": 15
+        }
+      ],
+      "localizedName": "בֵּית־אֵל",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "95E20BF4-18CF-4000-8000-6B2CF7DED454",
+      "name": "Jerusalem (Deportation)",
+      "latitude": 31.7683,
+      "longitude": 35.2137,
+      "activeYearStart": -605,
+      "activeYearEnd": -605,
+      "scriptureReferences": [
+        {
+          "book": "Daniel",
+          "chapter": 1,
+          "verse": 3
+        }
+      ],
+      "localizedName": "יְרוּשָׁלַ͏ִם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "240D404D-350C-4000-8000-C4D61E1A2CD9",
+      "name": "Babylon (Fiery Furnace)",
+      "latitude": 32.54,
+      "longitude": 44.425,
+      "activeYearStart": -580,
+      "activeYearEnd": -580,
+      "scriptureReferences": [
+        {
+          "book": "Daniel",
+          "chapter": 3,
+          "verse": 18
+        }
+      ],
+      "localizedName": "בָּבֶל",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "ECC59993-CC0F-4000-8000-C0C54A3E00E6",
+      "name": "Babylon (Lions' Den)",
+      "latitude": 32.532,
+      "longitude": 44.418,
+      "activeYearStart": -539,
+      "activeYearEnd": -539,
+      "scriptureReferences": [
+        {
+          "book": "Daniel",
+          "chapter": 6,
+          "verse": 22
+        }
+      ],
+      "localizedName": "בָּבֶל",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "8A2D444D-9A64-4000-8000-228522323F9B",
+      "name": "Wilderness of Zin",
+      "latitude": 30.5,
+      "longitude": 34.7,
+      "activeYearStart": -1407,
+      "activeYearEnd": -1407,
+      "scriptureReferences": [
+        {
+          "book": "Numbers",
+          "chapter": 20,
+          "verse": 1
+        }
+      ],
+      "localizedName": "Wilderness of Zin",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "98233F25-5A0E-4000-8000-F6F6A81D36D7",
+      "name": "Mount Hor",
+      "latitude": 30.31,
+      "longitude": 35.4,
+      "activeYearStart": -1407,
+      "activeYearEnd": -1407,
+      "scriptureReferences": [
+        {
+          "book": "Numbers",
+          "chapter": 20,
+          "verse": 28
+        }
+      ],
+      "localizedName": "הֹר הָהָר",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "79DB50A0-833A-4000-8000-DFCD26C7EB63",
+      "name": "Moab (Bronze Serpent)",
+      "latitude": 31.5,
+      "longitude": 35.75,
+      "activeYearStart": -1407,
+      "activeYearEnd": -1407,
+      "scriptureReferences": [
+        {
+          "book": "Numbers",
+          "chapter": 21,
+          "verse": 9
+        }
+      ],
+      "localizedName": "מוֹאָב",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "31735BFC-9FFC-4000-8000-F49EFF70165B",
+      "name": "Jerusalem (Upper Room)",
+      "latitude": 31.776,
+      "longitude": 35.232,
+      "activeYearStart": 30,
+      "activeYearEnd": 30,
+      "scriptureReferences": [
+        {
+          "book": "Acts",
+          "chapter": 1,
+          "verse": 26
+        }
+      ],
+      "localizedName": "יְרוּשָׁלַ͏ִם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "0FA3B1C3-61BE-4000-8000-6A1461C28C83",
+      "name": "Jerusalem (Pentecost)",
+      "latitude": 31.7683,
+      "longitude": 35.2137,
+      "activeYearStart": 30,
+      "activeYearEnd": 30,
+      "scriptureReferences": [
+        {
+          "book": "Acts",
+          "chapter": 2,
+          "verse": 41
+        }
+      ],
+      "localizedName": "יְרוּשָׁלַ͏ִם",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "DE9C6487-6618-4000-8000-54E345DF7CF2",
+      "name": "Gaza Road",
+      "latitude": 31.42,
+      "longitude": 34.35,
+      "activeYearStart": 34,
+      "activeYearEnd": 34,
+      "scriptureReferences": [
+        {
+          "book": "Acts",
+          "chapter": 8,
+          "verse": 38
+        }
+      ],
+      "localizedName": "Gaza Road",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "0F20481D-1C51-4000-8000-6FAF034BE4A0",
+      "name": "Damascus Road",
+      "latitude": 33.45,
+      "longitude": 36.55,
+      "activeYearStart": 34,
+      "activeYearEnd": 34,
+      "scriptureReferences": [
+        {
+          "book": "Acts",
+          "chapter": 9,
+          "verse": 4
+        }
+      ],
+      "localizedName": "דַּמֶּשֶׂק",
+      "siteConfidence": "Verified"
+    },
+    {
+      "id": "66EE7094-82CE-4000-8000-6EE8CAE2B97C",
+      "name": "Arabia",
+      "latitude": 29.0,
+      "longitude": 36.5,
+      "activeYearStart": 34,
+      "activeYearEnd": 34,
+      "scriptureReferences": [
+        {
+          "book": "Galatians",
+          "chapter": 1,
+          "verse": 17
+        }
+      ],
+      "localizedName": "Arabia",
+      "siteConfidence": "Verified"
     }
   ]
 }

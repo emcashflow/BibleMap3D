@@ -1,9 +1,10 @@
 {
-  "version": 1,
+  "version": 2,
   "features": [
     {
       "id": "egypt-new-kingdom",
       "name": "Egyptian Empire (approx.)",
+      "shortName": "Egypt",
       "kind": "empire",
       "activeYearStart": -1550,
       "activeYearEnd": -1070,
@@ -16,92 +17,9 @@
       "style": { "fillHex": "#C9A227", "strokeHex": "#E8C84A", "targetAlpha": 0.38, "lineWidth": 2 }
     },
     {
-      "id": "united-monarchy",
-      "name": "United Monarchy (approx.)",
-      "kind": "empire",
-      "activeYearStart": -1000,
-      "activeYearEnd": -930,
-      "fadeInStart": -1020,
-      "fadeOutEnd": -900,
-      "coordinates": [
-        [33.8, 34.2], [33.8, 36.0], [31.0, 36.2], [30.5, 34.8],
-        [31.8, 34.0], [33.8, 34.2]
-      ],
-      "style": { "fillHex": "#4A90D9", "strokeHex": "#7AB8F5", "targetAlpha": 0.42, "lineWidth": 2 }
-    },
-    {
-      "id": "assyrian-empire",
-      "name": "Assyrian Empire (approx.)",
-      "kind": "empire",
-      "activeYearStart": -900,
-      "activeYearEnd": -612,
-      "fadeInStart": -950,
-      "fadeOutEnd": -580,
-      "coordinates": [
-        [37.5, 38.0], [37.5, 44.5], [33.0, 46.0], [31.5, 42.0],
-        [32.5, 38.5], [37.5, 38.0]
-      ],
-      "style": { "fillHex": "#8B4513", "strokeHex": "#CD853F", "targetAlpha": 0.40, "lineWidth": 2 }
-    },
-    {
-      "id": "babylonian-empire",
-      "name": "Neo-Babylonian Empire (approx.)",
-      "kind": "empire",
-      "activeYearStart": -605,
-      "activeYearEnd": -539,
-      "fadeInStart": -620,
-      "fadeOutEnd": -520,
-      "coordinates": [
-        [36.5, 42.0], [36.5, 48.0], [30.5, 49.0], [29.5, 44.0],
-        [32.0, 42.0], [36.5, 42.0]
-      ],
-      "style": { "fillHex": "#D4782C", "strokeHex": "#FF9F4A", "targetAlpha": 0.45, "lineWidth": 2 }
-    },
-    {
-      "id": "persian-empire",
-      "name": "Persian Empire (approx.)",
-      "kind": "empire",
-      "activeYearStart": -539,
-      "activeYearEnd": -330,
-      "fadeInStart": -560,
-      "fadeOutEnd": -300,
-      "coordinates": [
-        [38.0, 44.0], [38.0, 58.0], [28.0, 60.0], [26.0, 50.0],
-        [30.0, 44.0], [38.0, 44.0]
-      ],
-      "style": { "fillHex": "#6B5B95", "strokeHex": "#9B8EC4", "targetAlpha": 0.38, "lineWidth": 2 }
-    },
-    {
-      "id": "hellenistic-kingdoms",
-      "name": "Hellenistic Kingdoms (approx.)",
-      "kind": "empire",
-      "activeYearStart": -330,
-      "activeYearEnd": -63,
-      "fadeInStart": -350,
-      "fadeOutEnd": -40,
-      "coordinates": [
-        [37.5, 32.0], [37.5, 40.0], [30.0, 42.0], [28.0, 36.0],
-        [32.0, 32.0], [37.5, 32.0]
-      ],
-      "style": { "fillHex": "#2E86AB", "strokeHex": "#5BAFD4", "targetAlpha": 0.36, "lineWidth": 2 }
-    },
-    {
-      "id": "roman-provincial",
-      "name": "Roman Provincial Rule (approx.)",
-      "kind": "empire",
-      "activeYearStart": -63,
-      "activeYearEnd": 100,
-      "fadeInStart": -80,
-      "fadeOutEnd": 120,
-      "coordinates": [
-        [37.0, 34.0], [37.0, 37.5], [30.5, 38.0], [30.0, 34.5],
-        [33.5, 33.5], [37.0, 34.0]
-      ],
-      "style": { "fillHex": "#B33A3A", "strokeHex": "#E05A5A", "targetAlpha": 0.40, "lineWidth": 2 }
-    },
-    {
       "id": "exodus-route",
       "name": "Exodus Route (traditional approx.)",
+      "shortName": "Exodus Route",
       "kind": "route",
       "activeYearStart": -1446,
       "activeYearEnd": -1406,
@@ -116,6 +34,7 @@
     {
       "id": "wilderness-wandering",
       "name": "Wilderness Wandering (approx.)",
+      "shortName": "Wilderness",
       "kind": "route",
       "activeYearStart": -1446,
       "activeYearEnd": -1406,
@@ -128,8 +47,144 @@
       "style": { "strokeHex": "#F4A261", "targetAlpha": 0.70, "lineWidth": 3 }
     },
     {
+      "id": "united-monarchy",
+      "name": "United Monarchy (approx.)",
+      "shortName": "United Monarchy",
+      "kind": "empire",
+      "activeYearStart": -1000,
+      "activeYearEnd": -930,
+      "fadeInStart": -1020,
+      "fadeOutEnd": -900,
+      "coordinates": [
+        [33.8, 34.2], [33.8, 36.0], [31.0, 36.2], [30.5, 34.8],
+        [31.8, 34.0], [33.8, 34.2]
+      ],
+      "style": { "fillHex": "#4A90D9", "strokeHex": "#7AB8F5", "targetAlpha": 0.42, "lineWidth": 2 }
+    },
+    {
+      "id": "kingdom-of-israel",
+      "name": "Kingdom of Israel — northern (approx.)",
+      "shortName": "Israel (North)",
+      "kind": "empire",
+      "activeYearStart": -930,
+      "activeYearEnd": -722,
+      "fadeInStart": -940,
+      "fadeOutEnd": -700,
+      "coordinates": [
+        [33.4, 34.8], [33.4, 36.4], [32.0, 36.5], [31.8, 35.4],
+        [32.4, 34.6], [33.4, 34.8]
+      ],
+      "style": { "fillHex": "#3D7EA6", "strokeHex": "#6BAED6", "targetAlpha": 0.40, "lineWidth": 2 }
+    },
+    {
+      "id": "kingdom-of-judah",
+      "name": "Kingdom of Judah (approx.)",
+      "shortName": "Judah",
+      "kind": "empire",
+      "activeYearStart": -930,
+      "activeYearEnd": -586,
+      "fadeInStart": -940,
+      "fadeOutEnd": -560,
+      "coordinates": [
+        [31.9, 34.6], [31.9, 35.6], [30.8, 35.6], [30.6, 34.8],
+        [31.2, 34.5], [31.9, 34.6]
+      ],
+      "style": { "fillHex": "#2F6F4E", "strokeHex": "#5FAF7A", "targetAlpha": 0.42, "lineWidth": 2 }
+    },
+    {
+      "id": "assyrian-empire",
+      "name": "Assyrian Empire (approx.)",
+      "shortName": "Assyria",
+      "kind": "empire",
+      "activeYearStart": -900,
+      "activeYearEnd": -612,
+      "fadeInStart": -950,
+      "fadeOutEnd": -580,
+      "coordinates": [
+        [37.5, 38.0], [37.5, 44.5], [33.0, 46.0], [31.5, 42.0],
+        [32.5, 38.5], [37.5, 38.0]
+      ],
+      "style": { "fillHex": "#8B4513", "strokeHex": "#CD853F", "targetAlpha": 0.40, "lineWidth": 2 }
+    },
+    {
+      "id": "babylonian-empire",
+      "name": "Neo-Babylonian Empire (approx.)",
+      "shortName": "Babylon",
+      "kind": "empire",
+      "activeYearStart": -605,
+      "activeYearEnd": -539,
+      "fadeInStart": -620,
+      "fadeOutEnd": -520,
+      "coordinates": [
+        [36.5, 42.0], [36.5, 48.0], [30.5, 49.0], [29.5, 44.0],
+        [32.0, 42.0], [36.5, 42.0]
+      ],
+      "style": { "fillHex": "#D4782C", "strokeHex": "#FF9F4A", "targetAlpha": 0.45, "lineWidth": 2 }
+    },
+    {
+      "id": "persian-empire",
+      "name": "Persian Empire (approx.)",
+      "shortName": "Persia",
+      "kind": "empire",
+      "activeYearStart": -539,
+      "activeYearEnd": -330,
+      "fadeInStart": -560,
+      "fadeOutEnd": -300,
+      "coordinates": [
+        [38.0, 44.0], [38.0, 58.0], [28.0, 60.0], [26.0, 50.0],
+        [30.0, 44.0], [38.0, 44.0]
+      ],
+      "style": { "fillHex": "#6B5B95", "strokeHex": "#9B8EC4", "targetAlpha": 0.38, "lineWidth": 2 }
+    },
+    {
+      "id": "hasmonean-judaea",
+      "name": "Hasmonean Judaea (approx.)",
+      "shortName": "Hasmoneans",
+      "kind": "empire",
+      "activeYearStart": -140,
+      "activeYearEnd": -63,
+      "fadeInStart": -160,
+      "fadeOutEnd": -40,
+      "coordinates": [
+        [33.2, 34.5], [33.2, 36.2], [31.2, 36.3], [30.8, 34.8],
+        [31.8, 34.3], [33.2, 34.5]
+      ],
+      "style": { "fillHex": "#4E8D6A", "strokeHex": "#7BC49A", "targetAlpha": 0.38, "lineWidth": 2 }
+    },
+    {
+      "id": "hellenistic-kingdoms",
+      "name": "Hellenistic Kingdoms (approx.)",
+      "shortName": "Hellenistic",
+      "kind": "empire",
+      "activeYearStart": -330,
+      "activeYearEnd": -63,
+      "fadeInStart": -350,
+      "fadeOutEnd": -40,
+      "coordinates": [
+        [37.5, 32.0], [37.5, 40.0], [30.0, 42.0], [28.0, 36.0],
+        [32.0, 32.0], [37.5, 32.0]
+      ],
+      "style": { "fillHex": "#2E86AB", "strokeHex": "#5BAFD4", "targetAlpha": 0.36, "lineWidth": 2 }
+    },
+    {
+      "id": "roman-provincial",
+      "name": "Roman Provincial Rule (approx.)",
+      "shortName": "Rome",
+      "kind": "empire",
+      "activeYearStart": -63,
+      "activeYearEnd": 100,
+      "fadeInStart": -80,
+      "fadeOutEnd": 120,
+      "coordinates": [
+        [37.0, 34.0], [37.0, 37.5], [30.5, 38.0], [30.0, 34.5],
+        [33.5, 33.5], [37.0, 34.0]
+      ],
+      "style": { "fillHex": "#B33A3A", "strokeHex": "#E05A5A", "targetAlpha": 0.40, "lineWidth": 2 }
+    },
+    {
       "id": "jerusalem-walls",
       "name": "Jerusalem (approx. city bounds)",
+      "shortName": "Jerusalem",
       "kind": "wall",
       "activeYearStart": -1000,
       "activeYearEnd": 100,

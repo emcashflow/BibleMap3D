@@ -6,14 +6,48 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXCopyFilesBuildPhase section */
+		F44896753000222300E96F06 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		F44892162FFFAA2200E96F06 /* BibleMap3D.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BibleMap3D.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F44892302FFFAA2400E96F06 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
+		F44896603000222100E96F06 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		F44896623000222100E96F06 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		F44892182FFFAA2200E96F06 /* BibleMap3D */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFolders = (
+				JourneyNarration,
+			);
 			path = BibleMap3D;
+			sourceTree = "<group>";
+		};
+		F44896643000222100E96F06 /* Premium-Monthly */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Premium-Monthly";
+			sourceTree = "<group>";
+		};
+		F44896813000227000E96F06 /* Premium-Yearly */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Premium-Yearly";
+			sourceTree = "<group>";
+		};
+		F448969D300022A200E96F06 /* Premium-Lifetime */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Premium-Lifetime";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -33,6 +67,11 @@
 			isa = PBXGroup;
 			children = (
 				F44892182FFFAA2200E96F06 /* BibleMap3D */,
+				F44892302FFFAA2400E96F06 /* Products.storekit */,
+				F44896643000222100E96F06 /* Premium-Monthly */,
+				F44896813000227000E96F06 /* Premium-Yearly */,
+				F448969D300022A200E96F06 /* Premium-Lifetime */,
+				F448965F3000222100E96F06 /* Frameworks */,
 				F44892172FFFAA2200E96F06 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -45,6 +84,15 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		F448965F3000222100E96F06 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F44896603000222100E96F06 /* WidgetKit.framework */,
+				F44896623000222100E96F06 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -55,6 +103,7 @@
 				F44892122FFFAA2200E96F06 /* Sources */,
 				F44892132FFFAA2200E96F06 /* Frameworks */,
 				F44892142FFFAA2200E96F06 /* Resources */,
+				F44896753000222300E96F06 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
@@ -177,7 +226,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -234,7 +283,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -251,11 +300,13 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MNNF9QMXX7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "BibleMap3D-Info.plist";
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "BibleMap3D sends one inspirational Bible verse each day at the time you choose.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -265,6 +316,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.elliot.BibleMap3D;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				STOREKIT_CONFIGURATION_FILE = Products.storekit;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -282,11 +334,13 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MNNF9QMXX7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "BibleMap3D-Info.plist";
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "BibleMap3D sends one inspirational Bible verse each day at the time you choose.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -296,6 +350,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.elliot.BibleMap3D;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				STOREKIT_CONFIGURATION_FILE = Products.storekit;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;

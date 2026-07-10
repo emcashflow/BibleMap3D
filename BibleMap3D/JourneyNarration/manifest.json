@@ -1,0 +1,952 @@
+{
+  "version": 1,
+  "voice": "onyx",
+  "model": "tts-1-hd",
+  "clips": [
+    {
+      "journeyID": "abraham-call",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/abraham-call/0.mp3",
+      "text": "Terah's family departs Ur toward Canaan.",
+      "status": "created"
+    },
+    {
+      "journeyID": "abraham-call",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/abraham-call/1.mp3",
+      "text": "Yahweh calls Abram to leave country and kindred.",
+      "status": "created"
+    },
+    {
+      "journeyID": "abraham-call",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/abraham-call/2.mp3",
+      "text": "Abram builds an altar at the oak of Moreh.",
+      "status": "created"
+    },
+    {
+      "journeyID": "abraham-call",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/abraham-call/3.mp3",
+      "text": "He pitches his tent between Bethel and Ai and calls on Yahweh.",
+      "status": "created"
+    },
+    {
+      "journeyID": "abraham-call",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/abraham-call/4.mp3",
+      "text": "Abram settles in the oaks of Mamre at Hebron.",
+      "status": "created"
+    },
+    {
+      "journeyID": "joseph-egypt",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/joseph-egypt/0.mp3",
+      "text": "Jacob dwells in Canaan; Joseph tends flocks with his brothers.",
+      "status": "created"
+    },
+    {
+      "journeyID": "joseph-egypt",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/joseph-egypt/1.mp3",
+      "text": "Brothers cast Joseph into a pit and sell him to Ishmaelite traders.",
+      "status": "created"
+    },
+    {
+      "journeyID": "joseph-egypt",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/joseph-egypt/2.mp3",
+      "text": "Joseph is sold in Egypt and rises from prison to govern the land.",
+      "status": "created"
+    },
+    {
+      "journeyID": "exodus",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/exodus/0.mp3",
+      "text": "Israel departs Egypt after the Passover.",
+      "status": "created"
+    },
+    {
+      "journeyID": "exodus",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/exodus/1.mp3",
+      "text": "The first encampment after leaving Rameses.",
+      "status": "created"
+    },
+    {
+      "journeyID": "exodus",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/exodus/2.mp3",
+      "text": "Yahweh divides the sea; Israel crosses on dry ground.",
+      "status": "created"
+    },
+    {
+      "journeyID": "exodus",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/exodus/3.mp3",
+      "text": "The covenant is given at the mountain of God.",
+      "status": "created"
+    },
+    {
+      "journeyID": "exodus",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/exodus/4.mp3",
+      "text": "Israel camps at the threshold of Canaan.",
+      "status": "created"
+    },
+    {
+      "journeyID": "exodus",
+      "checkpointIndex": 5,
+      "file": "BibleMap3D/JourneyNarration/exodus/5.mp3",
+      "text": "Israel encamps opposite Jericho, ready to enter the land.",
+      "status": "created"
+    },
+    {
+      "journeyID": "conquest-canaan",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/conquest-canaan/0.mp3",
+      "text": "The ark stands in the Jordan; Israel crosses on dry ground.",
+      "status": "created"
+    },
+    {
+      "journeyID": "conquest-canaan",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/conquest-canaan/1.mp3",
+      "text": "The walls fall; the city is devoted to Yahweh.",
+      "status": "created"
+    },
+    {
+      "journeyID": "conquest-canaan",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/conquest-canaan/2.mp3",
+      "text": "Israel takes Ai after learning to trust Yahweh fully.",
+      "status": "created"
+    },
+    {
+      "journeyID": "conquest-canaan",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/conquest-canaan/3.mp3",
+      "text": "Israel renews covenant at the camp in the Jordan valley.",
+      "status": "created"
+    },
+    {
+      "journeyID": "conquest-canaan",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/conquest-canaan/4.mp3",
+      "text": "The tabernacle is set up; the land is divided among the tribes.",
+      "status": "created"
+    },
+    {
+      "journeyID": "david-kingship",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/david-kingship/0.mp3",
+      "text": "Samuel anoints David, son of Jesse.",
+      "status": "created"
+    },
+    {
+      "journeyID": "david-kingship",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/david-kingship/1.mp3",
+      "text": "David flees from Saul and hides in strongholds.",
+      "status": "created"
+    },
+    {
+      "journeyID": "david-kingship",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/david-kingship/2.mp3",
+      "text": "David serves in Saul's court and plays the harp before the king.",
+      "status": "created"
+    },
+    {
+      "journeyID": "david-kingship",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/david-kingship/3.mp3",
+      "text": "Judah anoints David king at Hebron.",
+      "status": "created"
+    },
+    {
+      "journeyID": "david-kingship",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/david-kingship/4.mp3",
+      "text": "David captures Zion and makes Jerusalem the capital.",
+      "status": "created"
+    },
+    {
+      "journeyID": "elijah-prophet",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/elijah-prophet/0.mp3",
+      "text": "Elijah the Tishbite announces drought upon Israel.",
+      "status": "created"
+    },
+    {
+      "journeyID": "elijah-prophet",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/elijah-prophet/1.mp3",
+      "text": "Ravens feed Elijah beside the brook east of the Jordan.",
+      "status": "created"
+    },
+    {
+      "journeyID": "elijah-prophet",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/elijah-prophet/2.mp3",
+      "text": "A widow's jar of oil does not run dry.",
+      "status": "created"
+    },
+    {
+      "journeyID": "elijah-prophet",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/elijah-prophet/3.mp3",
+      "text": "Fire falls on the altar; Israel sees Yahweh is God.",
+      "status": "created"
+    },
+    {
+      "journeyID": "elijah-prophet",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/elijah-prophet/4.mp3",
+      "text": "Elijah outruns Ahab's chariot to Jezreel.",
+      "status": "created"
+    },
+    {
+      "journeyID": "elijah-prophet",
+      "checkpointIndex": 5,
+      "file": "BibleMap3D/JourneyNarration/elijah-prophet/5.mp3",
+      "text": "Fleeing Jezebel, Elijah travels a day's journey into the wilderness.",
+      "status": "created"
+    },
+    {
+      "journeyID": "elijah-prophet",
+      "checkpointIndex": 6,
+      "file": "BibleMap3D/JourneyNarration/elijah-prophet/6.mp3",
+      "text": "Yahweh meets Elijah in a gentle whisper at the cave.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jonah-nineveh",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/jonah-nineveh/0.mp3",
+      "text": "Jonah boards a ship fleeing from Yahweh's presence.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jonah-nineveh",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/jonah-nineveh/1.mp3",
+      "text": "A great storm rises; Jonah is cast into the sea.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jonah-nineveh",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/jonah-nineveh/2.mp3",
+      "text": "Jonah proclaims judgment; the city repents.",
+      "status": "created"
+    },
+    {
+      "journeyID": "exile-return",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/exile-return/0.mp3",
+      "text": "Cyrus decrees that the exiles may return to Jerusalem.",
+      "status": "created"
+    },
+    {
+      "journeyID": "exile-return",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/exile-return/1.mp3",
+      "text": "The returned exiles set up the altar and lay the temple foundation.",
+      "status": "created"
+    },
+    {
+      "journeyID": "exile-return",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/exile-return/2.mp3",
+      "text": "Nehemiah rebuilds the walls despite opposition.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jesus-galilee",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/jesus-galilee/0.mp3",
+      "text": "Jesus grows up in Nazareth of Galilee.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jesus-galilee",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/jesus-galilee/1.mp3",
+      "text": "John baptizes Jesus; the Spirit descends like a dove.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jesus-galilee",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/jesus-galilee/2.mp3",
+      "text": "Jesus fasts forty days and withstands the tempter.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jesus-galilee",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/jesus-galilee/3.mp3",
+      "text": "Jesus makes Capernaum his ministry base by the sea.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jesus-galilee",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/jesus-galilee/4.mp3",
+      "text": "He calls fishermen and calms the storm on the lake.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jesus-galilee",
+      "checkpointIndex": 5,
+      "file": "BibleMap3D/JourneyNarration/jesus-galilee/5.mp3",
+      "text": "Jesus is transfigured before Peter, James, and John.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jesus-galilee",
+      "checkpointIndex": 6,
+      "file": "BibleMap3D/JourneyNarration/jesus-galilee/6.mp3",
+      "text": "Peter confesses Jesus as the Christ, the Son of the living God.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jesus-jerusalem-road",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/jesus-jerusalem-road/0.mp3",
+      "text": "Jesus sets out from Galilee toward Jerusalem.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jesus-jerusalem-road",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/jesus-jerusalem-road/1.mp3",
+      "text": "He passes through Samaria on the way south.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jesus-jerusalem-road",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/jesus-jerusalem-road/2.mp3",
+      "text": "Jesus passes through Jericho; Zacchaeus climbs a sycamore tree.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jesus-jerusalem-road",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/jesus-jerusalem-road/3.mp3",
+      "text": "He approaches Jerusalem and weeps over the city.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jesus-jerusalem-road",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/jesus-jerusalem-road/4.mp3",
+      "text": "Jesus enters the city amid shouts of praise.",
+      "status": "created"
+    },
+    {
+      "journeyID": "passion-week",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/passion-week/0.mp3",
+      "text": "Jesus prays in Gethsemane while disciples sleep.",
+      "status": "created"
+    },
+    {
+      "journeyID": "passion-week",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/passion-week/1.mp3",
+      "text": "Jesus is tried before the council and Pilate.",
+      "status": "created"
+    },
+    {
+      "journeyID": "passion-week",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/passion-week/2.mp3",
+      "text": "He is crucified and buried; the tomb is found empty on the third day.",
+      "status": "created"
+    },
+    {
+      "journeyID": "passion-week",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/passion-week/3.mp3",
+      "text": "The risen Jesus walks with two disciples and opens the Scriptures.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-first",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/paul-first/0.mp3",
+      "text": "Paul and Barnabas are sent out by the church at Antioch.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-first",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/paul-first/1.mp3",
+      "text": "They sail from the port of Seleucia to Cyprus.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-first",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/paul-first/2.mp3",
+      "text": "Paul proclaims the word in the synagogues of Cyprus.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-first",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/paul-first/3.mp3",
+      "text": "The proconsul Sergius Paulus believes.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-first",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/paul-first/4.mp3",
+      "text": "Paul's party arrives on the southern coast of Asia Minor.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-first",
+      "checkpointIndex": 5,
+      "file": "BibleMap3D/JourneyNarration/paul-first/5.mp3",
+      "text": "Paul preaches in the synagogue of Pisidian Antioch.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-first",
+      "checkpointIndex": 6,
+      "file": "BibleMap3D/JourneyNarration/paul-first/6.mp3",
+      "text": "A great multitude believes in Iconium.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-first",
+      "checkpointIndex": 7,
+      "file": "BibleMap3D/JourneyNarration/paul-first/7.mp3",
+      "text": "Paul is stoned and left for dead, yet rises and continues.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-first",
+      "checkpointIndex": 8,
+      "file": "BibleMap3D/JourneyNarration/paul-first/8.mp3",
+      "text": "Paul and Barnabas preach and make many disciples in Derbe.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-first",
+      "checkpointIndex": 9,
+      "file": "BibleMap3D/JourneyNarration/paul-first/9.mp3",
+      "text": "They return to Antioch and report all that God had done.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-second",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/paul-second/0.mp3",
+      "text": "Paul and Silas are commended by the church and depart.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-second",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/paul-second/1.mp3",
+      "text": "Paul strengthens the disciples he had made.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-second",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/paul-second/2.mp3",
+      "text": "Paul sees the Macedonian call in a vision.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-second",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/paul-second/3.mp3",
+      "text": "Lydia believes; Paul and Silas sing in prison.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-second",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/paul-second/4.mp3",
+      "text": "Paul reasons in the synagogue for three Sabbaths.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-second",
+      "checkpointIndex": 5,
+      "file": "BibleMap3D/JourneyNarration/paul-second/5.mp3",
+      "text": "The Bereans receive the word with eagerness and examine the Scriptures.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-second",
+      "checkpointIndex": 6,
+      "file": "BibleMap3D/JourneyNarration/paul-second/6.mp3",
+      "text": "Paul proclaims the unknown God on the Areopagus.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-second",
+      "checkpointIndex": 7,
+      "file": "BibleMap3D/JourneyNarration/paul-second/7.mp3",
+      "text": "Paul labors a year and a half, teaching the word of God.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-second",
+      "checkpointIndex": 8,
+      "file": "BibleMap3D/JourneyNarration/paul-second/8.mp3",
+      "text": "Paul leaves Priscilla and Aquila; he will return to Ephesus later.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-second",
+      "checkpointIndex": 9,
+      "file": "BibleMap3D/JourneyNarration/paul-second/9.mp3",
+      "text": "Paul returns and spends time strengthening the disciples.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-third",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/paul-third/0.mp3",
+      "text": "Paul sets out on his third journey through the region.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-third",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/paul-third/1.mp3",
+      "text": "He strengthens all the disciples in Galatia and Phrygia.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-third",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/paul-third/2.mp3",
+      "text": "Paul teaches daily for two years; the word spreads through Asia.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-third",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/paul-third/3.mp3",
+      "text": "Paul raises Eutychus during an all-night teaching.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-third",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/paul-third/4.mp3",
+      "text": "Paul summons the Ephesian elders and charges them to shepherd the flock.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-third",
+      "checkpointIndex": 5,
+      "file": "BibleMap3D/JourneyNarration/paul-third/5.mp3",
+      "text": "Paul arrives in Jerusalem despite warnings along the way.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-third",
+      "checkpointIndex": 6,
+      "file": "BibleMap3D/JourneyNarration/paul-third/6.mp3",
+      "text": "Paul is imprisoned and held at Caesarea for two years.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-rome",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/paul-rome/0.mp3",
+      "text": "Paul appeals to Caesar and boards a ship for Italy.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-rome",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/paul-rome/1.mp3",
+      "text": "The ship struggles against contrary winds near Fair Havens.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-rome",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/paul-rome/2.mp3",
+      "text": "All 276 aboard reach shore safely after the shipwreck.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-rome",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/paul-rome/3.mp3",
+      "text": "Paul dwells two whole years preaching the kingdom of God unhindered.",
+      "status": "created"
+    },
+    {
+      "journeyID": "judges-cycle",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/judges-cycle/0.mp3",
+      "text": "Othniel, Caleb's nephew, becomes the first judge and delivers Israel from Cushan-rishathaim.",
+      "status": "created"
+    },
+    {
+      "journeyID": "judges-cycle",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/judges-cycle/1.mp3",
+      "text": "Ehud the left-handed judge strikes down Eglon king of Moab.",
+      "status": "created"
+    },
+    {
+      "journeyID": "judges-cycle",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/judges-cycle/2.mp3",
+      "text": "Deborah and Barak defeat Sisera's chariots by the waters of Kishon.",
+      "status": "created"
+    },
+    {
+      "journeyID": "judges-cycle",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/judges-cycle/3.mp3",
+      "text": "Gideon's three hundred rout the Midianite camp with torches and trumpets.",
+      "status": "created"
+    },
+    {
+      "journeyID": "judges-cycle",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/judges-cycle/4.mp3",
+      "text": "Jephthah leads Gilead against the Ammonites.",
+      "status": "created"
+    },
+    {
+      "journeyID": "judges-cycle",
+      "checkpointIndex": 5,
+      "file": "BibleMap3D/JourneyNarration/judges-cycle/5.mp3",
+      "text": "Samson's strength is bound up with his Nazirite vow.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jacob-return",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/jacob-return/0.mp3",
+      "text": "Jacob dreams of a ladder reaching to heaven; Yahweh renews the promise.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jacob-return",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/jacob-return/1.mp3",
+      "text": "Jacob labors for Laban and marries Leah and Rachel.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jacob-return",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/jacob-return/2.mp3",
+      "text": "Angels meet Jacob as he returns toward Canaan.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jacob-return",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/jacob-return/3.mp3",
+      "text": "Jacob wrestles until daybreak and is renamed Israel.",
+      "status": "created"
+    },
+    {
+      "journeyID": "jacob-return",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/jacob-return/4.mp3",
+      "text": "Jacob settles near Shechem in the land of his sojournings.",
+      "status": "created"
+    },
+    {
+      "journeyID": "samuel-anointing",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/samuel-anointing/0.mp3",
+      "text": "Hannah prays at the tabernacle; Samuel is born and dedicated to Yahweh.",
+      "status": "created"
+    },
+    {
+      "journeyID": "samuel-anointing",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/samuel-anointing/1.mp3",
+      "text": "Samuel judges Israel and builds an altar at Ramah.",
+      "status": "created"
+    },
+    {
+      "journeyID": "samuel-anointing",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/samuel-anointing/2.mp3",
+      "text": "Israel gathers and demands a king like the nations.",
+      "status": "created"
+    },
+    {
+      "journeyID": "samuel-anointing",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/samuel-anointing/3.mp3",
+      "text": "Samuel anoints Saul king over Israel.",
+      "status": "created"
+    },
+    {
+      "journeyID": "solomon-glory",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/solomon-glory/0.mp3",
+      "text": "Solomon asks for wisdom at the great high place.",
+      "status": "created"
+    },
+    {
+      "journeyID": "solomon-glory",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/solomon-glory/1.mp3",
+      "text": "Solomon builds the temple; the glory of Yahweh fills the house.",
+      "status": "created"
+    },
+    {
+      "journeyID": "solomon-glory",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/solomon-glory/2.mp3",
+      "text": "Solomon's fleet sails from Ezion-Geber to Ophir.",
+      "status": "created"
+    },
+    {
+      "journeyID": "solomon-glory",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/solomon-glory/3.mp3",
+      "text": "The queen of Sheba tests Solomon with hard questions.",
+      "status": "created"
+    },
+    {
+      "journeyID": "kingdom-divided",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/kingdom-divided/0.mp3",
+      "text": "All Israel gathers at Shechem to make Rehoboam king.",
+      "status": "created"
+    },
+    {
+      "journeyID": "kingdom-divided",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/kingdom-divided/1.mp3",
+      "text": "Rehoboam reigns over Judah and Benjamin.",
+      "status": "created"
+    },
+    {
+      "journeyID": "kingdom-divided",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/kingdom-divided/2.mp3",
+      "text": "Jeroboam rules the ten northern tribes from Tirzah.",
+      "status": "created"
+    },
+    {
+      "journeyID": "kingdom-divided",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/kingdom-divided/3.mp3",
+      "text": "Jeroboam sets up golden calves at Bethel and Dan.",
+      "status": "created"
+    },
+    {
+      "journeyID": "fall-of-samaria",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/fall-of-samaria/0.mp3",
+      "text": "Shalmaneser besieges Samaria for three years.",
+      "status": "created"
+    },
+    {
+      "journeyID": "fall-of-samaria",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/fall-of-samaria/1.mp3",
+      "text": "The king of Assyria carries Israel away to Halah and Habor.",
+      "status": "created"
+    },
+    {
+      "journeyID": "fall-of-samaria",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/fall-of-samaria/2.mp3",
+      "text": "Judah alone remains under the house of David.",
+      "status": "created"
+    },
+    {
+      "journeyID": "hezekiah-jerusalem",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/hezekiah-jerusalem/0.mp3",
+      "text": "Sennacherib captures Lachish and sends Rabshakeh against Jerusalem.",
+      "status": "created"
+    },
+    {
+      "journeyID": "hezekiah-jerusalem",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/hezekiah-jerusalem/1.mp3",
+      "text": "Hezekiah spreads Sennacherib's letter before Yahweh in the temple.",
+      "status": "created"
+    },
+    {
+      "journeyID": "hezekiah-jerusalem",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/hezekiah-jerusalem/2.mp3",
+      "text": "The angel of Yahweh strikes 185,000 in the Assyrian camp.",
+      "status": "created"
+    },
+    {
+      "journeyID": "josiah-reform",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/josiah-reform/0.mp3",
+      "text": "Hilkiah finds the book of the law in the house of Yahweh.",
+      "status": "created"
+    },
+    {
+      "journeyID": "josiah-reform",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/josiah-reform/1.mp3",
+      "text": "Josiah makes a covenant to follow Yahweh with all his heart.",
+      "status": "created"
+    },
+    {
+      "journeyID": "josiah-reform",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/josiah-reform/2.mp3",
+      "text": "Josiah defiles the altar Jeroboam built at Bethel.",
+      "status": "created"
+    },
+    {
+      "journeyID": "josiah-reform",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/josiah-reform/3.mp3",
+      "text": "Josiah is slain at Megiddo; Judah mourns its last righteous king.",
+      "status": "created"
+    },
+    {
+      "journeyID": "daniel-babylon",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/daniel-babylon/0.mp3",
+      "text": "Daniel and his companions are taken to Babylon.",
+      "status": "created"
+    },
+    {
+      "journeyID": "daniel-babylon",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/daniel-babylon/1.mp3",
+      "text": "They resolve not to defile themselves with the king's food.",
+      "status": "created"
+    },
+    {
+      "journeyID": "daniel-babylon",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/daniel-babylon/2.mp3",
+      "text": "Shadrach, Meshach, and Abednego refuse to worship the golden image.",
+      "status": "created"
+    },
+    {
+      "journeyID": "daniel-babylon",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/daniel-babylon/3.mp3",
+      "text": "Daniel is delivered from the lions for praying to his God.",
+      "status": "created"
+    },
+    {
+      "journeyID": "wilderness-wanderings",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/wilderness-wanderings/0.mp3",
+      "text": "Israel refuses to enter Canaan; the generation is sentenced to wander.",
+      "status": "created"
+    },
+    {
+      "journeyID": "wilderness-wanderings",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/wilderness-wanderings/1.mp3",
+      "text": "Miriam dies; the people murmur for water at Meribah.",
+      "status": "created"
+    },
+    {
+      "journeyID": "wilderness-wanderings",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/wilderness-wanderings/2.mp3",
+      "text": "Aaron dies on Mount Hor; Eleazar succeeds him as priest.",
+      "status": "created"
+    },
+    {
+      "journeyID": "wilderness-wanderings",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/wilderness-wanderings/3.mp3",
+      "text": "Moses lifts up the serpent; whoever looks upon it lives.",
+      "status": "created"
+    },
+    {
+      "journeyID": "wilderness-wanderings",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/wilderness-wanderings/4.mp3",
+      "text": "Israel camps opposite Jericho, ready to cross the Jordan.",
+      "status": "created"
+    },
+    {
+      "journeyID": "acts-pentecost",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/acts-pentecost/0.mp3",
+      "text": "Jesus ascends; angels promise he will return the same way.",
+      "status": "created"
+    },
+    {
+      "journeyID": "acts-pentecost",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/acts-pentecost/1.mp3",
+      "text": "The disciples wait together; Matthias is chosen to replace Judas.",
+      "status": "created"
+    },
+    {
+      "journeyID": "acts-pentecost",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/acts-pentecost/2.mp3",
+      "text": "The Spirit falls; Peter preaches and three thousand believe.",
+      "status": "created"
+    },
+    {
+      "journeyID": "acts-pentecost",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/acts-pentecost/3.mp3",
+      "text": "Philip proclaims Christ; Samaritans receive the word with joy.",
+      "status": "created"
+    },
+    {
+      "journeyID": "acts-pentecost",
+      "checkpointIndex": 4,
+      "file": "BibleMap3D/JourneyNarration/acts-pentecost/4.mp3",
+      "text": "Philip baptizes the Ethiopian eunuch on the desert road.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-damascus",
+      "checkpointIndex": 0,
+      "file": "BibleMap3D/JourneyNarration/paul-damascus/0.mp3",
+      "text": "Saul breathes threats against the disciples of the Lord.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-damascus",
+      "checkpointIndex": 1,
+      "file": "BibleMap3D/JourneyNarration/paul-damascus/1.mp3",
+      "text": "A light from heaven flashes; Saul hears, 'Why do you persecute me?'",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-damascus",
+      "checkpointIndex": 2,
+      "file": "BibleMap3D/JourneyNarration/paul-damascus/2.mp3",
+      "text": "Ananias lays hands on Saul; he receives sight and is baptized.",
+      "status": "created"
+    },
+    {
+      "journeyID": "paul-damascus",
+      "checkpointIndex": 3,
+      "file": "BibleMap3D/JourneyNarration/paul-damascus/3.mp3",
+      "text": "Paul spends time in Arabia before returning to Damascus.",
+      "status": "created"
+    }
+  ]
+}

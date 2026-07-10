@@ -8,6 +8,7 @@
 import CoreLocation
 import Foundation
 import Observation
+import AVFoundation
 
 // MARK: - Journey Checkpoint
 
@@ -108,6 +109,10 @@ struct BiblicalJourney: Identifiable, Codable, Hashable, Sendable {
 
     var checkpointCount: Int { checkpoints.count }
 
+    var isFreeJourney: Bool {
+        FreemiumJourneys.isFreeJourney(id: id)
+    }
+
     var formattedYearSpan: String? {
         guard let first = checkpoints.first?.year, let last = checkpoints.last?.year else { return nil }
         return "\(HistoricalYear.format(first)) – \(HistoricalYear.format(last))"
@@ -185,6 +190,26 @@ final class JourneyPlaybackController {
     private(set) var currentCheckpointIndex: Int = 0
     private(set) var trailCoordinates: [CLLocationCoordinate2D] = []
     private(set) var isFlying = false
+    var isNarrationEnabled = false
+    private(set) var didCompleteJourney = false
+
+    private var lastNarratedCheckpointIndex: Int?
+    private var narrationTask: Task<Void, Never>?
+    private var autoAdvanceTask: Task<Void, Never>?
+    private var hasShownCompletion = false
+    private var pendingAutoAdvance = false
+
+    /// Called when narration finishes and hands-free mode may advance the journey.
+    var onRequestAutoAdvance: (() -> JourneyCinematicFlight?)?
+    var onJourneyCompleted: (() -> Void)?
+
+    var narrationVoiceLabel: String {
+        JourneyNarrationEngine.shared.activeVoiceLabel
+    }
+
+    var narrationStatusMessage: String? {
+        JourneyNarrationEngine.shared.lastErrorMessage
+    }
 
     var isActive: Bool { activeJourney != nil }
 
@@ -209,18 +234,71 @@ final class JourneyPlaybackController {
         activeJourney != nil && nextCheckpoint != nil && !isFlying
     }
 
-    func start(_ journey: BiblicalJourney) {
+    var isAtFinalCheckpoint: Bool {
+        guard let journey = activeJourney else { return false }
+        return currentCheckpointIndex >= journey.checkpoints.count - 1
+    }
+
+    func start(_ journey: BiblicalJourney, resumeAt checkpointIndex: Int? = nil) {
+        stopNarration()
+        cancelAutoAdvance()
+        JourneyNarrationVoice.resetVoiceCache()
+        JourneyNarrationVoice.prepareAudioSession()
         activeJourney = journey
-        currentCheckpointIndex = 0
-        trailCoordinates = journey.checkpoints.first.map { [$0.coordinate] } ?? []
+        didCompleteJourney = false
+        hasShownCompletion = false
+        pendingAutoAdvance = false
+
+        let savedIndex = checkpointIndex ?? JourneyProgressStore.progress(for: journey.id)?.checkpointIndex ?? 0
+        let clampedIndex = min(max(savedIndex, 0), journey.checkpoints.count - 1)
+        currentCheckpointIndex = clampedIndex
+        trailCoordinates = Array(journey.checkpoints.prefix(clampedIndex + 1).map(\.coordinate))
         isFlying = false
+        isNarrationEnabled = AppPreferences.shared.narrationEnabledByDefault
+        lastNarratedCheckpointIndex = nil
+        persistProgress()
+        wireNarrationCompletionHandler()
+    }
+
+    func notifyCinematicFlightStarted() {
+        isFlying = true
+    }
+
+    /// Call when the active checkpoint changes and narration should resume.
+    func speakAtCurrentCheckpointIfNeeded() {
+        speakCurrentCheckpointIfEnabled()
     }
 
     func exit() {
+        narrationTask?.cancel()
+        narrationTask = nil
+        cancelAutoAdvance()
+        stopNarration()
+        lastNarratedCheckpointIndex = nil
+        didCompleteJourney = false
+        hasShownCompletion = false
         activeJourney = nil
         currentCheckpointIndex = 0
         trailCoordinates = []
         isFlying = false
+        JourneyNarrationEngine.shared.onPlaybackFinished = nil
+    }
+
+    func restartCurrentJourney() {
+        guard let journey = activeJourney else { return }
+        JourneyProgressStore.clear(journeyID: journey.id)
+        start(journey, resumeAt: 0)
+    }
+
+    func toggleNarration() {
+        isNarrationEnabled.toggle()
+        if isNarrationEnabled {
+            speakCurrentCheckpointIfEnabled(force: true)
+        } else {
+            narrationTask?.cancel()
+            narrationTask = nil
+            stopNarration()
+        }
     }
 
     /// Called when a cinematic flight finishes.
@@ -229,6 +307,13 @@ final class JourneyPlaybackController {
             completeLeg()
         } else {
             isFlying = false
+            speakCurrentCheckpointIfEnabled()
+            // Defer completion to the narration-finished handler when the final
+            // checkpoint will narrate, so the completion screen appears after the
+            // last audio ends rather than the moment it begins.
+            if !willNarrateCurrentCheckpoint() {
+                evaluateJourneyCompletion()
+            }
         }
     }
 
@@ -257,10 +342,129 @@ final class JourneyPlaybackController {
             }
         }
         isFlying = false
+        speakCurrentCheckpointIfEnabled()
+        persistProgress()
+        // Arriving at the final checkpoint starts its narration; defer the
+        // completion screen until that audio finishes (see narration handler).
+        // When nothing will narrate, complete immediately on arrival.
+        if !willNarrateCurrentCheckpoint() {
+            evaluateJourneyCompletion()
+        }
     }
 
     func updateTrail(with coordinates: [CLLocationCoordinate2D]) {
         trailCoordinates = coordinates
+    }
+
+    func handleNarrationPlaybackFinished() {
+        guard AppPreferences.shared.handsFreeJourneys,
+              isNarrationEnabled,
+              !pendingAutoAdvance,
+              canAdvance else {
+            if isAtFinalCheckpoint {
+                evaluateJourneyCompletion()
+            }
+            return
+        }
+
+        pendingAutoAdvance = true
+        autoAdvanceTask?.cancel()
+        autoAdvanceTask = Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(600))
+            guard !Task.isCancelled else { return }
+            pendingAutoAdvance = false
+            guard isActive, canAdvance, !isFlying else { return }
+            _ = onRequestAutoAdvance?()
+        }
+    }
+
+    private func wireNarrationCompletionHandler() {
+        JourneyNarrationEngine.shared.onPlaybackFinished = { [weak self] in
+            self?.handleNarrationPlaybackFinished()
+        }
+    }
+
+    private func persistProgress() {
+        guard let journey = activeJourney else { return }
+        JourneyProgressStore.save(journeyID: journey.id, checkpointIndex: currentCheckpointIndex)
+    }
+
+    private func evaluateJourneyCompletion() {
+        guard isAtFinalCheckpoint, !hasShownCompletion else { return }
+        hasShownCompletion = true
+        didCompleteJourney = true
+        onJourneyCompleted?()
+    }
+
+    /// True when arriving at the current checkpoint will start narration whose
+    /// finish should drive journey completion. When false (narration disabled or
+    /// an empty note), completion must fire immediately on arrival instead.
+    private func willNarrateCurrentCheckpoint() -> Bool {
+        guard isNarrationEnabled,
+              let journey = activeJourney,
+              currentCheckpointIndex < journey.checkpoints.count else { return false }
+        let note = journey.checkpoints[currentCheckpointIndex].narrativeNote
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+        return !note.isEmpty
+    }
+
+    private func cancelAutoAdvance() {
+        autoAdvanceTask?.cancel()
+        autoAdvanceTask = nil
+        pendingAutoAdvance = false
+    }
+
+    private func speakCurrentCheckpointIfEnabled(force: Bool = false) {
+        guard isNarrationEnabled,
+              let journey = activeJourney,
+              currentCheckpointIndex < journey.checkpoints.count else { return }
+
+        // Narrate only on arrival, never mid-flight. Starting a new journey resets
+        // the checkpoint index (e.g. 4 -> 0), which fires the index observer and would
+        // otherwise narrate checkpoint 0 while the intro flight is still in progress.
+        // That early narration's finished-callback lands while `isFlying` is true, so
+        // hands-free auto-advance is dropped and the journey stalls at the first stop.
+        // The flight-completion handlers clear `isFlying` before narrating on arrival.
+        if !force, isFlying { return }
+
+        let checkpoint = journey.checkpoints[currentCheckpointIndex]
+        guard !checkpoint.narrativeNote.isEmpty else { return }
+
+        let index = currentCheckpointIndex
+        if !force, lastNarratedCheckpointIndex == index { return }
+
+        narrationTask?.cancel()
+        JourneyNarrationEngine.shared.stop()
+
+        let note = checkpoint.narrativeNote
+        let checkpointID = checkpoint.id
+        let journeyID = journey.id
+
+        narrationTask = Task { @MainActor in
+            guard isNarrationEnabled, currentCheckpointIndex == index else { return }
+
+            let started = await JourneyNarrationEngine.shared.speak(
+                journeyID: journeyID,
+                checkpointIndex: index,
+                checkpointID: checkpointID,
+                text: note
+            )
+
+            guard !Task.isCancelled, currentCheckpointIndex == index else { return }
+            if started {
+                lastNarratedCheckpointIndex = index
+            } else if isAtFinalCheckpoint {
+                // Narration could not start for the final checkpoint, so the
+                // playback-finished handler will never fire — complete now.
+                evaluateJourneyCompletion()
+            }
+        }
+    }
+
+    private func stopNarration() {
+        narrationTask?.cancel()
+        narrationTask = nil
+        JourneyNarrationEngine.shared.stop()
     }
 }
 
@@ -272,12 +476,17 @@ private struct BiblicalJourneyBundle: Codable {
 }
 
 enum JourneyDataProvider {
-    private static let cachedJourneys: [BiblicalJourney] = loadJourneys()
+    private static var cachedJourneysStorage: [BiblicalJourney]?
 
-    static var allJourneys: [BiblicalJourney] { cachedJourneys }
+    static var allJourneys: [BiblicalJourney] {
+        if let cachedJourneysStorage { return cachedJourneysStorage }
+        let loaded = loadJourneys()
+        cachedJourneysStorage = loaded
+        return loaded
+    }
 
     static var journeysByCategory: [(category: String, journeys: [BiblicalJourney])] {
-        let grouped = Dictionary(grouping: cachedJourneys, by: \.category)
+        let grouped = Dictionary(grouping: allJourneys, by: \.category)
         return grouped.keys.sorted().map { category in
             let journeys = grouped[category]?.sorted { $0.sortOrder < $1.sortOrder } ?? []
             return (category: category, journeys: journeys)
@@ -285,11 +494,15 @@ enum JourneyDataProvider {
     }
 
     static func journey(id: String) -> BiblicalJourney? {
-        cachedJourneys.first { $0.id == id }
+        allJourneys.first { $0.id == id }
+    }
+
+    static func isFreeJourney(id: String) -> Bool {
+        FreemiumJourneys.isFreeJourney(id: id)
     }
 
     static var exodusJourney: BiblicalJourney {
-        journey(id: "exodus") ?? cachedJourneys[0]
+        journey(id: "exodus") ?? allJourneys[0]
     }
 
     private static func loadJourneys() -> [BiblicalJourney] {

@@ -30,10 +30,32 @@ final class HistoricalVectorOverlayController {
         self.featuresByID = Dictionary(uniqueKeysWithValues: features.map { ($0.id, $0) })
     }
 
-    func syncFeatures(_ newFeatures: [HistoricalMapFeature]) {
-        guard newFeatures != features else { return }
+    private var syncedFeatureIDs: Set<String> = []
+
+    func syncFeatures(_ newFeatures: [HistoricalMapFeature], on mapView: MKMapView) {
+        let newIDs = Set(newFeatures.map(\.id))
+        let featureListChanged = newIDs != syncedFeatureIDs
         features = newFeatures
         featuresByID = Dictionary(uniqueKeysWithValues: newFeatures.map { ($0.id, $0) })
+        syncedFeatureIDs = newIDs
+
+        if newFeatures.isEmpty {
+            removeAllOverlays(on: mapView)
+            lastAppliedYear = nil
+            return
+        }
+
+        if featureListChanged, let year = lastAppliedYear {
+            applyYear(year, on: mapView, cullToViewport: true, allowSameYear: true)
+        }
+    }
+
+    func removeAllOverlays(on mapView: MKMapView) {
+        for overlay in activeOverlays.values {
+            mapView.removeOverlay(overlay)
+        }
+        activeOverlays.removeAll()
+        renderers.removeAll()
     }
 
     /// Applies year-based opacity to all features, diffing against the previous state.

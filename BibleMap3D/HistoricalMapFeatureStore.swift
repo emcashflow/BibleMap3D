@@ -13,12 +13,17 @@ private struct HistoricalMapFeatureBundle: Codable {
 }
 
 enum HistoricalMapFeatureStore {
-    private static let cachedFeatures: [HistoricalMapFeature] = loadFeatures()
+    private static var cachedFeaturesStorage: [HistoricalMapFeature]?
 
-    static var allFeatures: [HistoricalMapFeature] { cachedFeatures }
+    static var allFeatures: [HistoricalMapFeature] {
+        if let cachedFeaturesStorage { return cachedFeaturesStorage }
+        let loaded = loadFeatures()
+        cachedFeaturesStorage = loaded
+        return loaded
+    }
 
-    static func features(activeAt year: Double) -> [HistoricalMapFeature] {
-        cachedFeatures.filter { $0.opacity(at: year) > 0 }
+    static func features(activeAt year: Double, minimumOpacity: CGFloat = 0.08) -> [HistoricalMapFeature] {
+        allFeatures.filter { $0.opacity(at: year) > minimumOpacity }
     }
 
     private static func loadFeatures() -> [HistoricalMapFeature] {

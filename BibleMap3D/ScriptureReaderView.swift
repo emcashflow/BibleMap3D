@@ -38,6 +38,19 @@ struct BibleChapterSection: Identifiable, Hashable, Sendable {
 
 // MARK: - Scroll Command
 
+private struct VerseVisibility: Equatable {
+    let passageID: String
+    let minY: CGFloat
+}
+
+private struct VerseVisibilityPreferenceKey: PreferenceKey {
+    static var defaultValue: [VerseVisibility] = []
+
+    static func reduce(value: inout [VerseVisibility], nextValue: () -> [VerseVisibility]) {
+        value.append(contentsOf: nextValue())
+    }
+}
+
 /// A unique scroll request so repeated taps to the same verse still trigger navigation.
 struct ScriptureScrollCommand: Equatable {
     let reference: ScriptureReference
@@ -100,6 +113,9 @@ struct ScriptureReaderView: View {
     @State private var readerScope: ScriptureReaderScope = .mapLinkedOnly
     @State private var scrollAttemptGeneration: UInt64 = 0
     @State private var pendingScrollReference: ScriptureReference?
+    /// Reading position preserved when toggling Map ↔ All.
+    @State private var readerAnchorReference: ScriptureReference?
+    @State private var suppressVisibilityTracking = false
 
     private var isJourneyMode: Bool { !journeyReferences.isEmpty }
 
@@ -170,6 +186,10 @@ struct ScriptureReaderView: View {
                         .padding(.horizontal, 18)
                         .padding(.vertical, 16)
                     }
+                    .coordinateSpace(name: "scriptureScroll")
+                    .onPreferenceChange(VerseVisibilityPreferenceKey.self) { items in
+                        updateReaderAnchorFromScroll(items)
+                    }
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
                 }
             }
@@ -190,32 +210,47 @@ struct ScriptureReaderView: View {
                 guard let target else { return }
                 handleScrollRequest(target, animated: false, using: proxy)
             }
-            .onChange(of: sectionsSignature) { _, _ in
-                guard !sections.isEmpty else { return }
-                let target = pendingScrollReference ?? journeyCheckpointReference ?? highlightedReference
-                guard let target else { return }
-                handleScrollRequest(target, animated: false, using: proxy)
+            .onChange(of: readerScope) { old, new in
+                guard old != new else { return }
+                Task { @MainActor in
+                    restoreReadingPosition(using: proxy)
+                }
+            }
+            .onChange(of: sectionsSignature) { old, new in
+                guard old != new, !sections.isEmpty else { return }
+                Task { @MainActor in
+                    restoreReadingPosition(using: proxy)
+                }
+            }
+            .onChange(of: highlightedReference?.passageID) { _, passageID in
+                guard let passageID,
+                      let reference = highlightedReference,
+                      passageID == reference.passageID else { return }
+                readerAnchorReference = reference
             }
             .onAppear {
                 if let reference = journeyCheckpointReference ?? highlightedReference, !isMinimized {
+                    readerAnchorReference = reference
                     handleScrollRequest(reference, animated: false, using: proxy)
                 }
             }
         }
         .onAppear {
-            scriptureStore.loadIfNeeded()
             scriptureStore.rebuildMapLinkedSections(for: linkedReferences)
             scriptureStore.rebuildJourneySections(for: journeyReferences)
             if isJourneyMode {
                 readerScope = .mapLinkedOnly
             }
         }
-        .onChange(of: linkedReferenceSignature) { _, _ in
+        .onChange(of: linkedReferenceSignature) { old, new in
+            guard old != new else { return }
             scriptureStore.rebuildMapLinkedSections(for: linkedReferences)
         }
-        .onChange(of: journeyReferenceSignature) { _, _ in
+        .onChange(of: journeyReferenceSignature) { old, new in
+            guard old != new else { return }
             scriptureStore.rebuildJourneySections(for: journeyReferences)
-            if isJourneyMode {
+            guard isJourneyMode else { return }
+            Task { @MainActor in
                 readerScope = .mapLinkedOnly
             }
         }
@@ -236,32 +271,35 @@ struct ScriptureReaderView: View {
     // MARK: - Header
 
     private var collapsedReaderBar: some View {
-        HStack(spacing: 10) {
+        HStack(spacing: 8) {
             Button {
                 onHeaderTapped?()
                 if let reference = displayedReference {
                     onScrollRequested(reference)
                 }
             } label: {
-                HStack(spacing: 8) {
+                HStack(spacing: 6) {
                     Image(systemName: "book.fill")
-                        .font(.body.weight(.semibold))
+                        .font(.caption.weight(.semibold))
                         .foregroundStyle(.orange)
 
                     Text(collapsedTitle)
                         .font(.subheadline.weight(.semibold))
                         .foregroundStyle(.primary)
                         .lineLimit(1)
+                        .minimumScaleFactor(0.8)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
+            .layoutPriority(0)
 
             scopeToggleButton
+                .layoutPriority(1)
         }
-        .padding(.horizontal, 16)
-        .padding(.vertical, 6)
+        .padding(.horizontal, 14)
+        .padding(.vertical, 4)
     }
 
     private var collapsedTitle: String {
@@ -322,16 +360,22 @@ struct ScriptureReaderView: View {
     private var scopeToggleButton: some View {
         Button {
             guard !isJourneyMode else { return }
-            withAnimation(.easeInOut(duration: 0.25)) {
-                readerScope.toggle()
+            if readerScope == .mapLinkedOnly {
+                scriptureStore.loadFullBibleIfNeeded()
             }
+            let anchor = readerAnchorReference ?? displayedReference ?? highlightedReference
+            readerAnchorReference = anchor
+            pendingScrollReference = anchor
+            readerScope.toggle()
         } label: {
             HStack(spacing: isMinimized ? 4 : 5) {
                 Image(systemName: isJourneyMode ? "point.topleft.down.to.point.bottomright.curvepath" : readerScope.icon)
                     .font(isMinimized ? .caption.weight(.semibold) : .caption2.weight(.semibold))
                 Text(isJourneyMode ? "Trip" : readerScope.label)
                     .font(isMinimized ? .caption.weight(.semibold) : .caption2.weight(.semibold))
+                    .lineLimit(1)
             }
+            .fixedSize(horizontal: true, vertical: false)
             .foregroundStyle(readerScope == .mapLinkedOnly || isJourneyMode ? .orange : .secondary)
             .padding(.horizontal, isMinimized ? 9 : 10)
             .padding(.vertical, isMinimized ? 5 : 6)
@@ -419,6 +463,7 @@ struct ScriptureReaderView: View {
                         || journeyPassageIDs.contains(verse.passageID),
                     isHighlighted: highlightedPassageID == verse.passageID,
                     onTap: {
+                        readerAnchorReference = verse.reference
                         highlightedReference = verse.reference
                         if mapLinkedPassageIDs.contains(verse.passageID) {
                             onVerseTapped(verse.reference)
@@ -426,9 +471,84 @@ struct ScriptureReaderView: View {
                     }
                 )
                 .equatable()
+                .background {
+                    GeometryReader { geometry in
+                        Color.clear.preference(
+                            key: VerseVisibilityPreferenceKey.self,
+                            value: [
+                                VerseVisibility(
+                                    passageID: verse.passageID,
+                                    minY: geometry.frame(in: .named("scriptureScroll")).minY
+                                )
+                            ]
+                        )
+                    }
+                }
                 .id(verse.passageID)
             }
         }
+    }
+
+    private func restoreReadingPosition(using proxy: ScrollViewProxy) {
+        guard !sections.isEmpty, !isMinimized else { return }
+        let rawTarget = pendingScrollReference
+            ?? readerAnchorReference
+            ?? journeyCheckpointReference
+            ?? highlightedReference
+        guard let rawTarget else { return }
+        let target = resolveScrollTarget(for: rawTarget)
+        readerAnchorReference = target
+        pendingScrollReference = nil
+        handleScrollRequest(target, animated: false, using: proxy)
+    }
+
+    private func updateReaderAnchorFromScroll(_ items: [VerseVisibility]) {
+        guard !suppressVisibilityTracking, !isMinimized, !items.isEmpty else { return }
+
+        let visibleBand = items.filter { $0.minY >= -24 && $0.minY < 140 }
+        guard let topItem = visibleBand.min(by: { $0.minY < $1.minY }),
+              let reference = reference(forPassageID: topItem.passageID) else { return }
+        readerAnchorReference = reference
+    }
+
+    private func reference(forPassageID passageID: String) -> ScriptureReference? {
+        for section in sections {
+            if let verse = section.verses.first(where: { $0.passageID == passageID }) {
+                return verse.reference
+            }
+        }
+        return nil
+    }
+
+    private func referenceExistsInSections(_ reference: ScriptureReference) -> Bool {
+        sections.contains { section in
+            section.book == reference.book
+                && section.chapter == reference.chapter
+                && section.verses.contains { $0.number == reference.verse }
+        }
+    }
+
+    /// When Map mode omits non-linked verses, land on the closest verse still shown.
+    private func resolveScrollTarget(for reference: ScriptureReference) -> ScriptureReference {
+        if referenceExistsInSections(reference) {
+            return reference
+        }
+
+        if let section = sections.first(where: { $0.book == reference.book && $0.chapter == reference.chapter }),
+           let nearest = section.verses.min(by: {
+               abs($0.number - reference.verse) < abs($1.number - reference.verse)
+           }) {
+            return nearest.reference
+        }
+
+        let sameBookSections = sections.filter { $0.book == reference.book }
+        if let nearestSection = sameBookSections.min(by: {
+            abs($0.chapter - reference.chapter) < abs($1.chapter - reference.chapter)
+        }), let verse = nearestSection.verses.first {
+            return verse.reference
+        }
+
+        return reference
     }
 
     private func handleScrollRequest(
@@ -436,16 +556,18 @@ struct ScriptureReaderView: View {
         animated: Bool,
         using proxy: ScrollViewProxy
     ) {
-        highlightedReference = reference
+        let target = resolveScrollTarget(for: reference)
+        readerAnchorReference = target
+        highlightedReference = target
 
         if isMinimized || sections.isEmpty || scriptureStore.isLoading {
-            pendingScrollReference = reference
+            pendingScrollReference = target
             scrollCommand = nil
             return
         }
 
         pendingScrollReference = nil
-        scroll(to: reference, using: proxy, animated: animated)
+        scroll(to: target, using: proxy, animated: animated)
     }
 
     private func scroll(to reference: ScriptureReference, using proxy: ScrollViewProxy, animated: Bool = true) {
@@ -458,6 +580,7 @@ struct ScriptureReaderView: View {
 
         scrollAttemptGeneration &+= 1
         let generation = scrollAttemptGeneration
+        suppressVisibilityTracking = true
 
         func scrollToVerseAtTop(useAnimation: Bool) {
             guard generation == scrollAttemptGeneration else { return }
@@ -488,6 +611,11 @@ struct ScriptureReaderView: View {
             DispatchQueue.main.asyncAfter(deadline: .now() + delay) {
                 let isLastRetry = index == retryDelays.count - 1
                 scrollToVerseAtTop(useAnimation: animated && isLastRetry)
+                if isLastRetry {
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) {
+                        suppressVisibilityTracking = false
+                    }
+                }
             }
         }
 

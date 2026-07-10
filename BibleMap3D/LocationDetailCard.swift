@@ -6,14 +6,50 @@
 //
 
 import SwiftUI
+import UIKit
 
 struct LocationDetailCard: View {
     let location: BiblicalLocation
+    let selectedYear: Int
+    let database: DatabaseManager
     @Binding var isExpanded: Bool
     @Binding var showingAlternativeSites: Bool
     @Binding var highlightedReference: ScriptureReference?
+    var premium: PremiumAccessController
+    var onPremiumRequired: () -> Void
     var onScriptureTapped: (ScriptureReference) -> Void
+    var onRelatedPlaceTapped: (BiblicalLocation) -> Void
     var onDismiss: () -> Void
+
+    @State private var scriptureStore = ScripturePassageStore.shared
+    @Bindable private var favorites = FavoriteLocationsStore.shared
+
+    private var alternativeSitesUnlocked: Bool {
+        premium.canAccess(.alternativeSites)
+    }
+
+    private var studyNotesUnlocked: Bool {
+        premium.canAccess(.locationStudyNotes)
+    }
+
+    private var referencesToDisplay: [ScriptureReference] {
+        if studyNotesUnlocked {
+            return location.scriptureReferences
+        }
+        if let highlightedReference,
+           location.scriptureReferences.contains(where: { $0.matches(highlightedReference) }) {
+            return [highlightedReference]
+        }
+        return Array(location.scriptureReferences.prefix(1))
+    }
+
+    private var relatedPlaces: [BiblicalLocation] {
+        database.relatedLocations(to: location, year: selectedYear, limit: 6)
+    }
+
+    private var lockedRelatedPlaceCount: Int {
+        max(relatedPlaces.count - 1, 0)
+    }
 
     var body: some View {
         Group {
@@ -30,11 +66,11 @@ struct LocationDetailCard: View {
 
     private var collapsedTab: some View {
         Button {
-            withAnimation(.spring(response: 0.42, dampingFraction: 0.86)) {
+            withAnimation(AppMotion.fluidSpring) {
                 isExpanded = true
             }
         } label: {
-            HStack(spacing: 10) {
+            HStack(spacing: AppSpacing.sm - 2) {
                 Image(systemName: "mappin.circle.fill")
                     .font(.title3)
                     .foregroundStyle(.orange)
@@ -55,21 +91,15 @@ struct LocationDetailCard: View {
 
                 Spacer(minLength: 8)
 
+                favoriteButton(iconFont: .body)
+
                 Image(systemName: "chevron.up")
                     .font(.caption.weight(.bold))
                     .foregroundStyle(.secondary)
             }
-            .padding(.horizontal, 14)
-            .padding(.vertical, 12)
-            .background {
-                VisualEffectBlur(style: .systemUltraThinMaterial)
-                    .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
-            }
-            .overlay {
-                RoundedRectangle(cornerRadius: 16, style: .continuous)
-                    .strokeBorder(.white.opacity(0.22), lineWidth: 0.5)
-            }
-            .shadow(color: .black.opacity(0.22), radius: 16, y: -2)
+            .padding(.horizontal, AppSpacing.sm + 2)
+            .padding(.vertical, AppSpacing.sm)
+            .frostedPanel(cornerRadius: 16)
             .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
         }
         .buttonStyle(.plain)
@@ -85,7 +115,12 @@ struct LocationDetailCard: View {
                 VStack(alignment: .leading, spacing: 12) {
                     headerSection
                     chronologySection
+                    verseContextSection
                     scriptureSection
+
+                    if !relatedPlaces.isEmpty {
+                        relatedPlacesSection
+                    }
 
                     if location.hasAlternativeProposals {
                         debatedSection
@@ -95,27 +130,19 @@ struct LocationDetailCard: View {
                         academicNote(note)
                     }
                 }
-                .padding(.horizontal, 16)
-                .padding(.bottom, 12)
+                .padding(.horizontal, AppSpacing.md)
+                .padding(.bottom, AppSpacing.sm)
             }
-            .frame(maxHeight: 180)
+            .frame(maxHeight: 260)
         }
-        .background {
-            VisualEffectBlur(style: .systemUltraThinMaterial)
-                .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
-        }
-        .overlay {
-            RoundedRectangle(cornerRadius: 22, style: .continuous)
-                .strokeBorder(.white.opacity(0.22), lineWidth: 0.5)
-        }
-        .shadow(color: .black.opacity(0.28), radius: 24, y: -4)
+        .frostedPanel(cornerRadius: 22)
     }
 
     // MARK: - Sections
 
     private var dragHandle: some View {
         Button {
-            withAnimation(.spring(response: 0.42, dampingFraction: 0.86)) {
+            withAnimation(AppMotion.fluidSpring) {
                 isExpanded = false
             }
         } label: {
@@ -141,9 +168,13 @@ struct LocationDetailCard: View {
                 Text(location.localizedName)
                     .font(.subheadline.weight(.medium))
                     .foregroundStyle(.secondary)
+
+                siteConfidenceBadge
             }
 
             Spacer()
+
+            favoriteButton(iconFont: .title3)
 
             Button(action: onDismiss) {
                 Image(systemName: "xmark.circle.fill")
@@ -152,6 +183,163 @@ struct LocationDetailCard: View {
                     .foregroundStyle(.secondary)
             }
             .buttonStyle(.plain)
+        }
+    }
+
+    private func favoriteButton(iconFont: Font) -> some View {
+        Button {
+            _ = favorites.toggle(location)
+            UIImpactFeedbackGenerator(style: .light).impactOccurred()
+        } label: {
+            Image(systemName: favorites.isFavorite(location) ? "star.fill" : "star")
+                .font(iconFont.weight(.semibold))
+                .symbolRenderingMode(.hierarchical)
+                .foregroundStyle(favorites.isFavorite(location) ? .yellow : .secondary)
+                .frame(width: 36, height: 36)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(
+            favorites.isFavorite(location) ? "Remove \(location.name) from favorites" : "Add \(location.name) to favorites"
+        )
+    }
+
+    private var siteConfidenceBadge: some View {
+        Text(location.siteConfidence.rawValue)
+            .font(.caption2.weight(.semibold))
+            .foregroundStyle(confidenceColor)
+            .padding(.horizontal, 8)
+            .padding(.vertical, 3)
+            .background(confidenceColor.opacity(0.14), in: Capsule())
+    }
+
+    private var confidenceColor: Color {
+        switch location.siteConfidence {
+        case .verified: return .green
+        case .debated: return .orange
+        case .alternative: return .secondary
+        }
+    }
+
+    private var verseContextSection: some View {
+        VStack(alignment: .leading, spacing: AppSpacing.xs) {
+            HStack(spacing: 6) {
+                Text("At This Place")
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(.secondary)
+                    .textCase(.uppercase)
+
+                if !studyNotesUnlocked, location.scriptureReferences.count > 1 {
+                    premiumLockBadge()
+                }
+            }
+
+            ForEach(referencesToDisplay) { reference in
+                Button {
+                    highlightedReference = reference
+                    onScriptureTapped(reference)
+                } label: {
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text(reference.citation)
+                            .font(.caption.weight(.bold))
+                            .foregroundStyle(.orange)
+
+                        if let text = scriptureStore.text(for: reference) {
+                            Text(text)
+                                .font(.caption)
+                                .foregroundStyle(.primary)
+                                .multilineTextAlignment(.leading)
+                                .lineLimit(studyNotesUnlocked ? 6 : 3)
+                        } else {
+                            Text("Scripture text loads with the reader.")
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(AppSpacing.sm)
+                    .background(Color.orange.opacity(0.08), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                }
+                .buttonStyle(.plain)
+            }
+
+            if !studyNotesUnlocked, location.scriptureReferences.count > referencesToDisplay.count {
+                Button(action: onPremiumRequired) {
+                    HStack(spacing: 6) {
+                        Image(systemName: "lock.fill")
+                            .font(.caption2)
+                        Text("Unlock \(location.scriptureReferences.count - referencesToDisplay.count) more passages")
+                            .font(.caption.weight(.semibold))
+                    }
+                    .foregroundStyle(.orange)
+                }
+                .buttonStyle(.plain)
+            }
+        }
+    }
+
+    private var relatedPlacesSection: some View {
+        VStack(alignment: .leading, spacing: AppSpacing.xs) {
+            HStack(spacing: 6) {
+                Text("Related Places")
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(.secondary)
+                    .textCase(.uppercase)
+
+                if !studyNotesUnlocked, lockedRelatedPlaceCount > 0 {
+                    premiumLockBadge()
+                }
+            }
+
+            let visiblePlaces = studyNotesUnlocked ? relatedPlaces : Array(relatedPlaces.prefix(1))
+
+            ForEach(visiblePlaces) { related in
+                Button {
+                    onRelatedPlaceTapped(related)
+                } label: {
+                    HStack(spacing: AppSpacing.xs) {
+                        Image(systemName: "arrow.triangle.branch")
+                            .font(.caption.weight(.semibold))
+                            .foregroundStyle(.orange)
+
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(related.name)
+                                .font(.caption.weight(.semibold))
+                                .foregroundStyle(.primary)
+                                .lineLimit(1)
+
+                            if let reference = related.scriptureReferences.first {
+                                Text(reference.citation)
+                                    .font(.caption2)
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+
+                        Spacer(minLength: 0)
+
+                        Image(systemName: "chevron.right")
+                            .font(.caption2.weight(.bold))
+                            .foregroundStyle(.tertiary)
+                    }
+                    .padding(.horizontal, AppSpacing.sm)
+                    .padding(.vertical, AppSpacing.xs + 2)
+                    .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+                }
+                .buttonStyle(.plain)
+            }
+
+            if !studyNotesUnlocked, lockedRelatedPlaceCount > 0 {
+                Button(action: onPremiumRequired) {
+                    HStack(spacing: 6) {
+                        Image(systemName: "lock.fill")
+                            .font(.caption2)
+                        Text("Unlock \(lockedRelatedPlaceCount) more related place\(lockedRelatedPlaceCount == 1 ? "" : "s")")
+                            .font(.caption.weight(.semibold))
+                    }
+                    .foregroundStyle(.orange)
+                }
+                .buttonStyle(.plain)
+            }
         }
     }
 
@@ -212,33 +400,49 @@ struct LocationDetailCard: View {
     }
 
     private var debatedSection: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: AppSpacing.sm - 2) {
             Button {
-                withAnimation(.spring(response: 0.4, dampingFraction: 0.82)) {
-                    showingAlternativeSites.toggle()
+                if alternativeSitesUnlocked {
+                    withAnimation(AppMotion.fluidSpring) {
+                        showingAlternativeSites.toggle()
+                    }
+                } else {
+                    onPremiumRequired()
                 }
             } label: {
-                HStack(spacing: 10) {
+                HStack(spacing: AppSpacing.sm - 2) {
                     Image(systemName: showingAlternativeSites ? "map.fill" : "map")
                         .font(.subheadline.weight(.semibold))
 
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("Alternative Sites Proposed")
-                            .font(.subheadline.weight(.semibold))
+                        HStack(spacing: 6) {
+                            Text("Alternative Sites Proposed")
+                                .font(.subheadline.weight(.semibold))
 
-                        Text(showingAlternativeSites ? "Tap to hide alternative pins" : "Tap to view alternative pins on map")
+                            if !alternativeSitesUnlocked {
+                                premiumLockBadge()
+                            }
+                        }
+
+                        Text(
+                            alternativeSitesUnlocked
+                                ? (showingAlternativeSites ? "Tap to hide alternative pins" : "Tap to view alternative pins on map")
+                                : "Unlock Premium to compare scholarly proposals"
+                        )
                             .font(.caption)
                             .foregroundStyle(.secondary)
                     }
 
                     Spacer()
 
-                    Image(systemName: showingAlternativeSites ? "chevron.down" : "chevron.up")
+                    Image(systemName: alternativeSitesUnlocked
+                          ? (showingAlternativeSites ? "chevron.down" : "chevron.up")
+                          : "lock.fill")
                         .font(.caption.weight(.bold))
                         .foregroundStyle(.secondary)
                 }
-                .padding(.horizontal, 14)
-                .padding(.vertical, 12)
+                .padding(.horizontal, AppSpacing.sm + 2)
+                .padding(.vertical, AppSpacing.sm)
                 .background {
                     RoundedRectangle(cornerRadius: 12, style: .continuous)
                         .fill(Color(white: 0.55).opacity(0.16))
@@ -251,7 +455,7 @@ struct LocationDetailCard: View {
             }
             .buttonStyle(.plain)
 
-            if showingAlternativeSites, let alternatives = location.alternativeLocations {
+            if showingAlternativeSites, alternativeSitesUnlocked, let alternatives = location.alternativeLocations {
                 VStack(alignment: .leading, spacing: 6) {
                     ForEach(alternatives) { alternative in
                         HStack(spacing: 8) {
@@ -356,10 +560,15 @@ struct FlowLayout: Layout {
                     AlternativeLocation(name: "Mount Serbal — South Sinai", latitude: 28.661, longitude: 33.644)
                 ]
             ),
+            selectedYear: -1446,
+            database: DatabaseManager.shared,
             isExpanded: .constant(true),
             showingAlternativeSites: .constant(true),
             highlightedReference: .constant(ScriptureReference(book: "Exodus", chapter: 19, verse: 20)),
+            premium: PremiumAccessController.shared,
+            onPremiumRequired: {},
             onScriptureTapped: { _ in },
+            onRelatedPlaceTapped: { _ in },
             onDismiss: {}
         )
         .padding()

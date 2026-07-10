@@ -37,8 +37,8 @@ struct HistoricalVectorMapView: UIViewRepresentable {
     }
 
     func updateUIView(_ mapView: MKMapView, context: Context) {
-        context.coordinator.vectorController.syncFeatures(features)
-        context.coordinator.vectorController.applyYear(currentYear, on: mapView)
+        context.coordinator.vectorController.syncFeatures(features, on: mapView)
+        context.coordinator.vectorController.applyYear(currentYear, on: mapView, allowSameYear: true)
     }
 
     // MARK: - Coordinator

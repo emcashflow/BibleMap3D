@@ -55,9 +55,10 @@ struct BibleMapView: View {
     var viewportFramingEnabled: Bool = false
     var onLocationTapped: (BiblicalLocation) -> Void
     var onCinematicFlightComplete: (_ advancesCheckpoint: Bool) -> Void
+    var onMapReady: (() -> Void)?
 
     /// Historical vector overlays (empires, routes, walls).
-    var historicalFeatures: [HistoricalMapFeature] = HistoricalMapFeatureStore.allFeatures
+    var historicalFeatures: [HistoricalMapFeature] = []
 
     init(
         locations: [BiblicalLocation],
@@ -72,9 +73,10 @@ struct BibleMapView: View {
         selectedLocationID: UUID? = nil,
         mapViewportInsets: UIEdgeInsets = .zero,
         viewportFramingEnabled: Bool = false,
-        historicalFeatures: [HistoricalMapFeature] = HistoricalMapFeatureStore.allFeatures,
+        historicalFeatures: [HistoricalMapFeature] = [],
         onLocationTapped: @escaping (BiblicalLocation) -> Void,
-        onCinematicFlightComplete: @escaping (_ advancesCheckpoint: Bool) -> Void
+        onCinematicFlightComplete: @escaping (_ advancesCheckpoint: Bool) -> Void,
+        onMapReady: (() -> Void)? = nil
     ) {
         self.locations = locations
         self.alternativeSites = alternativeSites
@@ -91,6 +93,7 @@ struct BibleMapView: View {
         self.historicalFeatures = historicalFeatures
         self.onLocationTapped = onLocationTapped
         self.onCinematicFlightComplete = onCinematicFlightComplete
+        self.onMapReady = onMapReady
     }
 
     private var currentYear: Binding<Double> {
@@ -116,9 +119,33 @@ struct BibleMapView: View {
             cameraFlight: $cameraFlight,
             cinematicFlight: $cinematicFlight,
             onLocationTapped: onLocationTapped,
-            onCinematicFlightComplete: onCinematicFlightComplete
+            onCinematicFlightComplete: onCinematicFlightComplete,
+            onMapReady: onMapReady
         )
         .ignoresSafeArea()
+    }
+}
+
+// MARK: - Historical Feature Label
+
+struct HistoricalFeatureLabelPin: View {
+    let label: String
+    let accentUIColor: UIColor
+
+    var body: some View {
+        Text(label)
+            .font(.system(size: 9, weight: .bold))
+            .foregroundStyle(.white)
+            .lineLimit(1)
+            .minimumScaleFactor(0.75)
+            .padding(.horizontal, 7)
+            .padding(.vertical, 4)
+            .background(Color(uiColor: accentUIColor).opacity(0.88), in: Capsule())
+            .overlay {
+                Capsule()
+                    .strokeBorder(.white.opacity(0.45), lineWidth: 0.5)
+            }
+            .shadow(color: .black.opacity(0.25), radius: 2, y: 1)
     }
 }
 
@@ -127,42 +154,57 @@ struct BibleMapView: View {
 struct BiblicalMapPin: View {
     let location: BiblicalLocation
     var isSelected: Bool = false
-    var isDebated: Bool = false
+
+    private var iconKind: MapPinIconKind {
+        if isSelected { return .star }
+        return location.mapPinIconKind
+    }
+
+    private var pinDiameter: CGFloat { isSelected ? 40 : 34 }
+    private var iconSize: CGFloat { isSelected ? 17 : 15 }
 
     var body: some View {
         VStack(spacing: 2) {
             ZStack {
                 Circle()
                     .fill(pinGradient)
-                    .frame(width: isSelected ? 40 : 34, height: isSelected ? 40 : 34)
+                    .frame(width: pinDiameter, height: pinDiameter)
                     .shadow(color: .black.opacity(0.35), radius: 4, y: 2)
 
-                Image(systemName: isDebated ? "questionmark.circle.fill" : "book.closed.fill")
-                    .font(.system(size: isSelected ? 16 : 14, weight: .semibold))
-                    .foregroundStyle(.white)
+                MapPinIconView(kind: iconKind, size: iconSize, strokeWidth: 1.7)
             }
 
             Text(location.localizedName)
                 .font(.caption2.weight(.semibold))
-                .foregroundStyle(.primary)
-                .padding(.horizontal, 6)
+                .foregroundStyle(.white.opacity(0.92))
+                .padding(.horizontal, AppSpacing.xs)
                 .padding(.vertical, 3)
-                .background(.ultraThinMaterial, in: Capsule())
+                .background(Color(white: 0.12, opacity: 0.88), in: Capsule())
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
         }
         .scaleEffect(isSelected ? 1.08 : 1.0)
-        .animation(.spring(response: 0.35, dampingFraction: 0.72), value: isSelected)
+        .animation(AppMotion.snapSpring, value: isSelected)
     }
 
     private var pinGradient: AnyShapeStyle {
         if isSelected {
             return AnyShapeStyle(Color.yellow.gradient)
         }
-        if isDebated {
+        switch iconKind {
+        case .crown:
+            return AnyShapeStyle(Color(red: 0.85, green: 0.62, blue: 0.2).gradient)
+        case .cross:
+            return AnyShapeStyle(Color(red: 0.2, green: 0.45, blue: 0.82).gradient)
+        case .flame:
+            return AnyShapeStyle(Color(red: 0.9, green: 0.35, blue: 0.15).gradient)
+        case .question:
             return AnyShapeStyle(Color.gray.gradient)
+        case .scroll:
+            return AnyShapeStyle(Color.orange.gradient)
+        case .star:
+            return AnyShapeStyle(Color.yellow.gradient)
         }
-        return AnyShapeStyle(Color.orange.gradient)
     }
 }
 
@@ -215,14 +257,18 @@ struct AlternativeMapPin: View {
                 Image(systemName: "mappin")
                     .font(.system(size: 12, weight: .medium))
                     .foregroundStyle(.white.opacity(0.85))
+                    .hidden()
+                    .overlay {
+                        MapPinIconView(kind: .question, size: 12, strokeWidth: 1.4)
+                    }
             }
 
             Text(name)
                 .font(.caption2)
-                .foregroundStyle(.primary.opacity(0.75))
+                .foregroundStyle(.white.opacity(0.82))
                 .padding(.horizontal, 5)
                 .padding(.vertical, 2)
-                .background(.ultraThinMaterial.opacity(0.7), in: Capsule())
+                .background(Color(white: 0.14, opacity: 0.82), in: Capsule())
                 .lineLimit(2)
                 .multilineTextAlignment(.center)
                 .frame(maxWidth: 110)

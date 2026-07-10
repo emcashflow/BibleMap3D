@@ -12,59 +12,87 @@ import SwiftUI
 struct ScriptureJourneyLauncher: View {
     @Binding var showingJourneyPicker: Bool
     var maxPickerHeight: CGFloat
+    var premium: PremiumAccessController
+    var onPremiumRequired: () -> Void
     var onSelectJourney: (BiblicalJourney) -> Void
 
     private let panelHeaderHeight: CGFloat = 30
-    private let panelPadding: CGFloat = 12
 
     private var scrollMaxHeight: CGFloat {
-        let chrome = panelHeaderHeight + panelPadding * 2 + 10
+        let chrome = panelHeaderHeight + AppSpacing.panelPadding * 2 + 10
         return max(100, maxPickerHeight - chrome)
     }
 
-    var body: some View {
-        VStack(alignment: .trailing, spacing: 8) {
-            Button {
-                withAnimation(.spring(response: 0.45, dampingFraction: 0.86)) {
-                    showingJourneyPicker.toggle()
-                }
-            } label: {
-                Label("Journeys", systemImage: "point.topleft.down.curvedto.point.bottomright.up")
-                    .font(.caption.weight(.semibold))
-                    .labelStyle(.titleAndIcon)
-                    .padding(.horizontal, 12)
-                    .padding(.vertical, 7)
-                    .background(.ultraThinMaterial, in: Capsule())
-            }
-            .buttonStyle(.plain)
+    private var hasLockedJourneys: Bool {
+        !premium.hasFullAccess
+    }
 
+    var body: some View {
+        Button {
+            withAnimation(AppMotion.fluidSpring) {
+                showingJourneyPicker.toggle()
+            }
+        } label: {
+            HStack(spacing: 4) {
+                Image(systemName: "point.topleft.down.curvedto.point.bottomright.up")
+                    .font(.body.weight(.semibold))
+
+                if hasLockedJourneys {
+                    Text("2")
+                        .font(.system(size: 10, weight: .bold))
+                        .foregroundStyle(.orange)
+                        .padding(.horizontal, 5)
+                        .padding(.vertical, 2)
+                        .background(Color.orange.opacity(0.14), in: Capsule())
+                }
+            }
+            .foregroundStyle(.primary)
+        }
+        .chromeIconButton()
+        .buttonStyle(.plain)
+        .accessibilityLabel(hasLockedJourneys ? "Journeys, 2 free" : "Journeys")
+        .overlay(alignment: .topTrailing) {
             if showingJourneyPicker {
                 journeyPickerPanel
+                    .fixedSize(horizontal: true, vertical: true)
+                    .offset(y: 40)
                     .transition(.move(edge: .top).combined(with: .opacity))
             }
         }
-        .animation(.spring(response: 0.45, dampingFraction: 0.86), value: showingJourneyPicker)
+        .zIndex(showingJourneyPicker ? 50 : 0)
+        .animation(AppMotion.fluidSpring, value: showingJourneyPicker)
     }
 
     private var journeyPickerPanel: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            HStack {
+        VStack(alignment: .leading, spacing: AppSpacing.xs) {
+            HStack(spacing: 6) {
                 Text("Scripture Journeys")
-                    .font(.caption.weight(.bold))
-                Spacer()
+                    .font(AppFont.panelTitle())
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.85)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+
                 Text("\(JourneyDataProvider.allJourneys.count)")
                     .font(.caption2.weight(.semibold))
                     .foregroundStyle(.secondary)
-                    .padding(.horizontal, 6)
+                    .padding(.horizontal, AppSpacing.xs - 2)
                     .padding(.vertical, 2)
                     .background(.white.opacity(0.08), in: Capsule())
+                    .layoutPriority(1)
             }
             .frame(height: panelHeaderHeight, alignment: .center)
 
+            if hasLockedJourneys {
+                Text("Exodus and Galilee are free — unlock all journeys with Premium.")
+                    .font(.caption2)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+
             ScrollView {
-                VStack(alignment: .leading, spacing: 10) {
+                VStack(alignment: .leading, spacing: AppSpacing.sm - 2) {
                     ForEach(JourneyDataProvider.journeysByCategory, id: \.category) { section in
-                        VStack(alignment: .leading, spacing: 4) {
+                        VStack(alignment: .leading, spacing: AppSpacing.xxs) {
                             Text(section.category)
                                 .font(.caption2.weight(.bold))
                                 .foregroundStyle(.orange)
@@ -79,45 +107,65 @@ struct ScriptureJourneyLauncher: View {
             }
             .frame(maxHeight: scrollMaxHeight)
         }
-        .padding(panelPadding)
-        .frame(width: 260)
-        .background {
-            VisualEffectBlur(style: .systemUltraThinMaterial)
-                .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
-        }
-        .overlay {
-            RoundedRectangle(cornerRadius: 14, style: .continuous)
-                .strokeBorder(.white.opacity(0.2), lineWidth: 0.5)
-        }
-        .shadow(color: .black.opacity(0.22), radius: 12, y: 4)
+        .padding(AppSpacing.panelPadding)
+        .frame(minWidth: 248, maxWidth: 280)
+        .frostedPanel(cornerRadius: 14)
     }
 
     private func journeyRow(_ journey: BiblicalJourney) -> some View {
-        Button {
-            onSelectJourney(journey)
-        } label: {
-            VStack(alignment: .leading, spacing: 3) {
-                Text(journey.title)
-                    .font(.caption.weight(.semibold))
-                    .foregroundStyle(.primary)
-                    .multilineTextAlignment(.leading)
+        let isLocked = !premium.canAccessJourney(id: journey.id)
 
-                HStack(spacing: 6) {
-                    Text(journey.subtitle)
-                        .lineLimit(1)
-                    if let span = journey.formattedYearSpan {
-                        Text("·")
-                        Text(span)
-                            .lineLimit(1)
+        return Button {
+            if isLocked {
+                onPremiumRequired()
+            } else {
+                onSelectJourney(journey)
+            }
+        } label: {
+            HStack(alignment: .top, spacing: 8) {
+                VStack(alignment: .leading, spacing: 3) {
+                    HStack(spacing: 6) {
+                        Text(journey.title)
+                            .font(.caption.weight(.semibold))
+                            .foregroundStyle(.primary)
+                            .multilineTextAlignment(.leading)
+
+                        if journey.isFreeJourney, hasLockedJourneys {
+                            Text("FREE")
+                                .font(.system(size: 8, weight: .bold))
+                                .foregroundStyle(.green)
+                                .padding(.horizontal, 5)
+                                .padding(.vertical, 2)
+                                .background(Color.green.opacity(0.16), in: Capsule())
+                        }
                     }
+
+                    HStack(spacing: 6) {
+                        Text(journey.subtitle)
+                            .lineLimit(1)
+                        if let span = journey.formattedYearSpan {
+                            Text("·")
+                            Text(span)
+                                .lineLimit(1)
+                        }
+                    }
+                    .font(.caption2)
+                    .foregroundStyle(.secondary)
                 }
-                .font(.caption2)
-                .foregroundStyle(.secondary)
+
+                Spacer(minLength: 0)
+
+                if isLocked {
+                    Image(systemName: "lock.fill")
+                        .font(.caption2.weight(.semibold))
+                        .foregroundStyle(.orange)
+                }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(.horizontal, 9)
-            .padding(.vertical, 7)
-            .background(.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 10))
+            .padding(.horizontal, AppSpacing.sm - 3)
+            .padding(.vertical, AppSpacing.chipVertical)
+            .background(.white.opacity(isLocked ? 0.04 : 0.06), in: RoundedRectangle(cornerRadius: 10))
+            .opacity(isLocked ? 0.75 : 1)
         }
         .buttonStyle(.plain)
     }
@@ -130,6 +178,8 @@ struct JourneyActivePanel: View {
     var onCinematicFlightRequested: (JourneyCinematicFlight) -> Void
     var onScrollToScripture: (ScriptureReference) -> Void
     var onCheckpointScripture: (ScriptureReference) -> Void
+
+    @State private var showingNarrationSettings = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
@@ -145,8 +195,32 @@ struct JourneyActivePanel: View {
 
                 Spacer(minLength: 0)
 
+                Button {
+                    showingNarrationSettings = true
+                } label: {
+                    Image(systemName: "waveform.circle")
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(.secondary)
+                        .frame(width: 28, height: 28)
+                        .background(.white.opacity(0.08), in: Circle())
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Narration voice settings")
+
+                Button {
+                    controller.toggleNarration()
+                } label: {
+                    Image(systemName: controller.isNarrationEnabled ? "speaker.wave.2.fill" : "speaker.slash.fill")
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(controller.isNarrationEnabled ? .orange : .secondary)
+                        .frame(width: 28, height: 28)
+                        .background(.white.opacity(0.08), in: Circle())
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(controller.isNarrationEnabled ? "Mute narration" : "Enable narration")
+
                 Button("Exit") {
-                    withAnimation(.spring(response: 0.45, dampingFraction: 0.86)) {
+                    withAnimation(AppMotion.fluidSpring) {
                         controller.exit()
                     }
                 }
@@ -164,7 +238,21 @@ struct JourneyActivePanel: View {
                         Text(checkpoint.narrativeNote)
                             .font(.caption2)
                             .foregroundStyle(.secondary)
-                            .lineLimit(1)
+                            .lineLimit(2)
+
+                        if controller.isNarrationEnabled {
+                            Text(controller.narrationVoiceLabel)
+                                .font(.caption2)
+                                .foregroundStyle(.tertiary)
+                                .lineLimit(1)
+                        }
+
+                        if let error = controller.narrationStatusMessage {
+                            Text(error)
+                                .font(.caption2)
+                                .foregroundStyle(.orange)
+                                .lineLimit(2)
+                        }
 
                         if let reference = checkpoint.scriptureReference {
                             Button {
@@ -211,16 +299,14 @@ struct JourneyActivePanel: View {
                 }
             }
         }
-        .padding(.horizontal, 12)
-        .padding(.vertical, 10)
+        .padding(.horizontal, AppSpacing.sm)
+        .padding(.vertical, AppSpacing.sm - 2)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
-        .background {
-            VisualEffectBlur(style: .systemUltraThinMaterial)
-                .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
-        }
-        .overlay {
-            RoundedRectangle(cornerRadius: 14, style: .continuous)
-                .strokeBorder(.white.opacity(0.2), lineWidth: 0.5)
+        .frostedPanel(cornerRadius: 14)
+        .sheet(isPresented: $showingNarrationSettings) {
+            NarrationVoiceSettingsSheet()
+                .presentationDetents([.medium, .large])
+                .presentationDragIndicator(.visible)
         }
     }
 
@@ -233,7 +319,13 @@ struct JourneyActivePanel: View {
 #Preview("Launcher") {
     ZStack(alignment: .topTrailing) {
         Color.black.ignoresSafeArea()
-        ScriptureJourneyLauncher(showingJourneyPicker: .constant(true), maxPickerHeight: 320, onSelectJourney: { _ in })
+        ScriptureJourneyLauncher(
+            showingJourneyPicker: .constant(true),
+            maxPickerHeight: 320,
+            premium: PremiumAccessController.shared,
+            onPremiumRequired: {},
+            onSelectJourney: { _ in }
+        )
             .padding()
     }
     .preferredColorScheme(.dark)

@@ -28,18 +28,6 @@ enum TimelineRange {
     }
 }
 
-// MARK: - Frosted Glass Background
-
-struct VisualEffectBlur: UIViewRepresentable {
-    var style: UIBlurEffect.Style
-
-    func makeUIView(context: Context) -> UIVisualEffectView {
-        UIVisualEffectView(effect: UIBlurEffect(style: style))
-    }
-
-    func updateUIView(_ uiView: UIVisualEffectView, context: Context) {}
-}
-
 // MARK: - Timeline Slider
 
 struct TimelineSliderView: View {
@@ -50,63 +38,56 @@ struct TimelineSliderView: View {
     @State private var impactGenerator = UIImpactFeedbackGenerator(style: .soft)
 
     var body: some View {
-        VStack(spacing: 3) {
-            HStack(alignment: .firstTextBaseline, spacing: 6) {
+        VStack(spacing: 1) {
+            HStack(alignment: .firstTextBaseline, spacing: 4) {
                 Text(HistoricalYear.format(selectedYear))
-                    .font(.subheadline.weight(.semibold))
+                    .font(.system(size: 11, weight: .semibold))
                     .monospacedDigit()
                     .foregroundStyle(.primary)
                     .lineLimit(1)
-                    .minimumScaleFactor(0.75)
+                    .minimumScaleFactor(0.8)
 
-                Spacer(minLength: 6)
+                Spacer(minLength: 4)
 
                 Text(centuryLabel)
-                    .font(.system(size: 10, weight: .medium))
+                    .font(.system(size: 8, weight: .medium))
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.trailing)
                     .lineLimit(1)
-                    .minimumScaleFactor(0.8)
-                    .frame(maxWidth: 110, alignment: .trailing)
+                    .minimumScaleFactor(0.7)
+                    .frame(maxWidth: 92, alignment: .trailing)
             }
 
             ZStack(alignment: .leading) {
                 CenturyNotchTrack(yearRange: yearRange)
-                    .frame(height: 8)
-                    .padding(.horizontal, 2)
+                    .frame(height: 4)
+                    .padding(.horizontal, 4)
 
                 Slider(
                     value: sliderBinding,
                     in: Double(yearRange.lowerBound)...Double(yearRange.upperBound),
                     step: 1
                 )
+                .controlSize(.mini)
                 .tint(.orange)
             }
-            .frame(height: 20)
+            .frame(height: 22)
 
             HStack {
                 Text(HistoricalYear.format(yearRange.lowerBound))
                     .lineLimit(1)
-                    .minimumScaleFactor(0.7)
+                    .minimumScaleFactor(0.65)
                 Spacer()
                 Text(HistoricalYear.format(yearRange.upperBound))
                     .lineLimit(1)
-                    .minimumScaleFactor(0.7)
+                    .minimumScaleFactor(0.65)
             }
-            .font(.system(size: 9))
+            .font(.system(size: 7))
             .foregroundStyle(.tertiary)
         }
-        .padding(.horizontal, 12)
-        .padding(.vertical, 5)
-        .frame(maxHeight: .infinity, alignment: .center)
-        .background {
-            VisualEffectBlur(style: .systemUltraThinMaterial)
-                .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
-        }
-        .overlay {
-            RoundedRectangle(cornerRadius: 16, style: .continuous)
-                .strokeBorder(.white.opacity(0.22), lineWidth: 0.5)
-        }
+        .padding(.horizontal, AppSpacing.xs)
+        .padding(.vertical, 4)
+        .frostedPanel(cornerRadius: 14)
         .onAppear {
             clampSelectedYear()
             lastCenturyIndex = HistoricalYear.centuryIndex(for: selectedYear)

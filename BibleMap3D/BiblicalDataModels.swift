@@ -130,6 +130,9 @@ struct BiblicalLocation: Identifiable, Codable, Hashable, Sendable {
     /// Scholarly labels and coordinates for alternative site proposals.
     let alternativeLocations: [AlternativeLocation]?
 
+    /// Optional alternate names, regions, and keywords for search (e.g. "Egypt", "Giza").
+    let searchAliases: [String]?
+
     init(
         id: UUID = UUID(),
         name: String,
@@ -142,7 +145,8 @@ struct BiblicalLocation: Identifiable, Codable, Hashable, Sendable {
         siteConfidence: SiteConfidence = .verified,
         debatedNote: String? = nil,
         isDebated: Bool? = nil,
-        alternativeLocations: [AlternativeLocation]? = nil
+        alternativeLocations: [AlternativeLocation]? = nil,
+        searchAliases: [String]? = nil
     ) {
         self.id = id
         self.name = name
@@ -156,6 +160,7 @@ struct BiblicalLocation: Identifiable, Codable, Hashable, Sendable {
         self.debatedNote = debatedNote
         self.isDebated = isDebated
         self.alternativeLocations = alternativeLocations
+        self.searchAliases = searchAliases
     }
 
     /// Whether this site has debated status with at least one alternative proposal.
@@ -181,14 +186,14 @@ struct BiblicalLocation: Identifiable, Codable, Hashable, Sendable {
         case id, name, localizedName, latitude, longitude
         case activeYearStart, activeYearEnd
         case scriptureReferences, siteConfidence, debatedNote
-        case isDebated, alternativeLocations
+        case isDebated, alternativeLocations, searchAliases
     }
 
     init(from decoder: Decoder) throws {
         let container = try decoder.container(keyedBy: CodingKeys.self)
         id = try container.decodeIfPresent(UUID.self, forKey: .id) ?? UUID()
         name = try container.decode(String.self, forKey: .name)
-        localizedName = try container.decode(String.self, forKey: .localizedName)
+        localizedName = try container.decodeIfPresent(String.self, forKey: .localizedName) ?? name
         latitude = try container.decode(Double.self, forKey: .latitude)
         longitude = try container.decode(Double.self, forKey: .longitude)
         activeYearStart = try container.decode(Int.self, forKey: .activeYearStart)
@@ -198,6 +203,18 @@ struct BiblicalLocation: Identifiable, Codable, Hashable, Sendable {
         debatedNote = try container.decodeIfPresent(String.self, forKey: .debatedNote)
         isDebated = try container.decodeIfPresent(Bool.self, forKey: .isDebated)
         alternativeLocations = try container.decodeIfPresent([AlternativeLocation].self, forKey: .alternativeLocations)
+        searchAliases = try container.decodeIfPresent([String].self, forKey: .searchAliases)
+    }
+
+    /// All strings consulted by place search.
+    var searchableText: [String] {
+        var fields = [name, localizedName]
+        if let searchAliases { fields.append(contentsOf: searchAliases) }
+        if let debatedNote { fields.append(debatedNote) }
+        if let alternativeLocations {
+            fields.append(contentsOf: alternativeLocations.map(\.name))
+        }
+        return fields
     }
 }
 

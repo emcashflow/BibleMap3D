@@ -901,6 +901,578 @@
           "scriptureReference": { "book": "Acts", "chapter": 28, "verse": 30 }
         }
       ]
+    },
+    {
+      "id": "judges-cycle",
+      "title": "The Judges Cycle",
+      "subtitle": "Judges 3–16",
+      "summary": "Israel's repeated rebellion, oppression, and deliverance under the judges.",
+      "category": "Conquest & Kingdom",
+      "sortOrder": 160,
+      "checkpoints": [
+        {
+          "name": "Othniel (Judah)",
+          "latitude": 31.5326,
+          "longitude": 35.0998,
+          "year": -1370,
+          "narrativeNote": "Othniel, Caleb's nephew, becomes the first judge and delivers Israel from Cushan-rishathaim.",
+          "scriptureReference": { "book": "Judges", "chapter": 3, "verse": 9 }
+        },
+        {
+          "name": "Ehud (Benjamin)",
+          "latitude": 31.8230,
+          "longitude": 35.2330,
+          "year": -1316,
+          "narrativeNote": "Ehud the left-handed judge strikes down Eglon king of Moab.",
+          "scriptureReference": { "book": "Judges", "chapter": 3, "verse": 15 }
+        },
+        {
+          "name": "Deborah (Mount Ephraim)",
+          "localizedName": "הַר אֶפְרַיִם",
+          "latitude": 32.1500,
+          "longitude": 35.2500,
+          "year": -1209,
+          "narrativeNote": "Deborah and Barak defeat Sisera's chariots by the waters of Kishon.",
+          "scriptureReference": { "book": "Judges", "chapter": 4, "verse": 14 }
+        },
+        {
+          "name": "Gideon (Ophrah)",
+          "latitude": 32.2800,
+          "longitude": 35.2200,
+          "year": -1162,
+          "narrativeNote": "Gideon's three hundred rout the Midianite camp with torches and trumpets.",
+          "scriptureReference": { "book": "Judges", "chapter": 7, "verse": 21 }
+        },
+        {
+          "name": "Jephthah (Gilead)",
+          "localizedName": "גִלְעָד",
+          "latitude": 32.3500,
+          "longitude": 35.6500,
+          "year": -1100,
+          "narrativeNote": "Jephthah leads Gilead against the Ammonites.",
+          "scriptureReference": { "book": "Judges", "chapter": 11, "verse": 32 }
+        },
+        {
+          "name": "Samson (Timnah)",
+          "localizedName": "תִּמְנָה",
+          "latitude": 31.7830,
+          "longitude": 34.9830,
+          "year": -1075,
+          "narrativeNote": "Samson's strength is bound up with his Nazirite vow.",
+          "scriptureReference": { "book": "Judges", "chapter": 13, "verse": 24 }
+        }
+      ]
+    },
+    {
+      "id": "jacob-return",
+      "title": "Jacob's Return",
+      "subtitle": "Genesis 28–33",
+      "summary": "From Bethel's ladder to wrestling at Peniel and reunion with Esau.",
+      "category": "Patriarchs",
+      "sortOrder": 165,
+      "checkpoints": [
+        {
+          "name": "Bethel",
+          "localizedName": "בֵּית־אֵל",
+          "latitude": 31.9292,
+          "longitude": 35.2222,
+          "year": -1920,
+          "narrativeNote": "Jacob dreams of a ladder reaching to heaven; Yahweh renews the promise.",
+          "scriptureReference": { "book": "Genesis", "chapter": 28, "verse": 12 }
+        },
+        {
+          "name": "Haran",
+          "localizedName": "חָרָן",
+          "latitude": 36.8640,
+          "longitude": 39.0320,
+          "year": -1910,
+          "narrativeNote": "Jacob labors for Laban and marries Leah and Rachel.",
+          "scriptureReference": { "book": "Genesis", "chapter": 29, "verse": 23 }
+        },
+        {
+          "name": "Mahanaim",
+          "localizedName": "מַחֲנָיִם",
+          "latitude": 32.3500,
+          "longitude": 35.6500,
+          "year": -1905,
+          "narrativeNote": "Angels meet Jacob as he returns toward Canaan.",
+          "scriptureReference": { "book": "Genesis", "chapter": 32, "verse": 2 }
+        },
+        {
+          "name": "Peniel",
+          "localizedName": "פְּנִיאֵל",
+          "latitude": 32.2500,
+          "longitude": 35.7000,
+          "year": -1905,
+          "narrativeNote": "Jacob wrestles until daybreak and is renamed Israel.",
+          "scriptureReference": { "book": "Genesis", "chapter": 32, "verse": 28 }
+        },
+        {
+          "name": "Shechem",
+          "localizedName": "שְׁכֶם",
+          "latitude": 32.2140,
+          "longitude": 35.2890,
+          "year": -1904,
+          "narrativeNote": "Jacob settles near Shechem in the land of his sojournings.",
+          "scriptureReference": { "book": "Genesis", "chapter": 33, "verse": 18 }
+        }
+      ]
+    },
+    {
+      "id": "samuel-anointing",
+      "title": "Samuel & the Monarchy",
+      "subtitle": "1 Samuel 1–10",
+      "summary": "From Hannah's prayer to Samuel's anointing of Saul as Israel's first king.",
+      "category": "Conquest & Kingdom",
+      "sortOrder": 170,
+      "checkpoints": [
+        {
+          "name": "Shiloh",
+          "localizedName": "שִׁלֹה",
+          "latitude": 32.0560,
+          "longitude": 35.2900,
+          "year": -1105,
+          "narrativeNote": "Hannah prays at the tabernacle; Samuel is born and dedicated to Yahweh.",
+          "scriptureReference": { "book": "1 Samuel", "chapter": 1, "verse": 11 }
+        },
+        {
+          "name": "Ramah",
+          "localizedName": "רָמָה",
+          "latitude": 31.8500,
+          "longitude": 35.2000,
+          "year": -1090,
+          "narrativeNote": "Samuel judges Israel and builds an altar at Ramah.",
+          "scriptureReference": { "book": "1 Samuel", "chapter": 7, "verse": 17 }
+        },
+        {
+          "name": "Mizpah",
+          "localizedName": "הַמִּצְפָּה",
+          "latitude": 31.8320,
+          "longitude": 35.1800,
+          "year": -1050,
+          "narrativeNote": "Israel gathers and demands a king like the nations.",
+          "scriptureReference": { "book": "1 Samuel", "chapter": 8, "verse": 5 }
+        },
+        {
+          "name": "Gibeah of Saul",
+          "localizedName": "גִּבְעַת שָׁאוּל",
+          "latitude": 31.8500,
+          "longitude": 35.2350,
+          "year": -1050,
+          "narrativeNote": "Samuel anoints Saul king over Israel.",
+          "scriptureReference": { "book": "1 Samuel", "chapter": 10, "verse": 1 }
+        }
+      ]
+    },
+    {
+      "id": "solomon-glory",
+      "title": "Solomon's Glory",
+      "subtitle": "1 Kings 3–10",
+      "summary": "Wisdom at Gibeon, the temple built, and the queen of Sheba visits.",
+      "category": "Conquest & Kingdom",
+      "sortOrder": 175,
+      "checkpoints": [
+        {
+          "name": "Gibeon",
+          "localizedName": "גִּבְעוֹן",
+          "latitude": 31.8460,
+          "longitude": 35.1850,
+          "year": -970,
+          "narrativeNote": "Solomon asks for wisdom at the great high place.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 3, "verse": 9 }
+        },
+        {
+          "name": "Jerusalem (Temple)",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7780,
+          "longitude": 35.2350,
+          "year": -966,
+          "narrativeNote": "Solomon builds the temple; the glory of Yahweh fills the house.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 8, "verse": 11 }
+        },
+        {
+          "name": "Ezion-Geber",
+          "localizedName": "עֶצְיֹן גֶּבֶר",
+          "latitude": 29.5500,
+          "longitude": 34.9500,
+          "year": -950,
+          "narrativeNote": "Solomon's fleet sails from Ezion-Geber to Ophir.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 9, "verse": 26 }
+        },
+        {
+          "name": "Jerusalem (Queen of Sheba)",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": -945,
+          "narrativeNote": "The queen of Sheba tests Solomon with hard questions.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 10, "verse": 2 }
+        }
+      ]
+    },
+    {
+      "id": "kingdom-divided",
+      "title": "The Divided Kingdom",
+      "subtitle": "1 Kings 12",
+      "summary": "Rehoboam's harsh answer splits Israel into two kingdoms.",
+      "category": "Conquest & Kingdom",
+      "sortOrder": 180,
+      "checkpoints": [
+        {
+          "name": "Shechem",
+          "localizedName": "שְׁכֶם",
+          "latitude": 32.2140,
+          "longitude": 35.2890,
+          "year": -930,
+          "narrativeNote": "All Israel gathers at Shechem to make Rehoboam king.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 12, "verse": 1 }
+        },
+        {
+          "name": "Jerusalem (Judah)",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": -930,
+          "narrativeNote": "Rehoboam reigns over Judah and Benjamin.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 12, "verse": 21 }
+        },
+        {
+          "name": "Tirzah",
+          "localizedName": "תִּרְצָה",
+          "latitude": 32.2500,
+          "longitude": 35.2800,
+          "year": -930,
+          "narrativeNote": "Jeroboam rules the ten northern tribes from Tirzah.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 14, "verse": 17 }
+        },
+        {
+          "name": "Bethel (Golden Calf)",
+          "localizedName": "בֵּית־אֵל",
+          "latitude": 31.9292,
+          "longitude": 35.2222,
+          "year": -929,
+          "narrativeNote": "Jeroboam sets up golden calves at Bethel and Dan.",
+          "scriptureReference": { "book": "1 Kings", "chapter": 12, "verse": 28 }
+        }
+      ]
+    },
+    {
+      "id": "fall-of-samaria",
+      "title": "Fall of Samaria",
+      "subtitle": "2 Kings 17",
+      "summary": "Assyria conquers the northern kingdom and carries Israel into exile.",
+      "category": "Exile & Return",
+      "sortOrder": 185,
+      "checkpoints": [
+        {
+          "name": "Samaria",
+          "localizedName": "שֹׁמְרוֹן",
+          "latitude": 32.2760,
+          "longitude": 35.1900,
+          "year": -724,
+          "narrativeNote": "Shalmaneser besieges Samaria for three years.",
+          "scriptureReference": { "book": "2 Kings", "chapter": 17, "verse": 5 }
+        },
+        {
+          "name": "Halah (Assyria)",
+          "latitude": 36.3500,
+          "longitude": 43.1500,
+          "year": -722,
+          "narrativeNote": "The king of Assyria carries Israel away to Halah and Habor.",
+          "scriptureReference": { "book": "2 Kings", "chapter": 17, "verse": 6 }
+        },
+        {
+          "name": "Jerusalem (Judah Remains)",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": -722,
+          "narrativeNote": "Judah alone remains under the house of David.",
+          "scriptureReference": { "book": "2 Kings", "chapter": 17, "verse": 18 }
+        }
+      ]
+    },
+    {
+      "id": "hezekiah-jerusalem",
+      "title": "Hezekiah & Sennacherib",
+      "subtitle": "2 Kings 18–19",
+      "summary": "Assyria threatens Jerusalem; Hezekiah trusts Yahweh and the angel strikes the camp.",
+      "category": "Conquest & Kingdom",
+      "sortOrder": 190,
+      "checkpoints": [
+        {
+          "name": "Lachish",
+          "localizedName": "לָכִישׁ",
+          "latitude": 31.5650,
+          "longitude": 34.8490,
+          "year": -701,
+          "narrativeNote": "Sennacherib captures Lachish and sends Rabshakeh against Jerusalem.",
+          "scriptureReference": { "book": "2 Kings", "chapter": 18, "verse": 17 }
+        },
+        {
+          "name": "Jerusalem (Temple)",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7780,
+          "longitude": 35.2350,
+          "year": -701,
+          "narrativeNote": "Hezekiah spreads Sennacherib's letter before Yahweh in the temple.",
+          "scriptureReference": { "book": "2 Kings", "chapter": 19, "verse": 14 }
+        },
+        {
+          "name": "Jerusalem (Deliverance)",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": -701,
+          "narrativeNote": "The angel of Yahweh strikes 185,000 in the Assyrian camp.",
+          "scriptureReference": { "book": "2 Kings", "chapter": 19, "verse": 35 }
+        }
+      ]
+    },
+    {
+      "id": "josiah-reform",
+      "title": "Josiah's Reform",
+      "subtitle": "2 Kings 22–23",
+      "summary": "The book of the law is found; Josiah renews covenant and purges idolatry.",
+      "category": "Conquest & Kingdom",
+      "sortOrder": 195,
+      "checkpoints": [
+        {
+          "name": "Jerusalem (Temple)",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7780,
+          "longitude": 35.2350,
+          "year": -622,
+          "narrativeNote": "Hilkiah finds the book of the law in the house of Yahweh.",
+          "scriptureReference": { "book": "2 Kings", "chapter": 22, "verse": 8 }
+        },
+        {
+          "name": "Jerusalem (Covenant)",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": -622,
+          "narrativeNote": "Josiah makes a covenant to follow Yahweh with all his heart.",
+          "scriptureReference": { "book": "2 Kings", "chapter": 23, "verse": 3 }
+        },
+        {
+          "name": "Bethel (Altars Removed)",
+          "localizedName": "בֵּית־אֵל",
+          "latitude": 31.9292,
+          "longitude": 35.2222,
+          "year": -622,
+          "narrativeNote": "Josiah defiles the altar Jeroboam built at Bethel.",
+          "scriptureReference": { "book": "2 Kings", "chapter": 23, "verse": 15 }
+        },
+        {
+          "name": "Megiddo",
+          "localizedName": "מְגִדּוֹ",
+          "latitude": 32.5850,
+          "longitude": 35.1840,
+          "year": -609,
+          "narrativeNote": "Josiah is slain at Megiddo; Judah mourns its last righteous king.",
+          "scriptureReference": { "book": "2 Kings", "chapter": 23, "verse": 29 }
+        }
+      ]
+    },
+    {
+      "id": "daniel-babylon",
+      "title": "Daniel in Babylon",
+      "subtitle": "Daniel 1–6",
+      "summary": "Exile in Nebuchadnezzar's court — faithfulness, visions, and the lions' den.",
+      "category": "Exile & Return",
+      "sortOrder": 200,
+      "checkpoints": [
+        {
+          "name": "Jerusalem (Deportation)",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": -605,
+          "narrativeNote": "Daniel and his companions are taken to Babylon.",
+          "scriptureReference": { "book": "Daniel", "chapter": 1, "verse": 3 }
+        },
+        {
+          "name": "Babylon",
+          "localizedName": "בָּבֶל",
+          "latitude": 32.5364,
+          "longitude": 44.4209,
+          "year": -605,
+          "narrativeNote": "They resolve not to defile themselves with the king's food.",
+          "scriptureReference": { "book": "Daniel", "chapter": 1, "verse": 8 }
+        },
+        {
+          "name": "Babylon (Fiery Furnace)",
+          "localizedName": "בָּבֶל",
+          "latitude": 32.5400,
+          "longitude": 44.4250,
+          "year": -580,
+          "narrativeNote": "Shadrach, Meshach, and Abednego refuse to worship the golden image.",
+          "scriptureReference": { "book": "Daniel", "chapter": 3, "verse": 18 }
+        },
+        {
+          "name": "Babylon (Lions' Den)",
+          "localizedName": "בָּבֶל",
+          "latitude": 32.5320,
+          "longitude": 44.4180,
+          "year": -539,
+          "narrativeNote": "Daniel is delivered from the lions for praying to his God.",
+          "scriptureReference": { "book": "Daniel", "chapter": 6, "verse": 22 }
+        }
+      ]
+    },
+    {
+      "id": "wilderness-wanderings",
+      "title": "Wilderness Wanderings",
+      "subtitle": "Numbers 14–21",
+      "summary": "Forty years in the desert — rebellion at Kadesh, bronze serpent, and Balaam.",
+      "category": "Exodus & Wilderness",
+      "sortOrder": 205,
+      "checkpoints": [
+        {
+          "name": "Kadesh-Barnea",
+          "localizedName": "קָדֵשׁ בַּרְנֵעַ",
+          "latitude": 30.6100,
+          "longitude": 34.8000,
+          "year": -1445,
+          "narrativeNote": "Israel refuses to enter Canaan; the generation is sentenced to wander.",
+          "scriptureReference": { "book": "Numbers", "chapter": 14, "verse": 28 }
+        },
+        {
+          "name": "Wilderness of Zin",
+          "latitude": 30.5000,
+          "longitude": 34.7000,
+          "year": -1407,
+          "narrativeNote": "Miriam dies; the people murmur for water at Meribah.",
+          "scriptureReference": { "book": "Numbers", "chapter": 20, "verse": 1 }
+        },
+        {
+          "name": "Mount Hor",
+          "localizedName": "הֹר הָהָר",
+          "latitude": 30.3100,
+          "longitude": 35.4000,
+          "year": -1407,
+          "narrativeNote": "Aaron dies on Mount Hor; Eleazar succeeds him as priest.",
+          "scriptureReference": { "book": "Numbers", "chapter": 20, "verse": 28 }
+        },
+        {
+          "name": "Moab (Bronze Serpent)",
+          "localizedName": "מוֹאָב",
+          "latitude": 31.5000,
+          "longitude": 35.7500,
+          "year": -1407,
+          "narrativeNote": "Moses lifts up the serpent; whoever looks upon it lives.",
+          "scriptureReference": { "book": "Numbers", "chapter": 21, "verse": 9 }
+        },
+        {
+          "name": "Plains of Moab",
+          "localizedName": "עַרְבוֹת מוֹאָב",
+          "latitude": 31.7500,
+          "longitude": 35.6500,
+          "year": -1407,
+          "narrativeNote": "Israel camps opposite Jericho, ready to cross the Jordan.",
+          "scriptureReference": { "book": "Numbers", "chapter": 22, "verse": 1 }
+        }
+      ]
+    },
+    {
+      "id": "acts-pentecost",
+      "title": "Birth of the Church",
+      "subtitle": "Acts 1–8",
+      "summary": "From the ascension to Pentecost, persecution, and Philip in Samaria.",
+      "category": "Early Church",
+      "sortOrder": 210,
+      "checkpoints": [
+        {
+          "name": "Mount of Olives",
+          "localizedName": "הַר הַזֵּיתִים",
+          "latitude": 31.7784,
+          "longitude": 35.2437,
+          "year": 30,
+          "narrativeNote": "Jesus ascends; angels promise he will return the same way.",
+          "scriptureReference": { "book": "Acts", "chapter": 1, "verse": 9 }
+        },
+        {
+          "name": "Jerusalem (Upper Room)",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7760,
+          "longitude": 35.2320,
+          "year": 30,
+          "narrativeNote": "The disciples wait together; Matthias is chosen to replace Judas.",
+          "scriptureReference": { "book": "Acts", "chapter": 1, "verse": 26 }
+        },
+        {
+          "name": "Jerusalem (Pentecost)",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": 30,
+          "narrativeNote": "The Spirit falls; Peter preaches and three thousand believe.",
+          "scriptureReference": { "book": "Acts", "chapter": 2, "verse": 41 }
+        },
+        {
+          "name": "Samaria",
+          "localizedName": "שֹׁמְרוֹן",
+          "latitude": 32.2760,
+          "longitude": 35.1900,
+          "year": 34,
+          "narrativeNote": "Philip proclaims Christ; Samaritans receive the word with joy.",
+          "scriptureReference": { "book": "Acts", "chapter": 8, "verse": 8 }
+        },
+        {
+          "name": "Gaza Road",
+          "latitude": 31.4200,
+          "longitude": 34.3500,
+          "year": 34,
+          "narrativeNote": "Philip baptizes the Ethiopian eunuch on the desert road.",
+          "scriptureReference": { "book": "Acts", "chapter": 8, "verse": 38 }
+        }
+      ]
+    },
+    {
+      "id": "paul-damascus",
+      "title": "Paul's Conversion",
+      "subtitle": "Acts 9",
+      "summary": "Saul the persecutor encounters the risen Christ on the road to Damascus.",
+      "category": "Early Church",
+      "sortOrder": 215,
+      "checkpoints": [
+        {
+          "name": "Jerusalem",
+          "localizedName": "יְרוּשָׁלַ͏ִם",
+          "latitude": 31.7683,
+          "longitude": 35.2137,
+          "year": 34,
+          "narrativeNote": "Saul breathes threats against the disciples of the Lord.",
+          "scriptureReference": { "book": "Acts", "chapter": 9, "verse": 1 }
+        },
+        {
+          "name": "Damascus Road",
+          "localizedName": "דַּמֶּשֶׂק",
+          "latitude": 33.4500,
+          "longitude": 36.5500,
+          "year": 34,
+          "narrativeNote": "A light from heaven flashes; Saul hears, 'Why do you persecute me?'",
+          "scriptureReference": { "book": "Acts", "chapter": 9, "verse": 4 }
+        },
+        {
+          "name": "Damascus",
+          "localizedName": "דַּמֶּשֶׂק",
+          "latitude": 33.5138,
+          "longitude": 36.2765,
+          "year": 34,
+          "narrativeNote": "Ananias lays hands on Saul; he receives sight and is baptized.",
+          "scriptureReference": { "book": "Acts", "chapter": 9, "verse": 18 }
+        },
+        {
+          "name": "Arabia",
+          "latitude": 29.0000,
+          "longitude": 36.5000,
+          "year": 34,
+          "narrativeNote": "Paul spends time in Arabia before returning to Damascus.",
+          "scriptureReference": { "book": "Galatians", "chapter": 1, "verse": 17 }
+        }
+      ]
     }
   ]
 }

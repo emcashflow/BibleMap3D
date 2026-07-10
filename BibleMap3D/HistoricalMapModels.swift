@@ -43,6 +43,7 @@ struct HistoricalMapFeatureStyle: Codable, Hashable, Sendable {
 struct HistoricalMapFeature: Identifiable, Codable, Hashable, Sendable {
     let id: String
     let name: String
+    var shortName: String?
     let kind: HistoricalMapFeatureKind
     let activeYearStart: Double
     let activeYearEnd: Double
@@ -54,6 +55,25 @@ struct HistoricalMapFeature: Identifiable, Codable, Hashable, Sendable {
 
     var fadeInBoundary: Double { fadeInStart ?? activeYearStart }
     var fadeOutBoundary: Double { fadeOutEnd ?? activeYearEnd }
+
+    var displayLabel: String {
+        if let shortName, !shortName.isEmpty { return shortName }
+        return name
+            .replacingOccurrences(of: " (traditional approx.)", with: "")
+            .replacingOccurrences(of: " (approx.)", with: "")
+    }
+
+    var labelCoordinate: CLLocationCoordinate2D {
+        let coords = locationCoordinates()
+        guard !coords.isEmpty else { return kCLLocationCoordinate2DInvalid }
+        if kind == .route, coords.count >= 2 {
+            let midpoint = coords[coords.count / 2]
+            return midpoint
+        }
+        let latitude = coords.map(\.latitude).reduce(0, +) / Double(coords.count)
+        let longitude = coords.map(\.longitude).reduce(0, +) / Double(coords.count)
+        return CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
+    }
 
     /// Opacity at a given year using linear fade-in / hold / fade-out windows.
     ///
@@ -165,12 +185,20 @@ private extension UIColor {
 /// MKMapView that applies compass insets once (re-applying in `layoutSubviews` causes layout churn).
 final class CompassInsetMapView: MKMapView {
     private var didApplyCompassInsets = false
+    var onBoundsReady: (() -> Void)?
+    private var didReportBoundsReady = false
 
     override func layoutSubviews() {
         super.layoutSubviews()
-        guard !didApplyCompassInsets else { return }
-        didApplyCompassInsets = true
-        HistoricalMapViewConfiguration.applyControlInsets(to: self)
+        if !didApplyCompassInsets {
+            didApplyCompassInsets = true
+            HistoricalMapViewConfiguration.applyControlInsets(to: self)
+        }
+
+        if !didReportBoundsReady, bounds.width > 1, bounds.height > 1 {
+            didReportBoundsReady = true
+            onBoundsReady?()
+        }
     }
 }
 
@@ -178,11 +206,23 @@ enum HistoricalMapViewConfiguration {
     /// Clears the top-trailing Journeys control in `ContentView` (safe area + padding + capsule).
     static let compassTopLayoutMargin: CGFloat = 52
 
-    /// Satellite imagery with modern POI, traffic, and buildings stripped away.
-    static func configureBaseMap(_ mapView: MKMapView) {
-        let config = MKImageryMapConfiguration(elevationStyle: .flat)
-        mapView.preferredConfiguration = config
+    /// Standard map for fast first paint — avoids satellite tile/style lookups at launch.
+    static func configureInitialMap(_ mapView: MKMapView) {
+        mapView.preferredConfiguration = MKStandardMapConfiguration(elevationStyle: .flat)
+        applyCommonMapSettings(to: mapView)
+    }
 
+    /// Satellite imagery with modern POI, traffic, and buildings stripped away.
+    static func upgradeToSatelliteImagery(_ mapView: MKMapView) {
+        mapView.preferredConfiguration = MKImageryMapConfiguration(elevationStyle: .flat)
+    }
+
+    /// Legacy entry point — prefers the fast initial configuration.
+    static func configureBaseMap(_ mapView: MKMapView) {
+        configureInitialMap(mapView)
+    }
+
+    private static func applyCommonMapSettings(to mapView: MKMapView) {
         mapView.showsBuildings = false
         mapView.showsTraffic = false
         mapView.pointOfInterestFilter = MKPointOfInterestFilter.excludingAll

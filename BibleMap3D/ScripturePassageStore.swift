@@ -2,7 +2,7 @@
 //  ScripturePassageStore.swift
 //  BibleMap3D
 //
-//  Loads the full World English Bible off the main thread.
+//  Loads scripture in two stages: small map-linked bundle first, full Bible on demand.
 //
 
 import Foundation
@@ -27,6 +27,11 @@ private struct ScriptureLoadPayload: Sendable {
     let verseCount: Int
 }
 
+private enum ScriptureLoadMode: Sendable {
+    case referencedOnly
+    case fullBible
+}
+
 @MainActor
 @Observable
 final class ScripturePassageStore {
@@ -48,18 +53,24 @@ final class ScripturePassageStore {
 
     private init() {}
 
+    /// Loads the compact map-linked scripture bundle (~40 KB).
+    func scheduleReferencedLoad() {
+        startLoad(mode: .referencedOnly, priority: .utility)
+    }
+
+    /// Loads the full World English Bible (~5 MB) when the user opens All or searches scripture.
+    func loadFullBibleIfNeeded() {
+        guard !isFullBibleLoaded else { return }
+        startLoad(mode: .fullBible, priority: .userInitiated)
+    }
+
     func loadIfNeeded() {
-        guard !isLoaded, !isLoading else { return }
-        isLoading = true
+        loadFullBibleIfNeeded()
+    }
 
-        loadTask = Task {
-            let payload = await Task.detached(priority: .userInitiated) {
-                ScripturePassageStore.buildPayload()
-            }.value
-
-            guard !Task.isCancelled else { return }
-            apply(payload)
-        }
+    /// Backward-compatible alias — now loads only the compact bundle, not the full Bible.
+    func scheduleDeferredLoad() {
+        scheduleReferencedLoad()
     }
 
     func rebuildMapLinkedSections(for references: [ScriptureReference]) {
@@ -76,7 +87,6 @@ final class ScripturePassageStore {
         }
     }
 
-    /// Full chapters that contain journey checkpoint scriptures (cached for fast reader scrolling).
     func rebuildJourneySections(for references: [ScriptureReference]) {
         let chapterIDs = Set(references.map { "\($0.book)-\($0.chapter)" })
         guard chapterIDs != journeyChapterIDs else { return }
@@ -102,6 +112,95 @@ final class ScripturePassageStore {
         allSections.first { $0.book == reference.book && $0.chapter == reference.chapter }
     }
 
+    var allBooks: [String] {
+        var seen = Set<String>()
+        return allSections.compactMap { section in
+            guard seen.insert(section.book).inserted else { return nil }
+            return section.book
+        }
+    }
+
+    func searchScripture(matching query: String, limit: Int = 12) -> [ScriptureReference] {
+        let trimmed = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard trimmed.count >= 2 else { return [] }
+
+        if ScriptureSearchParser.parse(trimmed) != nil, !isFullBibleLoaded {
+            loadFullBibleIfNeeded()
+            return []
+        }
+
+        guard isLoaded else { return [] }
+
+        if let parsed = ScriptureSearchParser.parse(trimmed) {
+            return resolveReferences(from: parsed, limit: limit)
+        }
+
+        let needle = trimmed.lowercased()
+        var results: [ScriptureReference] = []
+
+        for section in allSections {
+            if section.book.lowercased().contains(needle) {
+                if let first = section.verses.first {
+                    results.append(ScriptureReference(book: section.book, chapter: section.chapter, verse: first.number))
+                }
+            }
+            if results.count >= limit { break }
+        }
+
+        return Array(results.prefix(limit))
+    }
+
+    private func resolveReferences(from parsed: ScriptureSearchParser.ParsedQuery, limit: Int) -> [ScriptureReference] {
+        guard let book = matchBook(parsed.bookFragment) else { return [] }
+
+        if let chapter = parsed.chapter {
+            if let section = allSections.first(where: { $0.book == book && $0.chapter == chapter }) {
+                let verse = parsed.verse ?? section.verses.first?.number ?? 1
+                if section.verses.contains(where: { $0.number == verse }) {
+                    return [ScriptureReference(book: book, chapter: chapter, verse: verse)]
+                }
+            }
+            return []
+        }
+
+        return allSections
+            .filter { $0.book == book }
+            .prefix(limit)
+            .compactMap { section in
+                guard let first = section.verses.first else { return nil }
+                return ScriptureReference(book: section.book, chapter: section.chapter, verse: first.number)
+            }
+    }
+
+    private func matchBook(_ fragment: String) -> String? {
+        let needle = fragment.lowercased()
+        return allBooks.first { book in
+            book.lowercased() == needle
+                || book.lowercased().hasPrefix(needle)
+                || book.lowercased().contains(needle)
+        }
+    }
+
+    private func startLoad(mode: ScriptureLoadMode, priority: TaskPriority) {
+        if mode == .referencedOnly {
+            guard !isLoaded, !isLoading else { return }
+        } else {
+            guard !isFullBibleLoaded, !isLoading else { return }
+        }
+
+        isLoading = true
+        loadTask?.cancel()
+
+        loadTask = Task(priority: priority) {
+            let payload = await Task.detached(priority: priority) {
+                ScripturePassageStore.buildPayload(mode: mode)
+            }.value
+
+            guard !Task.isCancelled else { return }
+            apply(payload)
+        }
+    }
+
     private func apply(_ payload: ScriptureLoadPayload) {
         versesByPassageID = payload.verses
         allSections = payload.sections
@@ -124,20 +223,27 @@ final class ScripturePassageStore {
 
     // MARK: - Background Build
 
-    nonisolated private static func buildPayload() -> ScriptureLoadPayload {
+    nonisolated private static func buildPayload(mode: ScriptureLoadMode) -> ScriptureLoadPayload {
         var records: [ScriptureVerseRecord] = []
 
-        if let web = loadBundle(named: "web_bible") {
-            records.append(contentsOf: web)
-        } else if let referenced = loadBundle(named: "referenced_scripture") {
-            records.append(contentsOf: referenced)
+        switch mode {
+        case .referencedOnly:
+            if let referenced = loadBundle(named: "referenced_scripture") {
+                records.append(contentsOf: referenced)
+            }
+        case .fullBible:
+            if let web = loadBundle(named: "web_bible") {
+                records.append(contentsOf: web)
+            } else if let referenced = loadBundle(named: "referenced_scripture") {
+                records.append(contentsOf: referenced)
+            }
         }
 
         var verses: [String: String] = [:]
         verses.reserveCapacity(records.count)
 
         var chapterMap: [String: [BibleVerse]] = [:]
-        chapterMap.reserveCapacity(1_200)
+        chapterMap.reserveCapacity(mode == .fullBible ? 1_200 : 80)
 
         for record in records {
             let passageID = "\(record.book)-\(record.chapter)-\(record.verse)"

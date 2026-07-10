@@ -18,7 +18,7 @@ enum ScriptureReaderDetent: Equatable {
     func height(in totalHeight: CGFloat) -> CGFloat {
         switch self {
         case .minimized:
-            return 72
+            return 84
         case .compact:
             return totalHeight * 0.36
         case .expanded:
@@ -47,7 +47,10 @@ enum ScriptureReaderDetent: Equatable {
 
 struct SlidableScriptureReaderPanel: View {
     let totalHeight: CGFloat
+    /// Space taken by trial banner, timeline, journey panel, etc. above this sheet.
+    let reservedHeightAboveSheet: CGFloat
     @Binding var detent: ScriptureReaderDetent
+    var onDisplayedHeightChange: ((CGFloat) -> Void)? = nil
 
     let linkedReferences: [ScriptureReference]
     var journeyReferences: [ScriptureReference] = []
@@ -58,8 +61,9 @@ struct SlidableScriptureReaderPanel: View {
     var onScrollRequested: (ScriptureReference) -> Void
 
     @State private var dragHeight: CGFloat?
+    @State private var dragStartHeight: CGFloat?
     @State private var isDragging = false
-    @State private var gestureStartDetent: ScriptureReaderDetent?
+    @State private var lastReportedHeight: CGFloat?
 
     private var compactHeight: CGFloat {
         ScriptureReaderDetent.compact.height(in: totalHeight)
@@ -67,6 +71,12 @@ struct SlidableScriptureReaderPanel: View {
 
     private var expandedHeight: CGFloat {
         ScriptureReaderDetent.expanded.height(in: totalHeight)
+    }
+
+    /// Caps sheet height so timeline/journey chrome above cannot be pushed off-screen.
+    private var maximumSheetHeight: CGFloat {
+        let available = totalHeight - reservedHeightAboveSheet
+        return min(expandedHeight, max(minimizedHeight, available))
     }
 
     private var minimizedHeight: CGFloat {
@@ -81,29 +91,24 @@ struct SlidableScriptureReaderPanel: View {
         dragHeight ?? restingHeight
     }
 
+    private var isReaderMinimized: Bool {
+        detent == .minimized || displayedHeight < compactHeight * 0.62
+    }
+
     private var panelCornerRadius: CGFloat {
         if isDragging {
-            let progress = (displayedHeight - minimizedHeight) / max(expandedHeight - minimizedHeight, 1)
+            let progress = (displayedHeight - minimizedHeight) / max(maximumSheetHeight - minimizedHeight, 1)
             return 20 * (1 - progress)
         }
-        return detent == .expanded ? 0 : 20
+        return 20
     }
 
-  /// How much of the panel top can initiate a drag (handle + header when compact).
     private var dragCaptureHeight: CGFloat {
-        switch detent {
-        case .minimized:
-            return displayedHeight
-        case .compact:
-            return 80
-        case .expanded:
-            return 40
-        }
+        isReaderMinimized ? 26 : 40
     }
 
-    private let snapSpring = Animation.spring(response: 0.36, dampingFraction: 0.84)
-    private let crossoverRatio: CGFloat = 0.30
-    private let flingVelocityThreshold: CGFloat = 220
+    private let snapSpring = Animation.spring(response: 0.38, dampingFraction: 0.86)
+    private let flingVelocityThreshold: CGFloat = 450
 
     var body: some View {
         VStack(spacing: 0) {
@@ -115,12 +120,13 @@ struct SlidableScriptureReaderPanel: View {
                 journeyCheckpointReference: journeyCheckpointReference,
                 scrollCommand: $scrollCommand,
                 highlightedReference: $highlightedReference,
-                isMinimized: detent == .minimized,
+                isMinimized: isReaderMinimized,
                 onVerseTapped: onVerseTapped,
                 onScrollRequested: onScrollRequested,
                 onHeaderTapped: expandForReading
             )
             .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .scrollDisabled(isDragging)
         }
         .frame(height: displayedHeight, alignment: .top)
         .clipped()
@@ -135,126 +141,124 @@ struct SlidableScriptureReaderPanel: View {
                     .strokeBorder(.white.opacity(0.18), lineWidth: 0.5)
             }
         }
-        .overlay(alignment: .top) {
-            Color.clear
-                .frame(height: dragCaptureHeight)
-                .contentShape(Rectangle())
-                .gesture(sheetDragGesture)
-        }
         .shadow(
             color: .black.opacity(detent == .expanded ? 0.28 : 0.12),
             radius: detent == .expanded ? 18 : 8,
             y: detent == .expanded ? -6 : -2
         )
-        .animation(isDragging ? nil : snapSpring, value: detent)
-        .animation(isDragging ? nil : snapSpring, value: displayedHeight)
-        .onChange(of: detent) { _, _ in
-            dragHeight = nil
-            gestureStartDetent = nil
+        .onChange(of: displayedHeight) { _, height in
+            reportDisplayedHeight(height)
         }
+    }
+
+    private func reportDisplayedHeight(_ height: CGFloat) {
+        if let lastReportedHeight, abs(lastReportedHeight - height) < 1, isDragging {
+            return
+        }
+        lastReportedHeight = height
+        onDisplayedHeightChange?(height)
     }
 
     private var sheetDragHandle: some View {
         VStack(spacing: 0) {
             Capsule()
-                .fill(.secondary.opacity(isDragging ? 0.75 : 0.5))
-                .frame(width: isDragging ? 44 : 36, height: 4)
-                .padding(.top, detent == .minimized ? 6 : 8)
+                .fill(.secondary.opacity(isDragging ? 0.8 : 0.5))
+                .frame(width: isDragging ? 44 : 36, height: 5)
+                .padding(.top, 10)
         }
-        .frame(height: detent == .minimized ? 22 : 28)
+        .frame(height: dragCaptureHeight)
         .frame(maxWidth: .infinity)
         .contentShape(Rectangle())
-        .onTapGesture {
-            toggleDetent()
-        }
+        .highPriorityGesture(sheetDragGesture)
     }
 
     private var sheetDragGesture: some Gesture {
-        DragGesture(minimumDistance: 4)
+        DragGesture(minimumDistance: 6, coordinateSpace: .global)
             .onChanged { value in
-                if gestureStartDetent == nil {
-                    gestureStartDetent = detent
+                if dragStartHeight == nil {
+                    dragStartHeight = restingHeight
                 }
                 isDragging = true
-                let proposed = restingHeight - value.translation.height
-                dragHeight = min(max(proposed, minimizedHeight), expandedHeight)
+
+                let proposed = dragStartHeight! - value.translation.height
+                var transaction = Transaction()
+                transaction.disablesAnimations = true
+                withTransaction(transaction) {
+                    dragHeight = min(max(proposed, minimizedHeight), maximumSheetHeight)
+                }
             }
             .onEnded { value in
-                isDragging = false
-                let current = dragHeight ?? restingHeight
-                let startDetent = gestureStartDetent ?? detent
-                gestureStartDetent = nil
+                let startHeight = dragStartHeight ?? restingHeight
+                let current = dragHeight ?? startHeight
+                dragStartHeight = nil
 
-                let target = resolveSnapTarget(
-                    from: startDetent,
-                    currentHeight: current,
-                    verticalVelocity: value.velocity.height
-                )
-
-                if target != detent {
-                    UIImpactFeedbackGenerator(style: .light).impactOccurred()
+                let isTap = abs(value.translation.height) < 8 && abs(value.velocity.height) < 120
+                if isTap {
+                    finishDrag(at: current, target: nextToggleDetent(from: detent), animateFrom: current)
+                    return
                 }
 
-                withAnimation(snapSpring) {
-                    detent = target
-                }
-                dragHeight = nil
+                let target = resolveSnapTarget(currentHeight: current, velocity: value.velocity.height)
+                finishDrag(at: current, target: target, animateFrom: current)
             }
     }
 
-    private func resolveSnapTarget(
-        from startDetent: ScriptureReaderDetent,
-        currentHeight: CGFloat,
-        verticalVelocity: CGFloat
-    ) -> ScriptureReaderDetent {
-        if verticalVelocity < -flingVelocityThreshold {
-            return startDetent.nextHigher
-        }
-        if verticalVelocity > flingVelocityThreshold {
-            return startDetent.nextLower
+    private func finishDrag(at currentHeight: CGFloat, target: ScriptureReaderDetent, animateFrom releaseHeight: CGFloat) {
+        let targetHeight = target.height(in: totalHeight)
+        let previousDetent = detent
+        isDragging = false
+        detent = target
+
+        if target != previousDetent {
+            UIImpactFeedbackGenerator(style: .light).impactOccurred()
         }
 
-        switch startDetent {
-        case .minimized:
-            let toCompact = minimizedHeight + (compactHeight - minimizedHeight) * crossoverRatio
-            guard currentHeight >= toCompact else { return .minimized }
-            let toExpanded = compactHeight + (expandedHeight - compactHeight) * crossoverRatio
-            return currentHeight >= toExpanded ? .expanded : .compact
+        if abs(releaseHeight - targetHeight) < 1 {
+            dragHeight = nil
+            return
+        }
 
-        case .compact:
-            let toExpanded = compactHeight + (expandedHeight - compactHeight) * crossoverRatio
-            if currentHeight >= toExpanded { return .expanded }
-            let toMinimized = compactHeight - (compactHeight - minimizedHeight) * crossoverRatio
-            if currentHeight <= toMinimized { return .minimized }
-            return .compact
+        dragHeight = releaseHeight
+        withAnimation(snapSpring) {
+            dragHeight = targetHeight
+        }
 
-        case .expanded:
-            let toCompact = expandedHeight - (expandedHeight - compactHeight) * crossoverRatio
-            guard currentHeight <= toCompact else { return .expanded }
-            let toMinimized = compactHeight - (compactHeight - minimizedHeight) * crossoverRatio
-            return currentHeight <= toMinimized ? .minimized : .compact
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.42) {
+            guard !isDragging else { return }
+            dragHeight = nil
         }
     }
 
-    private func toggleDetent() {
-        let target: ScriptureReaderDetent
-        switch detent {
-        case .minimized: target = .compact
-        case .compact: target = .expanded
-        case .expanded: target = .compact
+    private func resolveSnapTarget(currentHeight: CGFloat, velocity: CGFloat) -> ScriptureReaderDetent {
+        if velocity < -flingVelocityThreshold {
+            return nearestDetent(to: currentHeight).nextHigher
         }
-        UIImpactFeedbackGenerator(style: .light).impactOccurred()
-        withAnimation(snapSpring) {
-            detent = target
+        if velocity > flingVelocityThreshold {
+            return nearestDetent(to: currentHeight).nextLower
+        }
+        return nearestDetent(to: currentHeight)
+    }
+
+    private func nearestDetent(to height: CGFloat) -> ScriptureReaderDetent {
+        let candidates: [(ScriptureReaderDetent, CGFloat)] = [
+            (.minimized, minimizedHeight),
+            (.compact, compactHeight),
+            (.expanded, maximumSheetHeight)
+        ]
+        return candidates.min(by: { abs($0.1 - height) < abs($1.1 - height) })!.0
+    }
+
+    private func nextToggleDetent(from detent: ScriptureReaderDetent) -> ScriptureReaderDetent {
+        switch detent {
+        case .minimized: return .compact
+        case .compact: return .expanded
+        case .expanded: return .compact
         }
     }
 
     private func expandForReading() {
-        if detent == .minimized {
-            withAnimation(snapSpring) {
-                detent = .compact
-            }
-        }
+        guard detent == .minimized else { return }
+        finishDrag(at: minimizedHeight, target: .compact, animateFrom: minimizedHeight)
     }
 }
 

@@ -1,0 +1,2886 @@
+{
+  "version": 1,
+  "count": 360,
+  "quotes": [
+    {
+      "id": 1,
+      "book": "John",
+      "chapter": 3,
+      "verse": 16,
+      "citation": "John 3:16",
+      "text": "For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life."
+    },
+    {
+      "id": 2,
+      "book": "Jeremiah",
+      "chapter": 29,
+      "verse": 11,
+      "citation": "Jeremiah 29:11",
+      "text": "For I know the thoughts that I think toward you,” says Yahweh, “thoughts of peace, and not of evil, to give you hope and a future."
+    },
+    {
+      "id": 3,
+      "book": "Philippians",
+      "chapter": 4,
+      "verse": 13,
+      "citation": "Philippians 4:13",
+      "text": "I can do all things through Christ, who strengthens me."
+    },
+    {
+      "id": 4,
+      "book": "Romans",
+      "chapter": 8,
+      "verse": 28,
+      "citation": "Romans 8:28",
+      "text": "We know that all things work together for good for those who love God, to those who are called according to his purpose."
+    },
+    {
+      "id": 5,
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 5,
+      "citation": "Proverbs 3:5",
+      "text": "Trust in Yahweh with all your heart, and don’t lean on your own understanding."
+    },
+    {
+      "id": 6,
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 6,
+      "citation": "Proverbs 3:6",
+      "text": "In all your ways acknowledge him, and he will make your paths straight."
+    },
+    {
+      "id": 7,
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 10,
+      "citation": "Isaiah 41:10",
+      "text": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness."
+    },
+    {
+      "id": 8,
+      "book": "Psalm",
+      "chapter": 23,
+      "verse": 1,
+      "citation": "Psalm 23:1",
+      "text": "Yahweh is my shepherd: I shall lack nothing."
+    },
+    {
+      "id": 9,
+      "book": "Psalm",
+      "chapter": 23,
+      "verse": 4,
+      "citation": "Psalm 23:4",
+      "text": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me. Your rod and your staff, they comfort me."
+    },
+    {
+      "id": 10,
+      "book": "Matthew",
+      "chapter": 11,
+      "verse": 28,
+      "citation": "Matthew 11:28",
+      "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest."
+    },
+    {
+      "id": 11,
+      "book": "Matthew",
+      "chapter": 6,
+      "verse": 33,
+      "citation": "Matthew 6:33",
+      "text": "But seek first God’s Kingdom, and his righteousness; and all these things will be given to you as well."
+    },
+    {
+      "id": 12,
+      "book": "Joshua",
+      "chapter": 1,
+      "verse": 9,
+      "citation": "Joshua 1:9",
+      "text": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for Yahweh your God is with you wherever you go.”"
+    },
+    {
+      "id": 13,
+      "book": "2 Timothy",
+      "chapter": 1,
+      "verse": 7,
+      "citation": "2 Timothy 1:7",
+      "text": "For God didn’t give us a spirit of fear, but of power, love, and self-control."
+    },
+    {
+      "id": 14,
+      "book": "1 Corinthians",
+      "chapter": 13,
+      "verse": 4,
+      "citation": "1 Corinthians 13:4",
+      "text": "Love is patient and is kind; love doesn’t envy. Love doesn’t brag, is not proud,"
+    },
+    {
+      "id": 15,
+      "book": "1 Corinthians",
+      "chapter": 13,
+      "verse": 13,
+      "citation": "1 Corinthians 13:13",
+      "text": "But now faith, hope, and love remain—these three. The greatest of these is love."
+    },
+    {
+      "id": 16,
+      "book": "Galatians",
+      "chapter": 5,
+      "verse": 22,
+      "citation": "Galatians 5:22",
+      "text": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith,"
+    },
+    {
+      "id": 17,
+      "book": "Ephesians",
+      "chapter": 2,
+      "verse": 8,
+      "citation": "Ephesians 2:8",
+      "text": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God,"
+    },
+    {
+      "id": 18,
+      "book": "Ephesians",
+      "chapter": 2,
+      "verse": 9,
+      "citation": "Ephesians 2:9",
+      "text": "not of works, that no one would boast."
+    },
+    {
+      "id": 19,
+      "book": "Romans",
+      "chapter": 12,
+      "verse": 2,
+      "citation": "Romans 12:2",
+      "text": "Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God."
+    },
+    {
+      "id": 20,
+      "book": "Hebrews",
+      "chapter": 11,
+      "verse": 1,
+      "citation": "Hebrews 11:1",
+      "text": "Now faith is assurance of things hoped for, proof of things not seen."
+    },
+    {
+      "id": 21,
+      "book": "James",
+      "chapter": 1,
+      "verse": 5,
+      "citation": "James 1:5",
+      "text": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach; and it will be given to him."
+    },
+    {
+      "id": 22,
+      "book": "1 Peter",
+      "chapter": 5,
+      "verse": 7,
+      "citation": "1 Peter 5:7",
+      "text": "casting all your worries on him, because he cares for you."
+    },
+    {
+      "id": 23,
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 31,
+      "citation": "Isaiah 40:31",
+      "text": "But those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint."
+    },
+    {
+      "id": 24,
+      "book": "Micah",
+      "chapter": 6,
+      "verse": 8,
+      "citation": "Micah 6:8",
+      "text": "He has shown you, O man, what is good. What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?"
+    },
+    {
+      "id": 25,
+      "book": "John",
+      "chapter": 14,
+      "verse": 6,
+      "citation": "John 14:6",
+      "text": "Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me."
+    },
+    {
+      "id": 26,
+      "book": "John",
+      "chapter": 8,
+      "verse": 12,
+      "citation": "John 8:12",
+      "text": "Again, therefore, Jesus spoke to them, saying, “I am the light of the world.Isaiah 60:1 He who follows me will not walk in the darkness, but will have the light of life.”"
+    },
+    {
+      "id": 27,
+      "book": "Romans",
+      "chapter": 5,
+      "verse": 8,
+      "citation": "Romans 5:8",
+      "text": "But God commends his own love toward us, in that while we were yet sinners, Christ died for us."
+    },
+    {
+      "id": 28,
+      "book": "2 Corinthians",
+      "chapter": 5,
+      "verse": 17,
+      "citation": "2 Corinthians 5:17",
+      "text": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new."
+    },
+    {
+      "id": 29,
+      "book": "Psalm",
+      "chapter": 46,
+      "verse": 10,
+      "citation": "Psalm 46:10",
+      "text": "“Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.”"
+    },
+    {
+      "id": 30,
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 105,
+      "citation": "Psalm 119:105",
+      "text": "Your word is a lamp to my feet, and a light for my path."
+    },
+    {
+      "id": 31,
+      "book": "Psalm",
+      "chapter": 27,
+      "verse": 1,
+      "citation": "Psalm 27:1",
+      "text": "Yahweh is my light and my salvation. Whom shall I fear? Yahweh is the strength of my life. Of whom shall I be afraid?"
+    },
+    {
+      "id": 32,
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 4,
+      "citation": "Psalm 37:4",
+      "text": "Also delight yourself in Yahweh, and he will give you the desires of your heart."
+    },
+    {
+      "id": 33,
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 3,
+      "citation": "Proverbs 16:3",
+      "text": "Commit your deeds to Yahweh, and your plans shall succeed."
+    },
+    {
+      "id": 34,
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 10,
+      "citation": "Proverbs 18:10",
+      "text": "Yahweh’s name is a strong tower: the righteous run to him, and are safe."
+    },
+    {
+      "id": 35,
+      "book": "Matthew",
+      "chapter": 5,
+      "verse": 9,
+      "citation": "Matthew 5:9",
+      "text": "Blessed are the peacemakers, for they shall be called children of God."
+    },
+    {
+      "id": 36,
+      "book": "Matthew",
+      "chapter": 5,
+      "verse": 14,
+      "citation": "Matthew 5:14",
+      "text": "You are the light of the world. A city located on a hill can’t be hidden."
+    },
+    {
+      "id": 37,
+      "book": "Matthew",
+      "chapter": 22,
+      "verse": 37,
+      "citation": "Matthew 22:37",
+      "text": "Jesus said to him, “‘You shall love the Lord your God with all your heart, with all your soul, and with all your mind.’Deuteronomy 6:5"
+    },
+    {
+      "id": 38,
+      "book": "Luke",
+      "chapter": 6,
+      "verse": 31,
+      "citation": "Luke 6:31",
+      "text": "“As you would like people to do to you, do exactly so to them."
+    },
+    {
+      "id": 39,
+      "book": "Acts",
+      "chapter": 1,
+      "verse": 8,
+      "citation": "Acts 1:8",
+      "text": "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”"
+    },
+    {
+      "id": 40,
+      "book": "Romans",
+      "chapter": 15,
+      "verse": 13,
+      "citation": "Romans 15:13",
+      "text": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope, in the power of the Holy Spirit."
+    },
+    {
+      "id": 41,
+      "book": "Philippians",
+      "chapter": 4,
+      "verse": 6,
+      "citation": "Philippians 4:6",
+      "text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God."
+    },
+    {
+      "id": 42,
+      "book": "Philippians",
+      "chapter": 4,
+      "verse": 7,
+      "citation": "Philippians 4:7",
+      "text": "And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus."
+    },
+    {
+      "id": 43,
+      "book": "Colossians",
+      "chapter": 3,
+      "verse": 23,
+      "citation": "Colossians 3:23",
+      "text": "And whatever you do, work heartily, as for the Lord, and not for men,"
+    },
+    {
+      "id": 44,
+      "book": "1 John",
+      "chapter": 4,
+      "verse": 19,
+      "citation": "1 John 4:19",
+      "text": "We love him, because he first loved us."
+    },
+    {
+      "id": 45,
+      "book": "Revelation",
+      "chapter": 21,
+      "verse": 4,
+      "citation": "Revelation 21:4",
+      "text": "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away.”"
+    },
+    {
+      "id": 46,
+      "book": "Psalm",
+      "chapter": 1,
+      "verse": 4,
+      "citation": "Psalm 1:4",
+      "text": "The wicked are not so, but are like the chaff which the wind drives away."
+    },
+    {
+      "id": 47,
+      "book": "Psalm",
+      "chapter": 2,
+      "verse": 7,
+      "citation": "Psalm 2:7",
+      "text": "I will tell of the decree. Yahweh said to me, “You are my son. Today I have become your father."
+    },
+    {
+      "id": 48,
+      "book": "Psalm",
+      "chapter": 3,
+      "verse": 5,
+      "citation": "Psalm 3:5",
+      "text": "I laid myself down and slept. I awakened; for Yahweh sustains me."
+    },
+    {
+      "id": 49,
+      "book": "Psalm",
+      "chapter": 4,
+      "verse": 5,
+      "citation": "Psalm 4:5",
+      "text": "Offer the sacrifices of righteousness. Put your trust in Yahweh."
+    },
+    {
+      "id": 50,
+      "book": "Psalm",
+      "chapter": 5,
+      "verse": 7,
+      "citation": "Psalm 5:7",
+      "text": "But as for me, in the abundance of your loving kindness I will come into your house. I will bow toward your holy temple in reverence of you."
+    },
+    {
+      "id": 51,
+      "book": "Psalm",
+      "chapter": 6,
+      "verse": 6,
+      "citation": "Psalm 6:6",
+      "text": "I am weary with my groaning. Every night I flood my bed. I drench my couch with my tears."
+    },
+    {
+      "id": 52,
+      "book": "Psalm",
+      "chapter": 7,
+      "verse": 9,
+      "citation": "Psalm 7:9",
+      "text": "Oh let the wickedness of the wicked come to an end, but establish the righteous; their minds and hearts are searched by the righteous God."
+    },
+    {
+      "id": 53,
+      "book": "Psalm",
+      "chapter": 8,
+      "verse": 5,
+      "citation": "Psalm 8:5",
+      "text": "For you have made him a little lower than the angels, and crowned him with glory and honor."
+    },
+    {
+      "id": 54,
+      "book": "Psalm",
+      "chapter": 9,
+      "verse": 11,
+      "citation": "Psalm 9:11",
+      "text": "Sing praises to Yahweh, who dwells in Zion, and declare among the people what he has done."
+    },
+    {
+      "id": 55,
+      "book": "Psalm",
+      "chapter": 10,
+      "verse": 10,
+      "citation": "Psalm 10:10",
+      "text": "The helpless are crushed. They collapse. They fall under his strength."
+    },
+    {
+      "id": 56,
+      "book": "Psalm",
+      "chapter": 11,
+      "verse": 4,
+      "citation": "Psalm 11:4",
+      "text": "Yahweh is in his holy temple. Yahweh is on his throne in heaven. His eyes observe. His eyes examine the children of men."
+    },
+    {
+      "id": 57,
+      "book": "Psalm",
+      "chapter": 12,
+      "verse": 5,
+      "citation": "Psalm 12:5",
+      "text": "“Because of the oppression of the weak and because of the groaning of the needy, I will now arise,” says Yahweh; “I will set him in safety from those who malign him.”"
+    },
+    {
+      "id": 58,
+      "book": "Psalm",
+      "chapter": 13,
+      "verse": 4,
+      "citation": "Psalm 13:4",
+      "text": "Lest my enemy say, “I have prevailed against him”; Lest my adversaries rejoice when I fall."
+    },
+    {
+      "id": 59,
+      "book": "Psalm",
+      "chapter": 14,
+      "verse": 4,
+      "citation": "Psalm 14:4",
+      "text": "Have all the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on Yahweh?"
+    },
+    {
+      "id": 60,
+      "book": "Psalm",
+      "chapter": 15,
+      "verse": 3,
+      "citation": "Psalm 15:3",
+      "text": "He who doesn’t slander with his tongue, nor does evil to his friend, nor casts slurs against his fellow man;"
+    },
+    {
+      "id": 61,
+      "book": "Psalm",
+      "chapter": 16,
+      "verse": 6,
+      "citation": "Psalm 16:6",
+      "text": "The lines have fallen to me in pleasant places. Yes, I have a good inheritance."
+    },
+    {
+      "id": 62,
+      "book": "Psalm",
+      "chapter": 17,
+      "verse": 8,
+      "citation": "Psalm 17:8",
+      "text": "Keep me as the apple of your eye. Hide me under the shadow of your wings,"
+    },
+    {
+      "id": 63,
+      "book": "Psalm",
+      "chapter": 18,
+      "verse": 26,
+      "citation": "Psalm 18:26",
+      "text": "With the pure, you will show yourself pure. With the crooked you will show yourself shrewd."
+    },
+    {
+      "id": 64,
+      "book": "Psalm",
+      "chapter": 19,
+      "verse": 8,
+      "citation": "Psalm 19:8",
+      "text": "Yahweh’s precepts are right, rejoicing the heart. Yahweh’s commandment is pure, enlightening the eyes."
+    },
+    {
+      "id": 65,
+      "book": "Psalm",
+      "chapter": 20,
+      "verse": 5,
+      "citation": "Psalm 20:5",
+      "text": "We will triumph in your salvation. In the name of our God, we will set up our banners. May Yahweh grant all your requests."
+    },
+    {
+      "id": 66,
+      "book": "Psalm",
+      "chapter": 21,
+      "verse": 7,
+      "citation": "Psalm 21:7",
+      "text": "For the king trusts in Yahweh. Through the loving kindness of the Most High, he shall not be moved."
+    },
+    {
+      "id": 67,
+      "book": "Psalm",
+      "chapter": 22,
+      "verse": 16,
+      "citation": "Psalm 22:16",
+      "text": "For dogs have surrounded me. A company of evildoers have enclosed me. They have pierced my hands and feet."
+    },
+    {
+      "id": 68,
+      "book": "Psalm",
+      "chapter": 24,
+      "verse": 6,
+      "citation": "Psalm 24:6",
+      "text": "This is the generation of those who seek Him, who seek your face—even Jacob. Selah."
+    },
+    {
+      "id": 69,
+      "book": "Psalm",
+      "chapter": 25,
+      "verse": 12,
+      "citation": "Psalm 25:12",
+      "text": "What man is he who fears Yahweh? He shall instruct him in the way that he shall choose."
+    },
+    {
+      "id": 70,
+      "book": "Psalm",
+      "chapter": 26,
+      "verse": 7,
+      "citation": "Psalm 26:7",
+      "text": "that I may make the voice of thanksgiving to be heard, and tell of all your wondrous deeds."
+    },
+    {
+      "id": 71,
+      "book": "Psalm",
+      "chapter": 27,
+      "verse": 8,
+      "citation": "Psalm 27:8",
+      "text": "When you said, “Seek my face,” my heart said to you, “I will seek your face, Yahweh.”"
+    },
+    {
+      "id": 72,
+      "book": "Psalm",
+      "chapter": 28,
+      "verse": 5,
+      "citation": "Psalm 28:5",
+      "text": "Because they don’t respect the works of Yahweh, nor the operation of his hands, he will break them down and not build them up."
+    },
+    {
+      "id": 73,
+      "book": "Psalm",
+      "chapter": 29,
+      "verse": 6,
+      "citation": "Psalm 29:6",
+      "text": "He makes them also to skip like a calf; Lebanon and Sirion like a young, wild ox."
+    },
+    {
+      "id": 74,
+      "book": "Psalm",
+      "chapter": 30,
+      "verse": 7,
+      "citation": "Psalm 30:7",
+      "text": "You, Yahweh, when you favored me, made my mountain stand strong; but when you hid your face, I was troubled."
+    },
+    {
+      "id": 75,
+      "book": "Psalm",
+      "chapter": 31,
+      "verse": 13,
+      "citation": "Psalm 31:13",
+      "text": "For I have heard the slander of many, terror on every side, while they conspire together against me, they plot to take away my life."
+    },
+    {
+      "id": 76,
+      "book": "Psalm",
+      "chapter": 32,
+      "verse": 6,
+      "citation": "Psalm 32:6",
+      "text": "For this, let everyone who is godly pray to you in a time when you may be found. Surely when the great waters overflow, they shall not reach to him."
+    },
+    {
+      "id": 77,
+      "book": "Psalm",
+      "chapter": 33,
+      "verse": 12,
+      "citation": "Psalm 33:12",
+      "text": "Blessed is the nation whose God is Yahweh, the people whom he has chosen for his own inheritance."
+    },
+    {
+      "id": 78,
+      "book": "Psalm",
+      "chapter": 34,
+      "verse": 12,
+      "citation": "Psalm 34:12",
+      "text": "Who is someone who desires life, and loves many days, that he may see good?"
+    },
+    {
+      "id": 79,
+      "book": "Psalm",
+      "chapter": 35,
+      "verse": 15,
+      "citation": "Psalm 35:15",
+      "text": "But in my adversity, they rejoiced, and gathered themselves together. The attackers gathered themselves together against me, and I didn’t know it. They tore at me, and didn’t cease."
+    },
+    {
+      "id": 80,
+      "book": "Psalm",
+      "chapter": 36,
+      "verse": 7,
+      "citation": "Psalm 36:7",
+      "text": "How precious is your loving kindness, God! The children of men take refuge under the shadow of your wings."
+    },
+    {
+      "id": 81,
+      "book": "Psalm",
+      "chapter": 37,
+      "verse": 21,
+      "citation": "Psalm 37:21",
+      "text": "The wicked borrow, and don’t pay back, but the righteous give generously."
+    },
+    {
+      "id": 82,
+      "book": "Psalm",
+      "chapter": 38,
+      "verse": 12,
+      "citation": "Psalm 38:12",
+      "text": "They also who seek after my life lay snares. Those who seek my hurt speak mischievous things, and meditate deceits all day long."
+    },
+    {
+      "id": 83,
+      "book": "Psalm",
+      "chapter": 39,
+      "verse": 7,
+      "citation": "Psalm 39:7",
+      "text": "Now, Lord, what do I wait for? My hope is in you."
+    },
+    {
+      "id": 84,
+      "book": "Psalm",
+      "chapter": 40,
+      "verse": 9,
+      "citation": "Psalm 40:9",
+      "text": "I have proclaimed glad news of righteousness in the great assembly. Behold, I will not seal my lips, Yahweh, you know."
+    },
+    {
+      "id": 85,
+      "book": "Psalm",
+      "chapter": 41,
+      "verse": 7,
+      "citation": "Psalm 41:7",
+      "text": "All who hate me whisper together against me. They imagine the worst for me."
+    },
+    {
+      "id": 86,
+      "book": "Psalm",
+      "chapter": 42,
+      "verse": 6,
+      "citation": "Psalm 42:6",
+      "text": "My God, my soul is in despair within me. Therefore I remember you from the land of the Jordan, the heights of Hermon, from the hill Mizar."
+    },
+    {
+      "id": 87,
+      "book": "Psalm",
+      "chapter": 43,
+      "verse": 3,
+      "citation": "Psalm 43:3",
+      "text": "Oh, send out your light and your truth. Let them lead me. Let them bring me to your holy hill, To your tents."
+    },
+    {
+      "id": 88,
+      "book": "Psalm",
+      "chapter": 44,
+      "verse": 14,
+      "citation": "Psalm 44:14",
+      "text": "You make us a byword among the nations, a shaking of the head among the peoples."
+    },
+    {
+      "id": 89,
+      "book": "Psalm",
+      "chapter": 45,
+      "verse": 9,
+      "citation": "Psalm 45:9",
+      "text": "Kings’ daughters are among your honorable women. At your right hand the queen stands in gold of Ophir."
+    },
+    {
+      "id": 90,
+      "book": "Psalm",
+      "chapter": 46,
+      "verse": 6,
+      "citation": "Psalm 46:6",
+      "text": "The nations raged. The kingdoms were moved. He lifted his voice, and the earth melted."
+    },
+    {
+      "id": 91,
+      "book": "Psalm",
+      "chapter": 47,
+      "verse": 5,
+      "citation": "Psalm 47:5",
+      "text": "God has gone up with a shout, Yahweh with the sound of a trumpet."
+    },
+    {
+      "id": 92,
+      "book": "Psalm",
+      "chapter": 48,
+      "verse": 8,
+      "citation": "Psalm 48:8",
+      "text": "As we have heard, so we have seen, in the city of Yahweh of Armies, in the city of our God. God will establish it forever. Selah."
+    },
+    {
+      "id": 93,
+      "book": "Psalm",
+      "chapter": 49,
+      "verse": 11,
+      "citation": "Psalm 49:11",
+      "text": "Their inward thought is that their houses will endure forever, and their dwelling places to all generations. They name their lands after themselves."
+    },
+    {
+      "id": 94,
+      "book": "Psalm",
+      "chapter": 50,
+      "verse": 12,
+      "citation": "Psalm 50:12",
+      "text": "If I were hungry, I would not tell you, for the world is mine, and all that is in it."
+    },
+    {
+      "id": 95,
+      "book": "Psalm",
+      "chapter": 51,
+      "verse": 10,
+      "citation": "Psalm 51:10",
+      "text": "Create in me a clean heart, O God. Renew a right spirit within me."
+    },
+    {
+      "id": 96,
+      "book": "Psalm",
+      "chapter": 52,
+      "verse": 5,
+      "citation": "Psalm 52:5",
+      "text": "God will likewise destroy you forever. He will take you up, and pluck you out of your tent, and root you out of the land of the living. Selah."
+    },
+    {
+      "id": 97,
+      "book": "Psalm",
+      "chapter": 53,
+      "verse": 4,
+      "citation": "Psalm 53:4",
+      "text": "Have the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on God?"
+    },
+    {
+      "id": 98,
+      "book": "Psalm",
+      "chapter": 54,
+      "verse": 4,
+      "citation": "Psalm 54:4",
+      "text": "Behold, God is my helper. The Lord is the one who sustains my soul."
+    },
+    {
+      "id": 99,
+      "book": "Psalm",
+      "chapter": 55,
+      "verse": 12,
+      "citation": "Psalm 55:12",
+      "text": "For it was not an enemy who insulted me, then I could have endured it. Neither was it he who hated me who raised himself up against me, then I would have hidden myself from him."
+    },
+    {
+      "id": 100,
+      "book": "Psalm",
+      "chapter": 56,
+      "verse": 7,
+      "citation": "Psalm 56:7",
+      "text": "Shall they escape by iniquity? In anger cast down the peoples, God."
+    },
+    {
+      "id": 101,
+      "book": "Psalm",
+      "chapter": 57,
+      "verse": 6,
+      "citation": "Psalm 57:6",
+      "text": "They have prepared a net for my steps. My soul is bowed down. They dig a pit before me. They fall into the middle of it themselves. Selah."
+    },
+    {
+      "id": 102,
+      "book": "Psalm",
+      "chapter": 58,
+      "verse": 6,
+      "citation": "Psalm 58:6",
+      "text": "Break their teeth, God, in their mouth. Break out the great teeth of the young lions, Yahweh."
+    },
+    {
+      "id": 103,
+      "book": "Psalm",
+      "chapter": 59,
+      "verse": 9,
+      "citation": "Psalm 59:9",
+      "text": "Oh, my Strength, I watch for you, for God is my high tower."
+    },
+    {
+      "id": 104,
+      "book": "Psalm",
+      "chapter": 60,
+      "verse": 7,
+      "citation": "Psalm 60:7",
+      "text": "Gilead is mine, and Manasseh is mine. Ephraim also is the defense of my head. Judah is my scepter."
+    },
+    {
+      "id": 105,
+      "book": "Psalm",
+      "chapter": 61,
+      "verse": 5,
+      "citation": "Psalm 61:5",
+      "text": "For you, God, have heard my vows. You have given me the heritage of those who fear your name."
+    },
+    {
+      "id": 106,
+      "book": "Psalm",
+      "chapter": 62,
+      "verse": 7,
+      "citation": "Psalm 62:7",
+      "text": "With God is my salvation and my honor. The rock of my strength, and my refuge, is in God."
+    },
+    {
+      "id": 107,
+      "book": "Psalm",
+      "chapter": 63,
+      "verse": 6,
+      "citation": "Psalm 63:6",
+      "text": "when I remember you on my bed, and think about you in the night watches."
+    },
+    {
+      "id": 108,
+      "book": "Psalm",
+      "chapter": 64,
+      "verse": 6,
+      "citation": "Psalm 64:6",
+      "text": "They plot injustice, saying, “We have made a perfect plan!” Surely man’s mind and heart are cunning."
+    },
+    {
+      "id": 109,
+      "book": "Psalm",
+      "chapter": 65,
+      "verse": 7,
+      "citation": "Psalm 65:7",
+      "text": "who stills the roaring of the seas, the roaring of their waves, and the turmoil of the nations."
+    },
+    {
+      "id": 110,
+      "book": "Psalm",
+      "chapter": 66,
+      "verse": 11,
+      "citation": "Psalm 66:11",
+      "text": "You brought us into prison. You laid a burden on our backs."
+    },
+    {
+      "id": 111,
+      "book": "Psalm",
+      "chapter": 67,
+      "verse": 4,
+      "citation": "Psalm 67:4",
+      "text": "Oh let the nations be glad and sing for joy, for you will judge the peoples with equity, and govern the nations on earth. Selah."
+    },
+    {
+      "id": 112,
+      "book": "Psalm",
+      "chapter": 68,
+      "verse": 18,
+      "citation": "Psalm 68:18",
+      "text": "You have ascended on high. You have led away captives. You have received gifts among men, yes, among the rebellious also, that Yah God might dwell there."
+    },
+    {
+      "id": 113,
+      "book": "Psalm",
+      "chapter": 69,
+      "verse": 19,
+      "citation": "Psalm 69:19",
+      "text": "You know my reproach, my shame, and my dishonor. My adversaries are all before you."
+    },
+    {
+      "id": 114,
+      "book": "Psalm",
+      "chapter": 70,
+      "verse": 3,
+      "citation": "Psalm 70:3",
+      "text": "Let them be turned because of their shame Who say, “Aha! Aha!”"
+    },
+    {
+      "id": 115,
+      "book": "Psalm",
+      "chapter": 71,
+      "verse": 13,
+      "citation": "Psalm 71:13",
+      "text": "Let my accusers be disappointed and consumed. Let them be covered with disgrace and scorn who want to harm me."
+    },
+    {
+      "id": 116,
+      "book": "Psalm",
+      "chapter": 72,
+      "verse": 11,
+      "citation": "Psalm 72:11",
+      "text": "Yes, all kings shall fall down before him. All nations shall serve him."
+    },
+    {
+      "id": 117,
+      "book": "Psalm",
+      "chapter": 73,
+      "verse": 15,
+      "citation": "Psalm 73:15",
+      "text": "If I had said, “I will speak thus”; behold, I would have betrayed the generation of your children."
+    },
+    {
+      "id": 118,
+      "book": "Psalm",
+      "chapter": 74,
+      "verse": 12,
+      "citation": "Psalm 74:12",
+      "text": "Yet God is my King of old, working salvation throughout the earth."
+    },
+    {
+      "id": 119,
+      "book": "Psalm",
+      "chapter": 75,
+      "verse": 6,
+      "citation": "Psalm 75:6",
+      "text": "For neither from the east, nor from the west, nor yet from the south, comes exaltation."
+    },
+    {
+      "id": 120,
+      "book": "Psalm",
+      "chapter": 76,
+      "verse": 7,
+      "citation": "Psalm 76:7",
+      "text": "You, even you, are to be feared. Who can stand in your sight when you are angry?"
+    },
+    {
+      "id": 121,
+      "book": "Psalm",
+      "chapter": 77,
+      "verse": 11,
+      "citation": "Psalm 77:11",
+      "text": "I will remember Yah’s deeds; for I will remember your wonders of old."
+    },
+    {
+      "id": 122,
+      "book": "Psalm",
+      "chapter": 78,
+      "verse": 37,
+      "citation": "Psalm 78:37",
+      "text": "For their heart was not right with him, neither were they faithful in his covenant."
+    },
+    {
+      "id": 123,
+      "book": "Psalm",
+      "chapter": 79,
+      "verse": 7,
+      "citation": "Psalm 79:7",
+      "text": "For they have devoured Jacob, and destroyed his homeland."
+    },
+    {
+      "id": 124,
+      "book": "Psalm",
+      "chapter": 80,
+      "verse": 10,
+      "citation": "Psalm 80:10",
+      "text": "The mountains were covered with its shadow. Its boughs were like God’s cedars."
+    },
+    {
+      "id": 125,
+      "book": "Psalm",
+      "chapter": 81,
+      "verse": 9,
+      "citation": "Psalm 81:9",
+      "text": "There shall be no strange god in you, neither shall you worship any foreign god."
+    },
+    {
+      "id": 126,
+      "book": "Psalm",
+      "chapter": 82,
+      "verse": 5,
+      "citation": "Psalm 82:5",
+      "text": "They don’t know, neither do they understand. They walk back and forth in darkness. All the foundations of the earth are shaken."
+    },
+    {
+      "id": 127,
+      "book": "Psalm",
+      "chapter": 83,
+      "verse": 10,
+      "citation": "Psalm 83:10",
+      "text": "who perished at Endor, who became as dung for the earth."
+    },
+    {
+      "id": 128,
+      "book": "Psalm",
+      "chapter": 84,
+      "verse": 7,
+      "citation": "Psalm 84:7",
+      "text": "They go from strength to strength. Everyone of them appears before God in Zion."
+    },
+    {
+      "id": 129,
+      "book": "Psalm",
+      "chapter": 85,
+      "verse": 7,
+      "citation": "Psalm 85:7",
+      "text": "Show us your loving kindness, Yahweh. Grant us your salvation."
+    },
+    {
+      "id": 130,
+      "book": "Psalm",
+      "chapter": 86,
+      "verse": 9,
+      "citation": "Psalm 86:9",
+      "text": "All nations you have made will come and worship before you, Lord. They shall glorify your name."
+    },
+    {
+      "id": 131,
+      "book": "Psalm",
+      "chapter": 87,
+      "verse": 4,
+      "citation": "Psalm 87:4",
+      "text": "I will record Rahab and Babylon among those who acknowledge me. Behold, Philistia, Tyre, and also Ethiopia: “This one was born there.”"
+    },
+    {
+      "id": 132,
+      "book": "Psalm",
+      "chapter": 88,
+      "verse": 10,
+      "citation": "Psalm 88:10",
+      "text": "Do you show wonders to the dead? Do the departed spirits rise up and praise you? Selah."
+    },
+    {
+      "id": 133,
+      "book": "Psalm",
+      "chapter": 89,
+      "verse": 27,
+      "citation": "Psalm 89:27",
+      "text": "I will also appoint him my firstborn, the highest of the kings of the earth."
+    },
+    {
+      "id": 134,
+      "book": "Psalm",
+      "chapter": 90,
+      "verse": 9,
+      "citation": "Psalm 90:9",
+      "text": "For all our days have passed away in your wrath. We bring our years to an end as a sigh."
+    },
+    {
+      "id": 135,
+      "book": "Psalm",
+      "chapter": 91,
+      "verse": 9,
+      "citation": "Psalm 91:9",
+      "text": "Because you have made Yahweh your refuge, and the Most High your dwelling place,"
+    },
+    {
+      "id": 136,
+      "book": "Psalm",
+      "chapter": 92,
+      "verse": 8,
+      "citation": "Psalm 92:8",
+      "text": "But you, Yahweh, are on high forever more."
+    },
+    {
+      "id": 137,
+      "book": "Psalm",
+      "chapter": 93,
+      "verse": 3,
+      "citation": "Psalm 93:3",
+      "text": "The floods have lifted up, Yahweh, the floods have lifted up their voice. The floods lift up their waves."
+    },
+    {
+      "id": 138,
+      "book": "Psalm",
+      "chapter": 94,
+      "verse": 12,
+      "citation": "Psalm 94:12",
+      "text": "Blessed is the man whom you discipline, Yah, and teach out of your law;"
+    },
+    {
+      "id": 139,
+      "book": "Psalm",
+      "chapter": 95,
+      "verse": 6,
+      "citation": "Psalm 95:6",
+      "text": "Oh come, let’s worship and bow down. Let’s kneel before Yahweh, our Maker,"
+    },
+    {
+      "id": 140,
+      "book": "Psalm",
+      "chapter": 96,
+      "verse": 7,
+      "citation": "Psalm 96:7",
+      "text": "Ascribe to Yahweh, you families of nations, ascribe to Yahweh glory and strength."
+    },
+    {
+      "id": 141,
+      "book": "Psalm",
+      "chapter": 97,
+      "verse": 7,
+      "citation": "Psalm 97:7",
+      "text": "Let all them be shamed who serve engraved images, who boast in their idols. Worship him, all you gods!"
+    },
+    {
+      "id": 142,
+      "book": "Psalm",
+      "chapter": 98,
+      "verse": 5,
+      "citation": "Psalm 98:5",
+      "text": "Sing praises to Yahweh with the harp, with the harp and the voice of melody."
+    },
+    {
+      "id": 143,
+      "book": "Psalm",
+      "chapter": 99,
+      "verse": 5,
+      "citation": "Psalm 99:5",
+      "text": "Exalt Yahweh our God. Worship at his footstool. He is Holy!"
+    },
+    {
+      "id": 144,
+      "book": "Psalm",
+      "chapter": 100,
+      "verse": 3,
+      "citation": "Psalm 100:3",
+      "text": "Know that Yahweh, he is God. It is he who has made us, and we are his. We are his people, and the sheep of his pasture."
+    },
+    {
+      "id": 145,
+      "book": "Psalm",
+      "chapter": 101,
+      "verse": 5,
+      "citation": "Psalm 101:5",
+      "text": "I will silence whoever secretly slanders his neighbor. I won’t tolerate one who is haughty and conceited."
+    },
+    {
+      "id": 146,
+      "book": "Psalm",
+      "chapter": 102,
+      "verse": 15,
+      "citation": "Psalm 102:15",
+      "text": "So the nations will fear Yahweh’s name; all the kings of the earth your glory."
+    },
+    {
+      "id": 147,
+      "book": "Psalm",
+      "chapter": 103,
+      "verse": 12,
+      "citation": "Psalm 103:12",
+      "text": "As far as the east is from the west, so far has he removed our transgressions from us."
+    },
+    {
+      "id": 148,
+      "book": "Psalm",
+      "chapter": 104,
+      "verse": 18,
+      "citation": "Psalm 104:18",
+      "text": "The high mountains are for the wild goats. The rocks are a refuge for the rock badgers."
+    },
+    {
+      "id": 149,
+      "book": "Psalm",
+      "chapter": 105,
+      "verse": 23,
+      "citation": "Psalm 105:23",
+      "text": "Israel also came into Egypt. Jacob lived in the land of Ham."
+    },
+    {
+      "id": 150,
+      "book": "Psalm",
+      "chapter": 106,
+      "verse": 25,
+      "citation": "Psalm 106:25",
+      "text": "but murmured in their tents, and didn’t listen to Yahweh’s voice."
+    },
+    {
+      "id": 151,
+      "book": "Psalm",
+      "chapter": 107,
+      "verse": 22,
+      "citation": "Psalm 107:22",
+      "text": "Let them offer the sacrifices of thanksgiving, and declare his deeds with singing."
+    },
+    {
+      "id": 152,
+      "book": "Psalm",
+      "chapter": 108,
+      "verse": 7,
+      "citation": "Psalm 108:7",
+      "text": "God has spoken from his sanctuary: “In triumph, I will divide Shechem, and measure out the valley of Succoth."
+    },
+    {
+      "id": 153,
+      "book": "Psalm",
+      "chapter": 109,
+      "verse": 16,
+      "citation": "Psalm 109:16",
+      "text": "because he didn’t remember to show kindness, but persecuted the poor and needy man, the broken in heart, to kill them."
+    },
+    {
+      "id": 154,
+      "book": "Psalm",
+      "chapter": 110,
+      "verse": 4,
+      "citation": "Psalm 110:4",
+      "text": "Yahweh has sworn, and will not change his mind: “You are a priest forever in the order of Melchizedek.”"
+    },
+    {
+      "id": 155,
+      "book": "Psalm",
+      "chapter": 111,
+      "verse": 6,
+      "citation": "Psalm 111:6",
+      "text": "He has shown his people the power of his works, in giving them the heritage of the nations."
+    },
+    {
+      "id": 156,
+      "book": "Psalm",
+      "chapter": 112,
+      "verse": 6,
+      "citation": "Psalm 112:6",
+      "text": "For he will never be shaken. The righteous will be remembered forever."
+    },
+    {
+      "id": 157,
+      "book": "Psalm",
+      "chapter": 113,
+      "verse": 5,
+      "citation": "Psalm 113:5",
+      "text": "Who is like Yahweh, our God, who has his seat on high,"
+    },
+    {
+      "id": 158,
+      "book": "Psalm",
+      "chapter": 114,
+      "verse": 5,
+      "citation": "Psalm 114:5",
+      "text": "What was it, you sea, that you fled? You Jordan, that you turned back?"
+    },
+    {
+      "id": 159,
+      "book": "Psalm",
+      "chapter": 115,
+      "verse": 10,
+      "citation": "Psalm 115:10",
+      "text": "House of Aaron, trust in Yahweh! He is their help and their shield."
+    },
+    {
+      "id": 160,
+      "book": "Psalm",
+      "chapter": 116,
+      "verse": 10,
+      "citation": "Psalm 116:10",
+      "text": "I believed, therefore I said, “I was greatly afflicted.”"
+    },
+    {
+      "id": 161,
+      "book": "Psalm",
+      "chapter": 117,
+      "verse": 2,
+      "citation": "Psalm 117:2",
+      "text": "For his loving kindness is great toward us. Yahweh’s faithfulness endures forever. Praise Yah!"
+    },
+    {
+      "id": 162,
+      "book": "Psalm",
+      "chapter": 118,
+      "verse": 15,
+      "citation": "Psalm 118:15",
+      "text": "The voice of rejoicing and salvation is in the tents of the righteous. “The right hand of Yahweh does valiantly."
+    },
+    {
+      "id": 163,
+      "book": "Psalm",
+      "chapter": 119,
+      "verse": 89,
+      "citation": "Psalm 119:89",
+      "text": "Yahweh, your word is settled in heaven forever."
+    },
+    {
+      "id": 164,
+      "book": "Psalm",
+      "chapter": 120,
+      "verse": 4,
+      "citation": "Psalm 120:4",
+      "text": "Sharp arrows of the mighty, with coals of juniper."
+    },
+    {
+      "id": 165,
+      "book": "Psalm",
+      "chapter": 121,
+      "verse": 5,
+      "citation": "Psalm 121:5",
+      "text": "Yahweh is your keeper. Yahweh is your shade on your right hand."
+    },
+    {
+      "id": 166,
+      "book": "Psalm",
+      "chapter": 122,
+      "verse": 5,
+      "citation": "Psalm 122:5",
+      "text": "For there are set thrones for judgment, the thrones of David’s house."
+    },
+    {
+      "id": 167,
+      "book": "Psalm",
+      "chapter": 123,
+      "verse": 3,
+      "citation": "Psalm 123:3",
+      "text": "Have mercy on us, Yahweh, have mercy on us, for we have endured much contempt."
+    },
+    {
+      "id": 168,
+      "book": "Psalm",
+      "chapter": 124,
+      "verse": 5,
+      "citation": "Psalm 124:5",
+      "text": "then the proud waters would have gone over our soul."
+    },
+    {
+      "id": 169,
+      "book": "Psalm",
+      "chapter": 125,
+      "verse": 3,
+      "citation": "Psalm 125:3",
+      "text": "For the scepter of wickedness won’t remain over the allotment of the righteous; so that the righteous won’t use their hands to do evil."
+    },
+    {
+      "id": 170,
+      "book": "Psalm",
+      "chapter": 126,
+      "verse": 4,
+      "citation": "Psalm 126:4",
+      "text": "Restore our fortunes again, Yahweh, like the streams in the Negev."
+    },
+    {
+      "id": 171,
+      "book": "Psalm",
+      "chapter": 127,
+      "verse": 3,
+      "citation": "Psalm 127:3",
+      "text": "Behold, children are a heritage of Yahweh. The fruit of the womb is his reward."
+    },
+    {
+      "id": 172,
+      "book": "Psalm",
+      "chapter": 128,
+      "verse": 4,
+      "citation": "Psalm 128:4",
+      "text": "Behold, thus is the man blessed who fears Yahweh."
+    },
+    {
+      "id": 173,
+      "book": "Psalm",
+      "chapter": 129,
+      "verse": 5,
+      "citation": "Psalm 129:5",
+      "text": "Let them be disappointed and turned backward, all those who hate Zion."
+    },
+    {
+      "id": 174,
+      "book": "Psalm",
+      "chapter": 130,
+      "verse": 5,
+      "citation": "Psalm 130:5",
+      "text": "I wait for Yahweh. My soul waits. I hope in his word."
+    },
+    {
+      "id": 175,
+      "book": "Psalm",
+      "chapter": 131,
+      "verse": 2,
+      "citation": "Psalm 131:2",
+      "text": "Surely I have stilled and quieted my soul, like a weaned child with his mother, like a weaned child is my soul within me."
+    },
+    {
+      "id": 176,
+      "book": "Psalm",
+      "chapter": 132,
+      "verse": 10,
+      "citation": "Psalm 132:10",
+      "text": "For your servant David’s sake, don’t turn away the face of your anointed one."
+    },
+    {
+      "id": 177,
+      "book": "Psalm",
+      "chapter": 133,
+      "verse": 2,
+      "citation": "Psalm 133:2",
+      "text": "It is like the precious oil on the head, that ran down on the beard, even Aaron’s beard; that came down on the edge of his robes;"
+    },
+    {
+      "id": 178,
+      "book": "Psalm",
+      "chapter": 134,
+      "verse": 2,
+      "citation": "Psalm 134:2",
+      "text": "Lift up your hands in the sanctuary. Praise Yahweh!"
+    },
+    {
+      "id": 179,
+      "book": "Psalm",
+      "chapter": 135,
+      "verse": 11,
+      "citation": "Psalm 135:11",
+      "text": "Sihon king of the Amorites, Og king of Bashan, and all the kingdoms of Canaan,"
+    },
+    {
+      "id": 180,
+      "book": "Psalm",
+      "chapter": 136,
+      "verse": 14,
+      "citation": "Psalm 136:14",
+      "text": "And made Israel to pass through the middle of it; for his loving kindness endures forever;"
+    },
+    {
+      "id": 181,
+      "book": "Psalm",
+      "chapter": 137,
+      "verse": 5,
+      "citation": "Psalm 137:5",
+      "text": "If I forget you, Jerusalem, let my right hand forget its skill."
+    },
+    {
+      "id": 182,
+      "book": "Psalm",
+      "chapter": 138,
+      "verse": 5,
+      "citation": "Psalm 138:5",
+      "text": "Yes, they will sing of the ways of Yahweh; for great is Yahweh’s glory."
+    },
+    {
+      "id": 183,
+      "book": "Psalm",
+      "chapter": 139,
+      "verse": 13,
+      "citation": "Psalm 139:13",
+      "text": "For you formed my inmost being. You knit me together in my mother’s womb."
+    },
+    {
+      "id": 184,
+      "book": "Psalm",
+      "chapter": 140,
+      "verse": 7,
+      "citation": "Psalm 140:7",
+      "text": "Yahweh, the Lord, the strength of my salvation, you have covered my head in the day of battle."
+    },
+    {
+      "id": 185,
+      "book": "Psalm",
+      "chapter": 141,
+      "verse": 6,
+      "citation": "Psalm 141:6",
+      "text": "Their judges are thrown down by the sides of the rock. They will hear my words, for they are well spoken."
+    },
+    {
+      "id": 186,
+      "book": "Psalm",
+      "chapter": 142,
+      "verse": 4,
+      "citation": "Psalm 142:4",
+      "text": "Look on my right, and see; for there is no one who is concerned for me. Refuge has fled from me. No one cares for my soul."
+    },
+    {
+      "id": 187,
+      "book": "Psalm",
+      "chapter": 143,
+      "verse": 7,
+      "citation": "Psalm 143:7",
+      "text": "Hurry to answer me, Yahweh. My spirit fails. Don’t hide your face from me, so that I don’t become like those who go down into the pit."
+    },
+    {
+      "id": 188,
+      "book": "Psalm",
+      "chapter": 144,
+      "verse": 8,
+      "citation": "Psalm 144:8",
+      "text": "whose mouths speak deceit, Whose right hand is a right hand of falsehood."
+    },
+    {
+      "id": 189,
+      "book": "Psalm",
+      "chapter": 145,
+      "verse": 11,
+      "citation": "Psalm 145:11",
+      "text": "They will speak of the glory of your kingdom, and talk about your power;"
+    },
+    {
+      "id": 190,
+      "book": "Psalm",
+      "chapter": 146,
+      "verse": 6,
+      "citation": "Psalm 146:6",
+      "text": "who made heaven and earth, the sea, and all that is in them; who keeps truth forever;"
+    },
+    {
+      "id": 191,
+      "book": "Psalm",
+      "chapter": 147,
+      "verse": 11,
+      "citation": "Psalm 147:11",
+      "text": "Yahweh takes pleasure in those who fear him, in those who hope in his loving kindness."
+    },
+    {
+      "id": 192,
+      "book": "Psalm",
+      "chapter": 148,
+      "verse": 8,
+      "citation": "Psalm 148:8",
+      "text": "lightning and hail, snow and clouds; stormy wind, fulfilling his word;"
+    },
+    {
+      "id": 193,
+      "book": "Psalm",
+      "chapter": 149,
+      "verse": 5,
+      "citation": "Psalm 149:5",
+      "text": "Let the saints rejoice in honor. Let them sing for joy on their beds."
+    },
+    {
+      "id": 194,
+      "book": "Psalm",
+      "chapter": 150,
+      "verse": 4,
+      "citation": "Psalm 150:4",
+      "text": "Praise him with tambourine and dancing! Praise him with stringed instruments and flute!"
+    },
+    {
+      "id": 195,
+      "book": "Proverbs",
+      "chapter": 1,
+      "verse": 17,
+      "citation": "Proverbs 1:17",
+      "text": "For in vain is the net spread in the sight of any bird:"
+    },
+    {
+      "id": 196,
+      "book": "Proverbs",
+      "chapter": 2,
+      "verse": 12,
+      "citation": "Proverbs 2:12",
+      "text": "to deliver you from the way of evil, from the men who speak perverse things;"
+    },
+    {
+      "id": 197,
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 18,
+      "citation": "Proverbs 3:18",
+      "text": "She is a tree of life to those who lay hold of her. Happy is everyone who retains her."
+    },
+    {
+      "id": 198,
+      "book": "Proverbs",
+      "chapter": 4,
+      "verse": 14,
+      "citation": "Proverbs 4:14",
+      "text": "Don’t enter into the path of the wicked. Don’t walk in the way of evil men."
+    },
+    {
+      "id": 199,
+      "book": "Proverbs",
+      "chapter": 5,
+      "verse": 12,
+      "citation": "Proverbs 5:12",
+      "text": "and say, “How I have hated instruction, and my heart despised reproof;"
+    },
+    {
+      "id": 200,
+      "book": "Proverbs",
+      "chapter": 6,
+      "verse": 18,
+      "citation": "Proverbs 6:18",
+      "text": "a heart that devises wicked schemes, feet that are swift in running to mischief,"
+    },
+    {
+      "id": 201,
+      "book": "Proverbs",
+      "chapter": 7,
+      "verse": 14,
+      "citation": "Proverbs 7:14",
+      "text": "“Sacrifices of peace offerings are with me. Today I have paid my vows."
+    },
+    {
+      "id": 202,
+      "book": "Proverbs",
+      "chapter": 8,
+      "verse": 19,
+      "citation": "Proverbs 8:19",
+      "text": "My fruit is better than gold, yes, than fine gold; my yield than choice silver."
+    },
+    {
+      "id": 203,
+      "book": "Proverbs",
+      "chapter": 9,
+      "verse": 10,
+      "citation": "Proverbs 9:10",
+      "text": "The fear of Yahweh is the beginning of wisdom. The knowledge of the Holy One is understanding."
+    },
+    {
+      "id": 204,
+      "book": "Proverbs",
+      "chapter": 10,
+      "verse": 17,
+      "citation": "Proverbs 10:17",
+      "text": "He is in the way of life who heeds correction, but he who forsakes reproof leads others astray."
+    },
+    {
+      "id": 205,
+      "book": "Proverbs",
+      "chapter": 11,
+      "verse": 16,
+      "citation": "Proverbs 11:16",
+      "text": "A gracious woman obtains honor, but violent men obtain riches."
+    },
+    {
+      "id": 206,
+      "book": "Proverbs",
+      "chapter": 12,
+      "verse": 15,
+      "citation": "Proverbs 12:15",
+      "text": "The way of a fool is right in his own eyes, but he who is wise listens to counsel."
+    },
+    {
+      "id": 207,
+      "book": "Proverbs",
+      "chapter": 13,
+      "verse": 13,
+      "citation": "Proverbs 13:13",
+      "text": "Whoever despises instruction will pay for it, but he who respects a command will be rewarded."
+    },
+    {
+      "id": 208,
+      "book": "Proverbs",
+      "chapter": 14,
+      "verse": 18,
+      "citation": "Proverbs 14:18",
+      "text": "The simple inherit folly, but the prudent are crowned with knowledge."
+    },
+    {
+      "id": 209,
+      "book": "Proverbs",
+      "chapter": 15,
+      "verse": 17,
+      "citation": "Proverbs 15:17",
+      "text": "Better is a dinner of herbs, where love is, than a fattened calf with hatred."
+    },
+    {
+      "id": 210,
+      "book": "Proverbs",
+      "chapter": 16,
+      "verse": 17,
+      "citation": "Proverbs 16:17",
+      "text": "The highway of the upright is to depart from evil. He who keeps his way preserves his soul."
+    },
+    {
+      "id": 211,
+      "book": "Proverbs",
+      "chapter": 17,
+      "verse": 15,
+      "citation": "Proverbs 17:15",
+      "text": "He who justifies the wicked, and he who condemns the righteous, both of them alike are an abomination to Yahweh."
+    },
+    {
+      "id": 212,
+      "book": "Proverbs",
+      "chapter": 18,
+      "verse": 13,
+      "citation": "Proverbs 18:13",
+      "text": "He who gives answer before he hears, that is folly and shame to him."
+    },
+    {
+      "id": 213,
+      "book": "Proverbs",
+      "chapter": 19,
+      "verse": 15,
+      "citation": "Proverbs 19:15",
+      "text": "Slothfulness casts into a deep sleep. The idle soul shall suffer hunger."
+    },
+    {
+      "id": 214,
+      "book": "Proverbs",
+      "chapter": 20,
+      "verse": 16,
+      "citation": "Proverbs 20:16",
+      "text": "Take the garment of one who puts up collateral for a stranger; and hold him in pledge for a wayward woman."
+    },
+    {
+      "id": 215,
+      "book": "Proverbs",
+      "chapter": 21,
+      "verse": 16,
+      "citation": "Proverbs 21:16",
+      "text": "The man who wanders out of the way of understanding shall rest in the assembly of the departed spirits."
+    },
+    {
+      "id": 216,
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 15,
+      "citation": "Proverbs 22:15",
+      "text": "Folly is bound up in the heart of a child: the rod of discipline drives it far from him."
+    },
+    {
+      "id": 217,
+      "book": "Proverbs",
+      "chapter": 23,
+      "verse": 18,
+      "citation": "Proverbs 23:18",
+      "text": "Indeed surely there is a future hope, and your hope will not be cut off."
+    },
+    {
+      "id": 218,
+      "book": "Proverbs",
+      "chapter": 24,
+      "verse": 18,
+      "citation": "Proverbs 24:18",
+      "text": "lest Yahweh see it, and it displease him, and he turn away his wrath from him."
+    },
+    {
+      "id": 219,
+      "book": "Proverbs",
+      "chapter": 25,
+      "verse": 15,
+      "citation": "Proverbs 25:15",
+      "text": "By patience a ruler is persuaded. A soft tongue breaks the bone."
+    },
+    {
+      "id": 220,
+      "book": "Proverbs",
+      "chapter": 26,
+      "verse": 15,
+      "citation": "Proverbs 26:15",
+      "text": "The sluggard buries his hand in the dish. He is too lazy to bring it back to his mouth."
+    },
+    {
+      "id": 221,
+      "book": "Proverbs",
+      "chapter": 27,
+      "verse": 14,
+      "citation": "Proverbs 27:14",
+      "text": "He who blesses his neighbor with a loud voice early in the morning, it will be taken as a curse by him."
+    },
+    {
+      "id": 222,
+      "book": "Proverbs",
+      "chapter": 28,
+      "verse": 15,
+      "citation": "Proverbs 28:15",
+      "text": "As a roaring lion or a charging bear, so is a wicked ruler over helpless people."
+    },
+    {
+      "id": 223,
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 14,
+      "citation": "Proverbs 29:14",
+      "text": "The king who fairly judges the poor, his throne shall be established forever."
+    },
+    {
+      "id": 224,
+      "book": "Proverbs",
+      "chapter": 30,
+      "verse": 17,
+      "citation": "Proverbs 30:17",
+      "text": "“The eye that mocks at his father, and scorns obedience to his mother: the ravens of the valley shall pick it out, the young eagles shall eat it."
+    },
+    {
+      "id": 225,
+      "book": "Proverbs",
+      "chapter": 31,
+      "verse": 16,
+      "citation": "Proverbs 31:16",
+      "text": "She considers a field, and buys it. With the fruit of her hands, she plants a vineyard."
+    },
+    {
+      "id": 226,
+      "book": "Isaiah",
+      "chapter": 1,
+      "verse": 16,
+      "citation": "Isaiah 1:16",
+      "text": "Wash yourselves, make yourself clean. Put away the evil of your doings from before my eyes. Cease to do evil."
+    },
+    {
+      "id": 227,
+      "book": "Isaiah",
+      "chapter": 2,
+      "verse": 12,
+      "citation": "Isaiah 2:12",
+      "text": "For there will be a day of Yahweh of Armies for all that is proud and haughty, and for all that is lifted up; and it shall be brought low:"
+    },
+    {
+      "id": 228,
+      "book": "Isaiah",
+      "chapter": 3,
+      "verse": 14,
+      "citation": "Isaiah 3:14",
+      "text": "Yahweh will enter into judgment with the elders of his people, and their leaders: “It is you who have eaten up the vineyard. The plunder of the poor is in your houses."
+    },
+    {
+      "id": 229,
+      "book": "Isaiah",
+      "chapter": 4,
+      "verse": 4,
+      "citation": "Isaiah 4:4",
+      "text": "when the Lord shall have washed away the filth of the daughters of Zion, and shall have purged the blood of Jerusalem from within it, by the spirit of justice, and by the spirit of burning."
+    },
+    {
+      "id": 230,
+      "book": "Isaiah",
+      "chapter": 5,
+      "verse": 16,
+      "citation": "Isaiah 5:16",
+      "text": "but Yahweh of Armies is exalted in justice, and God the Holy One is sanctified in righteousness."
+    },
+    {
+      "id": 231,
+      "book": "Isaiah",
+      "chapter": 6,
+      "verse": 7,
+      "citation": "Isaiah 6:7",
+      "text": "He touched my mouth with it, and said, “Behold, this has touched your lips; and your iniquity is taken away, and your sin forgiven.”"
+    },
+    {
+      "id": 232,
+      "book": "Isaiah",
+      "chapter": 7,
+      "verse": 13,
+      "citation": "Isaiah 7:13",
+      "text": "He said, “Listen now, house of David. Is it not enough for you to try the patience of men, that you will try the patience of my God also?"
+    },
+    {
+      "id": 233,
+      "book": "Isaiah",
+      "chapter": 8,
+      "verse": 12,
+      "citation": "Isaiah 8:12",
+      "text": "“Don’t say, ‘A conspiracy!’ concerning all about which this people say, ‘A conspiracy!’ neither fear their threats, nor be terrorized."
+    },
+    {
+      "id": 234,
+      "book": "Isaiah",
+      "chapter": 9,
+      "verse": 11,
+      "citation": "Isaiah 9:11",
+      "text": "Therefore Yahweh will set up on high against him the adversaries of Rezin, and will stir up his enemies,"
+    },
+    {
+      "id": 235,
+      "book": "Isaiah",
+      "chapter": 10,
+      "verse": 18,
+      "citation": "Isaiah 10:18",
+      "text": "He will consume the glory of his forest, and of his fruitful field, both soul and body. It will be as when a standard bearer faints."
+    },
+    {
+      "id": 236,
+      "book": "Isaiah",
+      "chapter": 11,
+      "verse": 9,
+      "citation": "Isaiah 11:9",
+      "text": "They will not hurt nor destroy in all my holy mountain; for the earth will be full of the knowledge of Yahweh, as the waters cover the sea."
+    },
+    {
+      "id": 237,
+      "book": "Isaiah",
+      "chapter": 12,
+      "verse": 4,
+      "citation": "Isaiah 12:4",
+      "text": "In that day you will say, “Give thanks to Yahweh! Call on his name. Declare his doings among the peoples. Proclaim that his name is exalted!"
+    },
+    {
+      "id": 238,
+      "book": "Isaiah",
+      "chapter": 13,
+      "verse": 12,
+      "citation": "Isaiah 13:12",
+      "text": "I will make people more rare than fine gold, even a person than the pure gold of Ophir."
+    },
+    {
+      "id": 239,
+      "book": "Isaiah",
+      "chapter": 14,
+      "verse": 17,
+      "citation": "Isaiah 14:17",
+      "text": "who made the world like a wilderness, and overthrew its cities; who didn’t release his prisoners to their home?”"
+    },
+    {
+      "id": 240,
+      "book": "Isaiah",
+      "chapter": 15,
+      "verse": 5,
+      "citation": "Isaiah 15:5",
+      "text": "My heart cries out for Moab! Her nobles flee to Zoar, to Eglath Shelishiyah; for they go up by the ascent of Luhith with weeping; for on the way to Horonaim, they raise up a cry of destruction."
+    },
+    {
+      "id": 241,
+      "book": "Isaiah",
+      "chapter": 16,
+      "verse": 8,
+      "citation": "Isaiah 16:8",
+      "text": "For the fields of Heshbon languish with the vine of Sibmah. The lords of the nations have broken down its choice branches, which reached even to Jazer, which wandered into the wilderness. Its shoots were spread abroad. They passed over the sea."
+    },
+    {
+      "id": 242,
+      "book": "Isaiah",
+      "chapter": 17,
+      "verse": 8,
+      "citation": "Isaiah 17:8",
+      "text": "They will not look to the altars, the work of their hands; neither shall they respect that which their fingers have made, either the Asherah poles, or the incense altars."
+    },
+    {
+      "id": 243,
+      "book": "Isaiah",
+      "chapter": 18,
+      "verse": 4,
+      "citation": "Isaiah 18:4",
+      "text": "For Yahweh said to me, “I will be still, and I will see in my dwelling place, like clear heat in sunshine, like a cloud of dew in the heat of harvest.”"
+    },
+    {
+      "id": 244,
+      "book": "Isaiah",
+      "chapter": 19,
+      "verse": 13,
+      "citation": "Isaiah 19:13",
+      "text": "The princes of Zoan have become fools. The princes of Memphis are deceived. They have caused Egypt to go astray, who are the cornerstone of her tribes."
+    },
+    {
+      "id": 245,
+      "book": "Isaiah",
+      "chapter": 20,
+      "verse": 4,
+      "citation": "Isaiah 20:4",
+      "text": "so the king of Assyria will lead away the captives of Egypt and the exiles of Ethiopia, young and old, naked and barefoot, and with buttocks uncovered, to the shame of Egypt."
+    },
+    {
+      "id": 246,
+      "book": "Isaiah",
+      "chapter": 21,
+      "verse": 9,
+      "citation": "Isaiah 21:9",
+      "text": "Behold, here comes a troop of men, horsemen in pairs.” He answered, “Fallen, fallen is Babylon; and all the engraved images of her gods are broken to the ground."
+    },
+    {
+      "id": 247,
+      "book": "Isaiah",
+      "chapter": 22,
+      "verse": 13,
+      "citation": "Isaiah 22:13",
+      "text": "and behold, joy and gladness, killing cattle and killing sheep, eating meat and drinking wine: “Let us eat and drink, for tomorrow we will die.”"
+    },
+    {
+      "id": 248,
+      "book": "Isaiah",
+      "chapter": 23,
+      "verse": 10,
+      "citation": "Isaiah 23:10",
+      "text": "Pass through your land like the Nile, daughter of Tarshish. There is no restraint any more."
+    },
+    {
+      "id": 249,
+      "book": "Isaiah",
+      "chapter": 24,
+      "verse": 12,
+      "citation": "Isaiah 24:12",
+      "text": "The city is left in desolation, and the gate is struck with destruction."
+    },
+    {
+      "id": 250,
+      "book": "Isaiah",
+      "chapter": 25,
+      "verse": 7,
+      "citation": "Isaiah 25:7",
+      "text": "He will destroy in this mountain the surface of the covering that covers all peoples, and the veil that is spread over all nations."
+    },
+    {
+      "id": 251,
+      "book": "Isaiah",
+      "chapter": 26,
+      "verse": 11,
+      "citation": "Isaiah 26:11",
+      "text": "Yahweh, your hand is lifted up, yet they don’t see; but they will see your zeal for the people, and be disappointed. Yes, fire will consume your adversaries."
+    },
+    {
+      "id": 252,
+      "book": "Isaiah",
+      "chapter": 27,
+      "verse": 7,
+      "citation": "Isaiah 27:7",
+      "text": "Has he struck them as he struck those who struck them? Or are they killed like those who killed them were killed?"
+    },
+    {
+      "id": 253,
+      "book": "Isaiah",
+      "chapter": 28,
+      "verse": 15,
+      "citation": "Isaiah 28:15",
+      "text": "“Because you have said, ‘We have made a covenant with death, and with Sheol are we in agreement. When the overflowing scourge passes through, it won’t come to us; for we have made lies our refuge, and we have hidden ourselves under falsehood.’”"
+    },
+    {
+      "id": 254,
+      "book": "Isaiah",
+      "chapter": 29,
+      "verse": 13,
+      "citation": "Isaiah 29:13",
+      "text": "The Lord said, “Because this people draws near with their mouth and honors me with their lips, but they have removed their heart far from me, and their fear of me is a commandment of men which has been taught;"
+    },
+    {
+      "id": 255,
+      "book": "Isaiah",
+      "chapter": 30,
+      "verse": 17,
+      "citation": "Isaiah 30:17",
+      "text": "One thousand will flee at the threat of one. At the threat of five, you will flee until you are left like a beacon on the top of a mountain, and like a banner on a hill."
+    },
+    {
+      "id": 256,
+      "book": "Isaiah",
+      "chapter": 31,
+      "verse": 5,
+      "citation": "Isaiah 31:5",
+      "text": "As birds hovering, so Yahweh of Armies will protect Jerusalem. He will protect and deliver it. He will pass over and preserve it.”"
+    },
+    {
+      "id": 257,
+      "book": "Isaiah",
+      "chapter": 32,
+      "verse": 11,
+      "citation": "Isaiah 32:11",
+      "text": "Tremble, you women who are at ease! Be troubled, you careless ones! Strip yourselves, make yourselves naked, and put sackcloth on your waist."
+    },
+    {
+      "id": 258,
+      "book": "Isaiah",
+      "chapter": 33,
+      "verse": 13,
+      "citation": "Isaiah 33:13",
+      "text": "Hear, you who are far off, what I have done; and, you who are near, acknowledge my might.”"
+    },
+    {
+      "id": 259,
+      "book": "Isaiah",
+      "chapter": 34,
+      "verse": 9,
+      "citation": "Isaiah 34:9",
+      "text": "Its streams will be turned into pitch, its dust into sulfur, And its land will become burning pitch."
+    },
+    {
+      "id": 260,
+      "book": "Isaiah",
+      "chapter": 35,
+      "verse": 6,
+      "citation": "Isaiah 35:6",
+      "text": "Then the lame man will leap like a deer, and the tongue of the mute will sing; for waters will break out in the wilderness, and streams in the desert."
+    },
+    {
+      "id": 261,
+      "book": "Isaiah",
+      "chapter": 36,
+      "verse": 12,
+      "citation": "Isaiah 36:12",
+      "text": "But Rabshakeh said, “Has my master sent me only to your master and to you, to speak these words, and not to the men who sit on the wall, who will eat their own dung and drink their own urine with you?”"
+    },
+    {
+      "id": 262,
+      "book": "Isaiah",
+      "chapter": 37,
+      "verse": 20,
+      "citation": "Isaiah 37:20",
+      "text": "Now therefore, Yahweh our God, save us from his hand, that all the kingdoms of the earth may know that you are Yahweh, even you only.”"
+    },
+    {
+      "id": 263,
+      "book": "Isaiah",
+      "chapter": 38,
+      "verse": 12,
+      "citation": "Isaiah 38:12",
+      "text": "My dwelling is removed, and is carried away from me like a shepherd’s tent. I have rolled up, like a weaver, my life. He will cut me off from the loom. From day even to night you will make an end of me."
+    },
+    {
+      "id": 264,
+      "book": "Isaiah",
+      "chapter": 39,
+      "verse": 5,
+      "citation": "Isaiah 39:5",
+      "text": "Then Isaiah said to Hezekiah, “Hear the word of Yahweh of Armies:"
+    },
+    {
+      "id": 265,
+      "book": "Isaiah",
+      "chapter": 40,
+      "verse": 16,
+      "citation": "Isaiah 40:16",
+      "text": "Lebanon is not sufficient to burn, nor its animals sufficient for a burnt offering."
+    },
+    {
+      "id": 266,
+      "book": "Isaiah",
+      "chapter": 41,
+      "verse": 15,
+      "citation": "Isaiah 41:15",
+      "text": "Behold, I have made you into a new sharp threshing instrument with teeth. You will thresh the mountains, and beat them small, and will make the hills like chaff."
+    },
+    {
+      "id": 267,
+      "book": "Isaiah",
+      "chapter": 42,
+      "verse": 13,
+      "citation": "Isaiah 42:13",
+      "text": "Yahweh will go out like a mighty man. He will stir up zeal like a man of war. He will raise a war cry. Yes, he will shout aloud. He will triumph over his enemies."
+    },
+    {
+      "id": 268,
+      "book": "Isaiah",
+      "chapter": 43,
+      "verse": 15,
+      "citation": "Isaiah 43:15",
+      "text": "I am Yahweh, your Holy One, the Creator of Israel, your King.”"
+    },
+    {
+      "id": 269,
+      "book": "Isaiah",
+      "chapter": 44,
+      "verse": 15,
+      "citation": "Isaiah 44:15",
+      "text": "Then it will be for a man to burn; and he takes some of it, and warms himself. Yes, he burns it, and bakes bread. Yes, he makes a god, and worships it; he makes it a carved image, and falls down to it."
+    },
+    {
+      "id": 270,
+      "book": "Isaiah",
+      "chapter": 45,
+      "verse": 13,
+      "citation": "Isaiah 45:13",
+      "text": "I have raised him up in righteousness, and I will make straight all his ways. He shall build my city, and he shall let my exiles go free, not for price nor reward,” says Yahweh of Armies."
+    },
+    {
+      "id": 271,
+      "book": "Isaiah",
+      "chapter": 46,
+      "verse": 7,
+      "citation": "Isaiah 46:7",
+      "text": "They bear it on their shoulder. They carry it, and set it in its place, and it stands there. It cannot move from its place. Yes, one may cry to it, yet it can not answer. It cannot save him out of his trouble."
+    },
+    {
+      "id": 272,
+      "book": "Isaiah",
+      "chapter": 47,
+      "verse": 8,
+      "citation": "Isaiah 47:8",
+      "text": "“Now therefore hear this, you who are given to pleasures, who sit securely, who say in your heart, ‘I am, and there is no one else besides me. I shall not sit as a widow, neither shall I know the loss of children.’"
+    },
+    {
+      "id": 273,
+      "book": "Isaiah",
+      "chapter": 48,
+      "verse": 12,
+      "citation": "Isaiah 48:12",
+      "text": "“Listen to me, O Jacob, and Israel my called: I am he; I am the first, I am also the last."
+    },
+    {
+      "id": 274,
+      "book": "Isaiah",
+      "chapter": 49,
+      "verse": 14,
+      "citation": "Isaiah 49:14",
+      "text": "But Zion said, “Yahweh has forsaken me, and the Lord has forgotten me.”"
+    },
+    {
+      "id": 275,
+      "book": "Isaiah",
+      "chapter": 50,
+      "verse": 6,
+      "citation": "Isaiah 50:6",
+      "text": "I gave my back to those who beat me, and my cheeks to those who plucked off the hair. I didn’t hide my face from shame and spitting."
+    },
+    {
+      "id": 276,
+      "book": "Isaiah",
+      "chapter": 51,
+      "verse": 12,
+      "citation": "Isaiah 51:12",
+      "text": "“I, even I, am he who comforts you. Who are you, that you are afraid of man who shall die, and of the son of man who will be made as grass?"
+    },
+    {
+      "id": 277,
+      "book": "Isaiah",
+      "chapter": 52,
+      "verse": 8,
+      "citation": "Isaiah 52:8",
+      "text": "Your watchmen lift up their voice, together they sing; for they shall see eye to eye, when Yahweh returns to Zion."
+    },
+    {
+      "id": 278,
+      "book": "Isaiah",
+      "chapter": 53,
+      "verse": 7,
+      "citation": "Isaiah 53:7",
+      "text": "He was oppressed, yet when he was afflicted he didn’t open his mouth. As a lamb that is led to the slaughter, and as a sheep that before its shearers is silent, so he didn’t open his mouth."
+    },
+    {
+      "id": 279,
+      "book": "Isaiah",
+      "chapter": 54,
+      "verse": 9,
+      "citation": "Isaiah 54:9",
+      "text": "“For this is like the waters of Noah to me; for as I have sworn that the waters of Noah will no more go over the earth, so I have sworn that I will not be angry with you, nor rebuke you."
+    },
+    {
+      "id": 280,
+      "book": "Isaiah",
+      "chapter": 55,
+      "verse": 7,
+      "citation": "Isaiah 55:7",
+      "text": "Let the wicked forsake his way, and the unrighteous man his thoughts. Let him return to Yahweh, and he will have mercy on him; and to our God, for he will freely pardon."
+    },
+    {
+      "id": 281,
+      "book": "Isaiah",
+      "chapter": 56,
+      "verse": 7,
+      "citation": "Isaiah 56:7",
+      "text": "I will bring these to my holy mountain, and make them joyful in my house of prayer. Their burnt offerings and their sacrifices will be accepted on my altar; for my house will be called a house of prayer for all peoples.”"
+    },
+    {
+      "id": 282,
+      "book": "Isaiah",
+      "chapter": 57,
+      "verse": 11,
+      "citation": "Isaiah 57:11",
+      "text": "“Whom have you dreaded and feared, so that you lie, and have not remembered me, nor laid it to your heart? Haven’t I held my peace for a long time, and you don’t fear me?"
+    },
+    {
+      "id": 283,
+      "book": "Isaiah",
+      "chapter": 58,
+      "verse": 8,
+      "citation": "Isaiah 58:8",
+      "text": "Then your light will break out as the morning, and your healing will appear quickly; then your righteousness shall go before you; and Yahweh’s glory will be your rear guard."
+    },
+    {
+      "id": 284,
+      "book": "Isaiah",
+      "chapter": 59,
+      "verse": 11,
+      "citation": "Isaiah 59:11",
+      "text": "We all roar like bears, and moan bitterly like doves. We look for justice, but there is none; for salvation, but it is far off from us."
+    },
+    {
+      "id": 285,
+      "book": "Isaiah",
+      "chapter": 60,
+      "verse": 12,
+      "citation": "Isaiah 60:12",
+      "text": "For that nation and kingdom that will not serve you shall perish; yes, those nations shall be utterly wasted."
+    },
+    {
+      "id": 286,
+      "book": "Isaiah",
+      "chapter": 61,
+      "verse": 6,
+      "citation": "Isaiah 61:6",
+      "text": "But you will be called Yahweh’s priests. Men will call you the servants of our God. You will eat the wealth of the nations, and you will boast in their glory."
+    },
+    {
+      "id": 287,
+      "book": "Isaiah",
+      "chapter": 62,
+      "verse": 7,
+      "citation": "Isaiah 62:7",
+      "text": "and give him no rest, until he establishes, and until he makes Jerusalem a praise in the earth."
+    },
+    {
+      "id": 288,
+      "book": "Isaiah",
+      "chapter": 63,
+      "verse": 10,
+      "citation": "Isaiah 63:10",
+      "text": "But they rebelled, and grieved his holy Spirit. Therefore he turned and became their enemy, and he himself fought against them."
+    },
+    {
+      "id": 289,
+      "book": "Isaiah",
+      "chapter": 64,
+      "verse": 7,
+      "citation": "Isaiah 64:7",
+      "text": "There is no one who calls on your name, who stirs himself up to take hold of you; for you have hidden your face from us, and have consumed us by means of our iniquities."
+    },
+    {
+      "id": 290,
+      "book": "Isaiah",
+      "chapter": 65,
+      "verse": 13,
+      "citation": "Isaiah 65:13",
+      "text": "Therefore thus says the Lord Yahweh,"
+    },
+    {
+      "id": 291,
+      "book": "Isaiah",
+      "chapter": 66,
+      "verse": 13,
+      "citation": "Isaiah 66:13",
+      "text": "As one whom his mother comforts, so will I comfort you. You will be comforted in Jerusalem.”"
+    },
+    {
+      "id": 292,
+      "book": "Matthew",
+      "chapter": 1,
+      "verse": 13,
+      "citation": "Matthew 1:13",
+      "text": "Zerubbabel became the father of Abiud. Abiud became the father of Eliakim. Eliakim became the father of Azor."
+    },
+    {
+      "id": 293,
+      "book": "Matthew",
+      "chapter": 2,
+      "verse": 12,
+      "citation": "Matthew 2:12",
+      "text": "Being warned in a dream that they shouldn’t return to Herod, they went back to their own country another way."
+    },
+    {
+      "id": 294,
+      "book": "Matthew",
+      "chapter": 3,
+      "verse": 9,
+      "citation": "Matthew 3:9",
+      "text": "Don’t think to yourselves, ‘We have Abraham for our father,’ for I tell you that God is able to raise up children to Abraham from these stones."
+    },
+    {
+      "id": 295,
+      "book": "Matthew",
+      "chapter": 4,
+      "verse": 13,
+      "citation": "Matthew 4:13",
+      "text": "Leaving Nazareth, he came and lived in Capernaum, which is by the sea, in the region of Zebulun and Naphtali,"
+    },
+    {
+      "id": 296,
+      "book": "Matthew",
+      "chapter": 5,
+      "verse": 25,
+      "citation": "Matthew 5:25",
+      "text": "Agree with your adversary quickly, while you are with him on the way; lest perhaps the prosecutor deliver you to the judge, and the judge deliver you to the officer, and you be cast into prison."
+    },
+    {
+      "id": 297,
+      "book": "Matthew",
+      "chapter": 6,
+      "verse": 18,
+      "citation": "Matthew 6:18",
+      "text": "so that you are not seen by men to be fasting, but by your Father who is in secret, and your Father, who sees in secret, will reward you."
+    },
+    {
+      "id": 298,
+      "book": "Matthew",
+      "chapter": 7,
+      "verse": 15,
+      "citation": "Matthew 7:15",
+      "text": "“Beware of false prophets, who come to you in sheep’s clothing, but inwardly are ravening wolves."
+    },
+    {
+      "id": 299,
+      "book": "Matthew",
+      "chapter": 8,
+      "verse": 18,
+      "citation": "Matthew 8:18",
+      "text": "Now when Jesus saw great multitudes around him, he gave the order to depart to the other side."
+    },
+    {
+      "id": 300,
+      "book": "Matthew",
+      "chapter": 9,
+      "verse": 20,
+      "citation": "Matthew 9:20",
+      "text": "Behold, a woman who had an issue of blood for twelve years came behind him, and touched the fringe of his garment;"
+    },
+    {
+      "id": 301,
+      "book": "Matthew",
+      "chapter": 10,
+      "verse": 22,
+      "citation": "Matthew 10:22",
+      "text": "You will be hated by all men for my name’s sake, but he who endures to the end will be saved."
+    },
+    {
+      "id": 302,
+      "book": "Matthew",
+      "chapter": 11,
+      "verse": 16,
+      "citation": "Matthew 11:16",
+      "text": "“But to what shall I compare this generation? It is like children sitting in the marketplaces, who call to their companions"
+    },
+    {
+      "id": 303,
+      "book": "Matthew",
+      "chapter": 12,
+      "verse": 26,
+      "citation": "Matthew 12:26",
+      "text": "If Satan casts out Satan, he is divided against himself. How then will his kingdom stand?"
+    },
+    {
+      "id": 304,
+      "book": "Matthew",
+      "chapter": 13,
+      "verse": 30,
+      "citation": "Matthew 13:30",
+      "text": "Let both grow together until the harvest, and in the harvest time I will tell the reapers, “First, gather up the darnel weeds, and bind them in bundles to burn them; but gather the wheat into my barn.”’”"
+    },
+    {
+      "id": 305,
+      "book": "Matthew",
+      "chapter": 14,
+      "verse": 19,
+      "citation": "Matthew 14:19",
+      "text": "He commanded the multitudes to sit down on the grass; and he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves to the disciples, and the disciples gave to the multitudes."
+    },
+    {
+      "id": 306,
+      "book": "Matthew",
+      "chapter": 15,
+      "verse": 20,
+      "citation": "Matthew 15:20",
+      "text": "These are the things which defile the man; but to eat with unwashed hands doesn’t defile the man.”"
+    },
+    {
+      "id": 307,
+      "book": "Matthew",
+      "chapter": 16,
+      "verse": 15,
+      "citation": "Matthew 16:15",
+      "text": "He said to them, “But who do you say that I am?”"
+    },
+    {
+      "id": 308,
+      "book": "Matthew",
+      "chapter": 17,
+      "verse": 14,
+      "citation": "Matthew 17:14",
+      "text": "When they came to the multitude, a man came to him, kneeling down to him, and saying,"
+    },
+    {
+      "id": 309,
+      "book": "Matthew",
+      "chapter": 18,
+      "verse": 18,
+      "citation": "Matthew 18:18",
+      "text": "Most certainly I tell you, whatever things you bind on earth will have been bound in heaven, and whatever things you release on earth will have been released in heaven."
+    },
+    {
+      "id": 310,
+      "book": "Matthew",
+      "chapter": 19,
+      "verse": 16,
+      "citation": "Matthew 19:16",
+      "text": "Behold, one came to him and said, “Good teacher, what good thing shall I do, that I may have eternal life?”"
+    },
+    {
+      "id": 311,
+      "book": "Matthew",
+      "chapter": 20,
+      "verse": 18,
+      "citation": "Matthew 20:18",
+      "text": "“Behold, we are going up to Jerusalem, and the Son of Man will be delivered to the chief priests and scribes, and they will condemn him to death,"
+    },
+    {
+      "id": 312,
+      "book": "Matthew",
+      "chapter": 21,
+      "verse": 24,
+      "citation": "Matthew 21:24",
+      "text": "Jesus answered them, “I also will ask you one question, which if you tell me, I likewise will tell you by what authority I do these things."
+    },
+    {
+      "id": 313,
+      "book": "Matthew",
+      "chapter": 22,
+      "verse": 24,
+      "citation": "Matthew 22:24",
+      "text": "saying, “Teacher, Moses said, ‘If a man dies, having no children, his brother shall marry his wife, and raise up offspring for his brother.’"
+    },
+    {
+      "id": 314,
+      "book": "Matthew",
+      "chapter": 23,
+      "verse": 20,
+      "citation": "Matthew 23:20",
+      "text": "He therefore who swears by the altar, swears by it, and by everything on it."
+    },
+    {
+      "id": 315,
+      "book": "Matthew",
+      "chapter": 24,
+      "verse": 26,
+      "citation": "Matthew 24:26",
+      "text": "If therefore they tell you, ‘Behold, he is in the wilderness,’ don’t go out; ‘Behold, he is in the inner rooms,’ don’t believe it."
+    },
+    {
+      "id": 316,
+      "book": "Matthew",
+      "chapter": 25,
+      "verse": 24,
+      "citation": "Matthew 25:24",
+      "text": "“He also who had received the one talent came and said, ‘Lord, I knew you that you are a hard man, reaping where you did not sow, and gathering where you did not scatter."
+    },
+    {
+      "id": 317,
+      "book": "Matthew",
+      "chapter": 26,
+      "verse": 38,
+      "citation": "Matthew 26:38",
+      "text": "Then he said to them, “My soul is exceedingly sorrowful, even to death. Stay here, and watch with me.”"
+    },
+    {
+      "id": 318,
+      "book": "Matthew",
+      "chapter": 27,
+      "verse": 34,
+      "citation": "Matthew 27:34",
+      "text": "they gave him sour wine to drink mixed with gall. When he had tasted it, he would not drink."
+    },
+    {
+      "id": 319,
+      "book": "Matthew",
+      "chapter": 28,
+      "verse": 11,
+      "citation": "Matthew 28:11",
+      "text": "Now while they were going, behold, some of the guards came into the city, and told the chief priests all the things that had happened."
+    },
+    {
+      "id": 320,
+      "book": "Mark",
+      "chapter": 1,
+      "verse": 23,
+      "citation": "Mark 1:23",
+      "text": "Immediately there was in their synagogue a man with an unclean spirit, and he cried out,"
+    },
+    {
+      "id": 321,
+      "book": "Mark",
+      "chapter": 2,
+      "verse": 15,
+      "citation": "Mark 2:15",
+      "text": "He was reclining at the table in his house, and many tax collectors and sinners sat down with Jesus and his disciples, for there were many, and they followed him."
+    },
+    {
+      "id": 322,
+      "book": "Mark",
+      "chapter": 3,
+      "verse": 18,
+      "citation": "Mark 3:18",
+      "text": "Andrew; Philip; Bartholomew; Matthew; Thomas; James, the son of Alphaeus; Thaddaeus; Simon the Zealot;"
+    },
+    {
+      "id": 323,
+      "book": "Mark",
+      "chapter": 4,
+      "verse": 21,
+      "citation": "Mark 4:21",
+      "text": "He said to them, “Is the lamp brought to be put under a basket or under a bed? Isn’t it put on a stand?"
+    },
+    {
+      "id": 324,
+      "book": "Mark",
+      "chapter": 5,
+      "verse": 22,
+      "citation": "Mark 5:22",
+      "text": "Behold, one of the rulers of the synagogue, Jairus by name, came; and seeing him, he fell at his feet,"
+    },
+    {
+      "id": 325,
+      "book": "Mark",
+      "chapter": 6,
+      "verse": 29,
+      "citation": "Mark 6:29",
+      "text": "When his disciples heard this, they came and took up his corpse, and laid it in a tomb."
+    },
+    {
+      "id": 326,
+      "book": "Mark",
+      "chapter": 7,
+      "verse": 19,
+      "citation": "Mark 7:19",
+      "text": "because it doesn’t go into his heart, but into his stomach, then into the latrine, thus purifying all foods?”"
+    },
+    {
+      "id": 327,
+      "book": "Mark",
+      "chapter": 8,
+      "verse": 20,
+      "citation": "Mark 8:20",
+      "text": "“When the seven loaves fed the four thousand, how many baskets full of broken pieces did you take up?”"
+    },
+    {
+      "id": 328,
+      "book": "Mark",
+      "chapter": 9,
+      "verse": 26,
+      "citation": "Mark 9:26",
+      "text": "After crying out and convulsing him greatly, it came out of him. The boy became like one dead; so much that most of them said, “He is dead.”"
+    },
+    {
+      "id": 329,
+      "book": "Mark",
+      "chapter": 10,
+      "verse": 27,
+      "citation": "Mark 10:27",
+      "text": "Jesus, looking at them, said, “With men it is impossible, but not with God, for all things are possible with God.”"
+    },
+    {
+      "id": 330,
+      "book": "Mark",
+      "chapter": 11,
+      "verse": 17,
+      "citation": "Mark 11:17",
+      "text": "He taught, saying to them, “Isn’t it written, ‘My house will be called a house of prayer for all the nations?’Isaiah 56:7 But you have made it a den of robbers!”Jeremiah 7:11"
+    },
+    {
+      "id": 331,
+      "book": "Mark",
+      "chapter": 12,
+      "verse": 23,
+      "citation": "Mark 12:23",
+      "text": "In the resurrection, when they rise, whose wife will she be of them? For the seven had her as a wife.”"
+    },
+    {
+      "id": 332,
+      "book": "Mark",
+      "chapter": 13,
+      "verse": 19,
+      "citation": "Mark 13:19",
+      "text": "For in those days there will be oppression, such as there has not been the like from the beginning of the creation which God created until now, and never will be."
+    },
+    {
+      "id": 333,
+      "book": "Mark",
+      "chapter": 14,
+      "verse": 37,
+      "citation": "Mark 14:37",
+      "text": "He came and found them sleeping, and said to Peter, “Simon, are you sleeping? Couldn’t you watch one hour?"
+    },
+    {
+      "id": 334,
+      "book": "Mark",
+      "chapter": 15,
+      "verse": 24,
+      "citation": "Mark 15:24",
+      "text": "Crucifying him, they parted his garments among them, casting lots on them, what each should take."
+    },
+    {
+      "id": 335,
+      "book": "Mark",
+      "chapter": 16,
+      "verse": 11,
+      "citation": "Mark 16:11",
+      "text": "When they heard that he was alive, and had been seen by her, they disbelieved."
+    },
+    {
+      "id": 336,
+      "book": "Luke",
+      "chapter": 1,
+      "verse": 41,
+      "citation": "Luke 1:41",
+      "text": "When Elizabeth heard Mary’s greeting, the baby leaped in her womb, and Elizabeth was filled with the Holy Spirit."
+    },
+    {
+      "id": 337,
+      "book": "Luke",
+      "chapter": 2,
+      "verse": 27,
+      "citation": "Luke 2:27",
+      "text": "He came in the Spirit into the temple. When the parents brought in the child, Jesus, that they might do concerning him according to the custom of the law,"
+    },
+    {
+      "id": 338,
+      "book": "Luke",
+      "chapter": 3,
+      "verse": 20,
+      "citation": "Luke 3:20",
+      "text": "added this also to them all, that he shut up John in prison."
+    },
+    {
+      "id": 339,
+      "book": "Luke",
+      "chapter": 4,
+      "verse": 23,
+      "citation": "Luke 4:23",
+      "text": "He said to them, “Doubtless you will tell me this parable, ‘Physician, heal yourself! Whatever we have heard done at Capernaum, do also here in your hometown.’”"
+    },
+    {
+      "id": 340,
+      "book": "Luke",
+      "chapter": 5,
+      "verse": 20,
+      "citation": "Luke 5:20",
+      "text": "Seeing their faith, he said to him, “Man, your sins are forgiven you.”"
+    },
+    {
+      "id": 341,
+      "book": "Luke",
+      "chapter": 6,
+      "verse": 25,
+      "citation": "Luke 6:25",
+      "text": "Woe to you, you who are full now, for you will be hungry. Woe to you who laugh now, for you will mourn and weep."
+    },
+    {
+      "id": 342,
+      "book": "Luke",
+      "chapter": 7,
+      "verse": 26,
+      "citation": "Luke 7:26",
+      "text": "But what did you go out to see? A prophet? Yes, I tell you, and much more than a prophet."
+    },
+    {
+      "id": 343,
+      "book": "Luke",
+      "chapter": 8,
+      "verse": 29,
+      "citation": "Luke 8:29",
+      "text": "For Jesus was commanding the unclean spirit to come out of the man. For the unclean spirit had often seized the man. He was kept under guard, and bound with chains and fetters. Breaking the bonds apart, he was driven by the demon into the desert."
+    },
+    {
+      "id": 344,
+      "book": "Luke",
+      "chapter": 9,
+      "verse": 32,
+      "citation": "Luke 9:32",
+      "text": "Now Peter and those who were with him were heavy with sleep, but when they were fully awake, they saw his glory, and the two men who stood with him."
+    },
+    {
+      "id": 345,
+      "book": "Luke",
+      "chapter": 10,
+      "verse": 22,
+      "citation": "Luke 10:22",
+      "text": "Turning to the disciples, he said, “All things have been delivered to me by my Father. No one knows who the Son is, except the Father, and who the Father is, except the Son, and he to whomever the Son desires to reveal him.”"
+    },
+    {
+      "id": 346,
+      "book": "Luke",
+      "chapter": 11,
+      "verse": 28,
+      "citation": "Luke 11:28",
+      "text": "But he said, “On the contrary, blessed are those who hear the word of God, and keep it.”"
+    },
+    {
+      "id": 347,
+      "book": "Luke",
+      "chapter": 12,
+      "verse": 30,
+      "citation": "Luke 12:30",
+      "text": "For the nations of the world seek after all of these things, but your Father knows that you need these things."
+    },
+    {
+      "id": 348,
+      "book": "Luke",
+      "chapter": 13,
+      "verse": 18,
+      "citation": "Luke 13:18",
+      "text": "He said, “What is God’s Kingdom like? To what shall I compare it?"
+    },
+    {
+      "id": 349,
+      "book": "Luke",
+      "chapter": 14,
+      "verse": 18,
+      "citation": "Luke 14:18",
+      "text": "They all as one began to make excuses."
+    },
+    {
+      "id": 350,
+      "book": "Luke",
+      "chapter": 15,
+      "verse": 17,
+      "citation": "Luke 15:17",
+      "text": "But when he came to himself he said, ‘How many hired servants of my father’s have bread enough to spare, and I’m dying with hunger!"
+    },
+    {
+      "id": 351,
+      "book": "Luke",
+      "chapter": 16,
+      "verse": 16,
+      "citation": "Luke 16:16",
+      "text": "The law and the prophets were until John. From that time the Good News of God’s Kingdom is preached, and everyone is forcing his way into it."
+    },
+    {
+      "id": 352,
+      "book": "Luke",
+      "chapter": 17,
+      "verse": 19,
+      "citation": "Luke 17:19",
+      "text": "Then he said to him, “Get up, and go your way. Your faith has healed you.”"
+    },
+    {
+      "id": 353,
+      "book": "Luke",
+      "chapter": 18,
+      "verse": 22,
+      "citation": "Luke 18:22",
+      "text": "When Jesus heard these things, he said to him, “You still lack one thing. Sell all that you have, and distribute it to the poor. You will have treasure in heaven. Come, follow me.”"
+    },
+    {
+      "id": 354,
+      "book": "Luke",
+      "chapter": 19,
+      "verse": 25,
+      "citation": "Luke 19:25",
+      "text": "“They said to him, ‘Lord, he has ten minas!’"
+    },
+    {
+      "id": 355,
+      "book": "Luke",
+      "chapter": 20,
+      "verse": 24,
+      "citation": "Luke 20:24",
+      "text": "Show me a denarius. Whose image and inscription are on it?”"
+    },
+    {
+      "id": 356,
+      "book": "Luke",
+      "chapter": 21,
+      "verse": 20,
+      "citation": "Luke 21:20",
+      "text": "“But when you see Jerusalem surrounded by armies, then know that its desolation is at hand."
+    },
+    {
+      "id": 357,
+      "book": "Luke",
+      "chapter": 22,
+      "verse": 36,
+      "citation": "Luke 22:36",
+      "text": "Then he said to them, “But now, whoever has a purse, let him take it, and likewise a wallet. Whoever has none, let him sell his cloak, and buy a sword."
+    },
+    {
+      "id": 358,
+      "book": "Luke",
+      "chapter": 23,
+      "verse": 29,
+      "citation": "Luke 23:29",
+      "text": "For behold, the days are coming in which they will say, ‘Blessed are the barren, the wombs that never bore, and the breasts that never nursed.’"
+    },
+    {
+      "id": 359,
+      "book": "Luke",
+      "chapter": 24,
+      "verse": 27,
+      "citation": "Luke 24:27",
+      "text": "Beginning from Moses and from all the prophets, he explained to them in all the Scriptures the things concerning himself."
+    },
+    {
+      "id": 360,
+      "book": "John",
+      "chapter": 1,
+      "verse": 26,
+      "citation": "John 1:26",
+      "text": "John answered them, “I baptize in water, but among you stands one whom you don’t know."
+    }
+  ]
+}
