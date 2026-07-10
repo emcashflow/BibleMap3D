@@ -21,4 +21,4 @@ Static support and privacy pages for App Store Connect.
 
 ## Support contact
 
-Support email: `elliotskater@gmail.com`
+Support email: `emcashflow@gmail.com`
