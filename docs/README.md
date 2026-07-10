@@ -10,14 +10,14 @@ Static support and privacy pages for App Store Connect.
 4. Choose branch **main** and folder **/docs**, then **Save**.
 5. After a minute or two, the site will be live at:
 
-   `https://<your-github-username>.github.io/BibleMap3D/`
+   `https://emcashflow.github.io/BibleMap3D/`
 
 ## App Store Connect URLs
 
 | Field | URL |
 |---|---|
-| **Support URL** | `https://<your-github-username>.github.io/BibleMap3D/` |
-| **Privacy Policy URL** | `https://<your-github-username>.github.io/BibleMap3D/privacy.html` |
+| **Support URL** | `https://emcashflow.github.io/BibleMap3D/` |
+| **Privacy Policy URL** | `https://emcashflow.github.io/BibleMap3D/privacy.html` |
 
 ## Support contact
 
